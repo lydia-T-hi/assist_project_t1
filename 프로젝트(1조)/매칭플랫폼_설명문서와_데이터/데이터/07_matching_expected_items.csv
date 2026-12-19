@@ -1,0 +1,1455 @@
+﻿patient,trial,layer,item,status,reason
+PT-A,T004,기준,암종,PASS,폐암 포함
+PT-A,T004,기준,바이오마커,PASS,KRAS G12C 일치
+PT-A,T004,기준,치료선,PASS,2차 충족
+PT-A,T004,기준,나이,PASS,57세 (19세 이상)
+PT-A,T004,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T004,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T004,Hard-stop,측정병변,PASS,있음
+PT-A,T004,Hard-stop,바이러스,PASS,음성
+PT-A,T004,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T004,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T004,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T004,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T004,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T004,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T004,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T004,검사수치,QTcF,PASS,430 (기준 ≤ 470 ms)
+PT-A,T004,일정,Washout,PASS,28일 경과 (기준 3주)
+PT-A,T010,기준,암종,PASS,폐암 포함
+PT-A,T010,기준,바이오마커,PASS,KRAS G12C 일치
+PT-A,T010,기준,치료선,PASS,2차 충족
+PT-A,T010,기준,나이,PASS,57세 (19세 이상)
+PT-A,T010,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T010,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T010,Hard-stop,측정병변,PASS,있음
+PT-A,T010,Hard-stop,바이러스,PASS,음성
+PT-A,T010,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T010,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T010,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T010,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T010,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T010,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T010,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T010,일정,Washout,PASS,28일 경과 (기준 3주)
+PT-A,T010,일정,조직,PASS,보관 조직 있음
+PT-A,T011,기준,암종,PASS,폐암 포함
+PT-A,T011,기준,바이오마커,FAIL,기준 MET exon14
+PT-A,T011,기준,치료선,PASS,1차 이상 충족
+PT-A,T011,기준,나이,PASS,57세 (19세 이상)
+PT-A,T011,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T011,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T011,Hard-stop,측정병변,PASS,있음
+PT-A,T011,Hard-stop,바이러스,PASS,음성
+PT-A,T011,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T011,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T011,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T011,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T011,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T011,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T011,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T011,일정,Washout,PASS,28일 경과 (기준 3주)
+PT-A,T012,기준,암종,PASS,폐암 포함
+PT-A,T012,기준,바이오마커,FAIL,기준 RET 융합
+PT-A,T012,기준,치료선,PASS,1차 이상 충족
+PT-A,T012,기준,나이,PASS,57세 (19세 이상)
+PT-A,T012,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T012,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T012,Hard-stop,측정병변,PASS,있음
+PT-A,T012,Hard-stop,바이러스,PASS,음성
+PT-A,T012,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T012,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T012,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T012,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T012,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T012,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T012,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T012,일정,Washout,PASS,28일 경과 (기준 3주)
+PT-A,T001,기준,암종,PASS,폐암 포함
+PT-A,T001,기준,바이오마커,FAIL,KRAS G12C ≠ 기준 G12D
+PT-A,T001,기준,치료선,PASS,2차 이상 충족
+PT-A,T001,기준,나이,PASS,57세 (19세 이상)
+PT-A,T001,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T001,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T001,Hard-stop,측정병변,PASS,있음
+PT-A,T001,Hard-stop,바이러스,PASS,음성
+PT-A,T001,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T001,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T001,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T001,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T001,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T001,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T001,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T001,일정,Washout,PASS,28일 경과 (기준 3주)
+PT-A,T001,일정,조직,PASS,보관 조직 있음
+PT-A,T007,기준,암종,PASS,폐암 포함
+PT-A,T007,기준,바이오마커,FAIL,기준 TMB-H/PD-L1+
+PT-A,T007,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-A,T007,기준,나이,PASS,57세 (19세 이상)
+PT-A,T007,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T007,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T007,Hard-stop,측정병변,PASS,있음
+PT-A,T007,Hard-stop,바이러스,PASS,음성
+PT-A,T007,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T007,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T007,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T007,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T007,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T007,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T007,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T008,기준,암종,PASS,폐암 포함
+PT-A,T008,기준,바이오마커,FAIL,기준 EGFR ex19del/L858R
+PT-A,T008,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-A,T008,기준,나이,PASS,57세 (19세 이상)
+PT-A,T008,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T008,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T008,Hard-stop,측정병변,PASS,있음
+PT-A,T008,Hard-stop,바이러스,PASS,음성
+PT-A,T008,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T008,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T008,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T008,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T008,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T008,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T008,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T013,기준,암종,PASS,폐암 포함
+PT-A,T013,기준,바이오마커,FAIL,기준 TMB-H
+PT-A,T013,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-A,T013,기준,나이,PASS,57세 (19세 이상)
+PT-A,T013,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T013,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T013,Hard-stop,측정병변,PASS,있음
+PT-A,T013,Hard-stop,바이러스,PASS,음성
+PT-A,T013,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T013,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T013,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T013,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T013,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T013,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T013,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-A,T009,기준,암종,PASS,폐암 포함
+PT-A,T009,기준,바이오마커,FAIL,기준 ALK 양성
+PT-A,T009,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-A,T009,기준,나이,PASS,57세 (19세 이상)
+PT-A,T009,기준,ECOG,PASS,0 (기준 0–1)
+PT-A,T009,Hard-stop,뇌전이,PASS,치료 후 안정 → 허용
+PT-A,T009,Hard-stop,측정병변,PASS,있음
+PT-A,T009,Hard-stop,바이러스,PASS,음성
+PT-A,T009,Hard-stop,면역·이식,PASS,해당 없음
+PT-A,T009,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-A,T009,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-A,T009,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-A,T009,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-A,T009,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-A,T009,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T018,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T018,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-B,T018,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-B,T018,기준,나이,PASS,63세 (19세 이상)
+PT-B,T018,기준,ECOG,PASS,1 (기준 0–2)
+PT-B,T018,Hard-stop,뇌전이,PASS,없음
+PT-B,T018,Hard-stop,측정병변,PASS,있음
+PT-B,T018,Hard-stop,바이러스,PASS,음성
+PT-B,T018,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T018,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T018,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T018,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T018,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T018,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T018,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T014,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T014,기준,바이오마커,FAIL,KRAS 변이 → RAS 야생형 기준 불충족
+PT-B,T014,기준,치료선,PASS,2차 충족
+PT-B,T014,기준,나이,PASS,63세 (19세 이상)
+PT-B,T014,기준,ECOG,PASS,1 (기준 0–1)
+PT-B,T014,Hard-stop,뇌전이,PASS,없음
+PT-B,T014,Hard-stop,측정병변,PASS,있음
+PT-B,T014,Hard-stop,바이러스,PASS,음성
+PT-B,T014,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T014,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T014,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T014,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T014,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T014,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T014,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T014,일정,Washout,PASS,35일 경과 (기준 3주)
+PT-B,T017,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T017,기준,바이오마커,FAIL,기준 HER2 증폭
+PT-B,T017,기준,치료선,PASS,2차 이상 충족
+PT-B,T017,기준,나이,PASS,63세 (19세 이상)
+PT-B,T017,기준,ECOG,PASS,1 (기준 0–1)
+PT-B,T017,Hard-stop,뇌전이,PASS,없음
+PT-B,T017,Hard-stop,측정병변,PASS,있음
+PT-B,T017,Hard-stop,바이러스,PASS,음성
+PT-B,T017,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T017,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T017,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T017,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T017,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T017,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T017,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T017,검사수치,LVEF,PASS,60 (기준 ≥ 50 %)
+PT-B,T017,일정,Washout,PASS,35일 경과 (기준 3주)
+PT-B,T017,일정,조직,PASS,보관 조직 있음
+PT-B,T016,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T016,기준,바이오마커,FAIL,기준 BRAF V600E
+PT-B,T016,기준,치료선,PASS,2차 충족
+PT-B,T016,기준,나이,PASS,63세 (19세 이상)
+PT-B,T016,기준,ECOG,PASS,1 (기준 0–1)
+PT-B,T016,Hard-stop,뇌전이,PASS,없음
+PT-B,T016,Hard-stop,측정병변,PASS,있음
+PT-B,T016,Hard-stop,바이러스,PASS,음성
+PT-B,T016,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T016,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T016,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T016,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T016,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T016,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T016,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T016,검사수치,QTcF,PASS,430 (기준 ≤ 470 ms)
+PT-B,T016,일정,Washout,PASS,35일 경과 (기준 3주)
+PT-B,T001,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T001,기준,바이오마커,FAIL,KRAS G12C ≠ 기준 G12D
+PT-B,T001,기준,치료선,PASS,2차 이상 충족
+PT-B,T001,기준,나이,PASS,63세 (19세 이상)
+PT-B,T001,기준,ECOG,PASS,1 (기준 0–1)
+PT-B,T001,Hard-stop,뇌전이,PASS,없음
+PT-B,T001,Hard-stop,측정병변,PASS,있음
+PT-B,T001,Hard-stop,바이러스,PASS,음성
+PT-B,T001,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T001,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T001,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T001,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T001,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T001,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T001,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T001,일정,Washout,PASS,35일 경과 (기준 3주)
+PT-B,T001,일정,조직,PASS,보관 조직 있음
+PT-B,T015,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T015,기준,바이오마커,FAIL,기준 MSI-H/dMMR
+PT-B,T015,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-B,T015,기준,나이,PASS,63세 (19세 이상)
+PT-B,T015,기준,ECOG,PASS,1 (기준 0–2)
+PT-B,T015,Hard-stop,뇌전이,PASS,없음
+PT-B,T015,Hard-stop,측정병변,PASS,있음
+PT-B,T015,Hard-stop,바이러스,PASS,음성
+PT-B,T015,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T015,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T015,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T015,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T015,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T015,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T015,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T010,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-B,T010,기준,바이오마커,PASS,KRAS G12C 일치
+PT-B,T010,기준,치료선,PASS,2차 충족
+PT-B,T010,기준,나이,PASS,63세 (19세 이상)
+PT-B,T010,기준,ECOG,PASS,1 (기준 0–1)
+PT-B,T010,Hard-stop,뇌전이,PASS,없음
+PT-B,T010,Hard-stop,측정병변,PASS,있음
+PT-B,T010,Hard-stop,바이러스,PASS,음성
+PT-B,T010,Hard-stop,면역·이식,PASS,해당 없음
+PT-B,T010,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-B,T010,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-B,T010,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-B,T010,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-B,T010,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-B,T010,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-B,T010,일정,Washout,PASS,35일 경과 (기준 3주)
+PT-B,T010,일정,조직,PASS,보관 조직 있음
+PT-C,T005,기준,암종,PASS,위암 포함
+PT-C,T005,기준,바이오마커,PASS,HER2 3+ 일치
+PT-C,T005,기준,치료선,PASS,2차 이상 충족
+PT-C,T005,기준,나이,PASS,60세 (19세 이상)
+PT-C,T005,기준,ECOG,PASS,1 (기준 0–1)
+PT-C,T005,Hard-stop,뇌전이,PASS,없음
+PT-C,T005,Hard-stop,측정병변,PASS,있음
+PT-C,T005,Hard-stop,바이러스,PASS,음성
+PT-C,T005,Hard-stop,면역·이식,PASS,해당 없음
+PT-C,T005,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-C,T005,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-C,T005,검사수치,Hb,REVIEW,8.7 → 기준 ≥ 9 g/dL 경계 · 재검 확인
+PT-C,T005,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-C,T005,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-C,T005,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-C,T005,검사수치,LVEF,PASS,52 (기준 ≥ 50 %)
+PT-C,T005,일정,Washout,PASS,30일 경과 (기준 3주)
+PT-C,T005,일정,조직,PASS,보관 조직 있음
+PT-C,T025,기준,암종,PASS,위암 포함
+PT-C,T025,기준,바이오마커,PASS,HER2+ 일치
+PT-C,T025,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-C,T025,기준,나이,PASS,60세 (19세 이상)
+PT-C,T025,기준,ECOG,PASS,1 (기준 0–1)
+PT-C,T025,Hard-stop,뇌전이,PASS,없음
+PT-C,T025,Hard-stop,측정병변,PASS,있음
+PT-C,T025,Hard-stop,바이러스,PASS,음성
+PT-C,T025,Hard-stop,면역·이식,PASS,해당 없음
+PT-C,T025,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-C,T025,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-C,T025,검사수치,Hb,REVIEW,8.7 → 기준 ≥ 9 g/dL 경계 · 재검 확인
+PT-C,T025,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-C,T025,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-C,T025,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-C,T025,검사수치,LVEF,PASS,52 (기준 ≥ 50 %)
+PT-C,T028,기준,암종,PASS,위암 포함
+PT-C,T028,기준,바이오마커,FAIL,기준 CLDN18.2+
+PT-C,T028,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-C,T028,기준,나이,PASS,60세 (19세 이상)
+PT-C,T028,기준,ECOG,PASS,1 (기준 0–1)
+PT-C,T028,Hard-stop,뇌전이,PASS,없음
+PT-C,T028,Hard-stop,측정병변,PASS,있음
+PT-C,T028,Hard-stop,바이러스,PASS,음성
+PT-C,T028,Hard-stop,면역·이식,PASS,해당 없음
+PT-C,T028,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-C,T028,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-C,T028,검사수치,Hb,REVIEW,8.7 → 기준 ≥ 9 g/dL 경계 · 재검 확인
+PT-C,T028,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-C,T028,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-C,T028,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-C,T028,일정,조직,PASS,보관 조직 있음
+PT-C,T027,기준,암종,PASS,위암 포함
+PT-C,T027,기준,바이오마커,FAIL,기준 FGFR2b 과발현
+PT-C,T027,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-C,T027,기준,나이,PASS,60세 (19세 이상)
+PT-C,T027,기준,ECOG,PASS,1 (기준 0–1)
+PT-C,T027,Hard-stop,뇌전이,PASS,없음
+PT-C,T027,Hard-stop,측정병변,PASS,있음
+PT-C,T027,Hard-stop,바이러스,PASS,음성
+PT-C,T027,Hard-stop,면역·이식,PASS,해당 없음
+PT-C,T027,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-C,T027,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-C,T027,검사수치,Hb,REVIEW,8.7 → 기준 ≥ 9 g/dL 경계 · 재검 확인
+PT-C,T027,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-C,T027,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-C,T027,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-C,T027,일정,조직,PASS,보관 조직 있음
+PT-C,T026,기준,암종,PASS,위암 포함
+PT-C,T026,기준,바이오마커,FAIL,기준 PD-L1 CPS≥5
+PT-C,T026,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-C,T026,기준,나이,PASS,60세 (19세 이상)
+PT-C,T026,기준,ECOG,PASS,1 (기준 0–1)
+PT-C,T026,Hard-stop,뇌전이,PASS,없음
+PT-C,T026,Hard-stop,측정병변,PASS,있음
+PT-C,T026,Hard-stop,바이러스,PASS,음성
+PT-C,T026,Hard-stop,면역·이식,PASS,해당 없음
+PT-C,T026,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-C,T026,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-C,T026,검사수치,Hb,REVIEW,8.7 → 기준 ≥ 9 g/dL 경계 · 재검 확인
+PT-C,T026,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-C,T026,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-C,T026,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-D,T040,기준,암종,PASS,혈액암 (세부 미상) 포함
+PT-D,T040,기준,바이오마커,PASS,CD19+ 일치
+PT-D,T040,기준,치료선,PASS,재발/불응 충족
+PT-D,T040,기준,나이,PASS,58세 (19세 이상 75세 이하)
+PT-D,T040,기준,ECOG,PASS,1 (기준 0–1)
+PT-D,T040,Hard-stop,뇌전이,PASS,없음
+PT-D,T040,Hard-stop,측정병변,NA,미확인
+PT-D,T040,Hard-stop,바이러스,PASS,음성
+PT-D,T040,Hard-stop,면역·이식,PASS,해당 없음
+PT-D,T040,검사수치,ANC,PASS,1.4 (기준 ≥ 1 ×10³/μL)
+PT-D,T040,검사수치,Platelet,PASS,88 (기준 ≥ 50 ×10³/μL)
+PT-D,T040,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-D,T040,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-D,T040,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-D,T040,검사수치,CrCl,PASS,78 (기준 ≥ 60 mL/min)
+PT-D,T040,검사수치,LVEF,PASS,60 (기준 ≥ 45 %)
+PT-D,T040,일정,Washout,PASS,21일 경과 (기준 2주)
+PT-D,T039,기준,암종,PASS,혈액암 (세부 미상) 포함
+PT-D,T039,기준,바이오마커,FAIL,기준 FLT3 변이
+PT-D,T039,기준,치료선,PASS,재발/불응 충족
+PT-D,T039,기준,나이,PASS,58세 (19세 이상)
+PT-D,T039,기준,ECOG,PASS,1 (기준 0–1)
+PT-D,T039,Hard-stop,뇌전이,PASS,없음
+PT-D,T039,Hard-stop,측정병변,NA,미확인
+PT-D,T039,Hard-stop,바이러스,PASS,음성
+PT-D,T039,Hard-stop,면역·이식,PASS,해당 없음
+PT-D,T039,검사수치,ANC,PASS,1.4 (기준 ≥ 1 ×10³/μL)
+PT-D,T039,검사수치,Platelet,PASS,88 (기준 ≥ 50 ×10³/μL)
+PT-D,T039,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-D,T039,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-D,T039,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-D,T039,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-D,T039,검사수치,QTcF,PASS,430 (기준 ≤ 470 ms)
+PT-D,T039,일정,Washout,PASS,21일 경과 (기준 3주)
+PT-E,T030,기준,암종,PASS,간암 (간세포암) 포함
+PT-E,T030,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-E,T030,기준,치료선,PASS,1차 충족
+PT-E,T030,기준,나이,PASS,58세 (19세 이상)
+PT-E,T030,기준,ECOG,PASS,1 (기준 0–1)
+PT-E,T030,Hard-stop,뇌전이,PASS,없음
+PT-E,T030,Hard-stop,측정병변,PASS,있음
+PT-E,T030,Hard-stop,바이러스,REVIEW,HBV 조절 중 → HBV DNA 확인
+PT-E,T030,Hard-stop,면역·이식,PASS,해당 없음
+PT-E,T030,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-E,T030,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-E,T030,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-E,T030,검사수치,AST/ALT,PASS,2.9 (기준 ≤ 5 ×ULN)
+PT-E,T030,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-E,T030,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-E,T029,기준,암종,PASS,간암 (간세포암) 포함
+PT-E,T029,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-E,T029,기준,치료선,PASS,1차 충족
+PT-E,T029,기준,나이,PASS,58세 (19세 이상)
+PT-E,T029,기준,ECOG,PASS,1 (기준 0–1)
+PT-E,T029,Hard-stop,뇌전이,PASS,없음
+PT-E,T029,Hard-stop,측정병변,PASS,있음
+PT-E,T029,Hard-stop,바이러스,REVIEW,HBV 조절 중 → HBV DNA 확인
+PT-E,T029,Hard-stop,면역·이식,PASS,해당 없음
+PT-E,T029,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-E,T029,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-E,T029,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-E,T029,검사수치,AST/ALT,PASS,2.9 (기준 ≤ 5 ×ULN)
+PT-E,T029,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-E,T029,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-E,T019,기준,암종,PASS,종양 불문(tumor-agnostic) · 간암 (간세포암) · 바이오마커 NTRK 융합 확인 시 대상
+PT-E,T019,기준,바이오마커,ASK,미입력 → 확인 필요
+PT-E,T019,기준,치료선,PASS,1차 이상 충족
+PT-E,T019,기준,나이,PASS,58세 (19세 이상)
+PT-E,T019,기준,ECOG,PASS,1 (기준 0–1)
+PT-E,T019,Hard-stop,뇌전이,PASS,없음
+PT-E,T019,Hard-stop,측정병변,PASS,있음
+PT-E,T019,Hard-stop,바이러스,REVIEW,HBV 조절 중 → HBV DNA 확인
+PT-E,T019,Hard-stop,면역·이식,PASS,해당 없음
+PT-E,T019,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-E,T019,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-E,T019,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-E,T019,검사수치,AST/ALT,FAIL,2.9 → 기준 ≤ 2.5 ×ULN 불충족
+PT-E,T019,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-E,T019,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-E,T019,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-E,T032,기준,암종,PASS,간암 (간세포암) 포함
+PT-E,T032,기준,바이오마커,ASK,미입력 → 확인 필요
+PT-E,T032,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-E,T032,기준,나이,PASS,58세 (19세 이상 75세 이하)
+PT-E,T032,기준,ECOG,PASS,1 (기준 0–1)
+PT-E,T032,Hard-stop,뇌전이,PASS,없음
+PT-E,T032,Hard-stop,측정병변,PASS,있음
+PT-E,T032,Hard-stop,바이러스,REVIEW,HBV 조절 중 → HBV DNA 확인
+PT-E,T032,Hard-stop,면역·이식,PASS,해당 없음
+PT-E,T032,검사수치,ANC,PASS,2.8 (기준 ≥ 1 ×10³/μL)
+PT-E,T032,검사수치,Platelet,PASS,210 (기준 ≥ 50 ×10³/μL)
+PT-E,T032,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-E,T032,검사수치,AST/ALT,PASS,2.9 (기준 ≤ 5 ×ULN)
+PT-E,T032,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-E,T032,검사수치,CrCl,PASS,78 (기준 ≥ 60 mL/min)
+PT-E,T032,검사수치,LVEF,PASS,60 (기준 ≥ 45 %)
+PT-E,T032,일정,Washout,NA,마지막 치료일 미확인 (기준 2주)
+PT-E,T032,일정,조직,NA,조직 요건 있음 · 미확인
+PT-F,T020,기준,암종,PASS,유방암 포함
+PT-F,T020,기준,바이오마커,PASS,HER2+ 일치
+PT-F,T020,기준,치료선,PASS,2차 충족
+PT-F,T020,기준,나이,PASS,44세 (19세 이상)
+PT-F,T020,기준,ECOG,PASS,0 (기준 0–1)
+PT-F,T020,Hard-stop,뇌전이,PASS,없음
+PT-F,T020,Hard-stop,측정병변,PASS,있음
+PT-F,T020,Hard-stop,바이러스,PASS,음성
+PT-F,T020,Hard-stop,면역·이식,PASS,해당 없음
+PT-F,T020,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-F,T020,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-F,T020,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-F,T020,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-F,T020,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-F,T020,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-F,T020,검사수치,LVEF,PASS,58 (기준 ≥ 50 %)
+PT-F,T020,일정,Washout,PASS,24일 경과 (기준 3주)
+PT-F,T021,기준,암종,PASS,유방암 포함
+PT-F,T021,기준,바이오마커,FAIL,기준 PIK3CA
+PT-F,T021,기준,치료선,PASS,2차 충족
+PT-F,T021,기준,나이,PASS,44세 (19세 이상)
+PT-F,T021,기준,ECOG,PASS,0 (기준 0–1)
+PT-F,T021,Hard-stop,뇌전이,PASS,없음
+PT-F,T021,Hard-stop,측정병변,PASS,있음
+PT-F,T021,Hard-stop,바이러스,PASS,음성
+PT-F,T021,Hard-stop,면역·이식,PASS,해당 없음
+PT-F,T021,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-F,T021,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-F,T021,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-F,T021,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-F,T021,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-F,T021,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-F,T021,일정,Washout,PASS,24일 경과 (기준 3주)
+PT-F,T022,기준,암종,PASS,유방암 포함
+PT-F,T022,기준,바이오마커,FAIL,기준 PD-L1+
+PT-F,T022,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-F,T022,기준,나이,PASS,44세 (19세 이상 75세 이하)
+PT-F,T022,기준,ECOG,PASS,0 (기준 0–1)
+PT-F,T022,Hard-stop,뇌전이,PASS,없음
+PT-F,T022,Hard-stop,측정병변,PASS,있음
+PT-F,T022,Hard-stop,바이러스,PASS,음성
+PT-F,T022,Hard-stop,면역·이식,PASS,해당 없음
+PT-F,T022,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-F,T022,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-F,T022,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-F,T022,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-F,T022,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-F,T022,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-F,T024,기준,암종,PASS,유방암 포함
+PT-F,T024,기준,바이오마커,FAIL,기준 HR+/HER2-
+PT-F,T024,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-F,T024,기준,나이,PASS,44세 (19세 이상)
+PT-F,T024,기준,ECOG,PASS,0 (기준 0–2)
+PT-F,T024,Hard-stop,뇌전이,PASS,없음
+PT-F,T024,Hard-stop,측정병변,PASS,있음
+PT-F,T024,Hard-stop,바이러스,PASS,음성
+PT-F,T024,Hard-stop,면역·이식,PASS,해당 없음
+PT-F,T024,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-F,T024,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-F,T024,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-F,T024,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-F,T024,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-F,T024,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-G,T037,기준,암종,PASS,흑색종 포함
+PT-G,T037,기준,바이오마커,PASS,BRAF V600 일치
+PT-G,T037,기준,치료선,PASS,1차 충족
+PT-G,T037,기준,나이,PASS,45세 (19세 이상)
+PT-G,T037,기준,ECOG,PASS,0 (기준 0–1)
+PT-G,T037,Hard-stop,뇌전이,NA,미확인
+PT-G,T037,Hard-stop,측정병변,PASS,있음
+PT-G,T037,Hard-stop,바이러스,PASS,음성
+PT-G,T037,Hard-stop,면역·이식,PASS,해당 없음
+PT-G,T037,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-G,T037,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-G,T037,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-G,T037,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-G,T037,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-G,T037,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-G,T038,기준,암종,PASS,흑색종 포함
+PT-G,T038,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-G,T038,기준,치료선,PASS,1차 충족
+PT-G,T038,기준,나이,PASS,45세 (19세 이상)
+PT-G,T038,기준,ECOG,PASS,0 (기준 0–1)
+PT-G,T038,Hard-stop,뇌전이,NA,미확인
+PT-G,T038,Hard-stop,측정병변,PASS,있음
+PT-G,T038,Hard-stop,바이러스,PASS,음성
+PT-G,T038,Hard-stop,면역·이식,PASS,해당 없음
+PT-G,T038,검사수치,ANC,PASS,2.8 (기준 ≥ 1.5 ×10³/μL)
+PT-G,T038,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-G,T038,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-G,T038,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-G,T038,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-G,T038,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-H,T023,기준,암종,PASS,난소암 포함
+PT-H,T023,기준,바이오마커,PASS,BRCA1/2 일치
+PT-H,T023,기준,치료선,PASS,재발/불응 충족
+PT-H,T023,기준,나이,PASS,52세 (19세 이상)
+PT-H,T023,기준,ECOG,PASS,0 (기준 0–1)
+PT-H,T023,Hard-stop,뇌전이,PASS,없음
+PT-H,T023,Hard-stop,측정병변,PASS,있음
+PT-H,T023,Hard-stop,바이러스,PASS,음성
+PT-H,T023,Hard-stop,면역·이식,PASS,해당 없음
+PT-H,T023,검사수치,ANC,PASS,1.6 (기준 ≥ 1.5 ×10³/μL)
+PT-H,T023,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-H,T023,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-H,T023,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-H,T023,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-H,T023,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-H,T023,일정,Washout,REVIEW,11일 뒤 충족 (기준 3주)
+PT-H,T034,기준,암종,PASS,난소암 포함
+PT-H,T034,기준,바이오마커,FAIL,기준 HRD+
+PT-H,T034,기준,치료선,REVIEW,유지요법 대상 여부 확인
+PT-H,T034,기준,나이,PASS,52세 (19세 이상)
+PT-H,T034,기준,ECOG,PASS,0 (기준 0–2)
+PT-H,T034,Hard-stop,뇌전이,PASS,없음
+PT-H,T034,Hard-stop,측정병변,PASS,측정 병변 불요
+PT-H,T034,Hard-stop,바이러스,PASS,음성
+PT-H,T034,Hard-stop,면역·이식,PASS,해당 없음
+PT-H,T034,검사수치,ANC,PASS,1.6 (기준 ≥ 1.5 ×10³/μL)
+PT-H,T034,검사수치,Platelet,PASS,210 (기준 ≥ 100 ×10³/μL)
+PT-H,T034,검사수치,Hb,PASS,11.8 (기준 ≥ 9 g/dL)
+PT-H,T034,검사수치,AST/ALT,PASS,1.1 (기준 ≤ 2.5 ×ULN)
+PT-H,T034,검사수치,Bilirubin,PASS,0.7 (기준 ≤ 1.5 ×ULN)
+PT-H,T034,검사수치,CrCl,PASS,78 (기준 ≥ 50 mL/min)
+PT-2341,T001,기준,암종,PASS,췌장암 포함
+PT-2341,T001,기준,바이오마커,PASS,KRAS G12D 일치
+PT-2341,T001,기준,치료선,PASS,2차 이상 충족
+PT-2341,T001,기준,나이,PASS,62세 (19세 이상)
+PT-2341,T001,기준,ECOG,PASS,1 (기준 0–1)
+PT-2341,T001,Hard-stop,뇌전이,NA,미확인
+PT-2341,T001,Hard-stop,측정병변,NA,미확인
+PT-2341,T001,Hard-stop,바이러스,NA,미확인
+PT-2341,T001,Hard-stop,면역·이식,NA,미확인
+PT-2341,T001,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2341,T001,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2341,T001,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2341,T001,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2341,T001,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2341,T001,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2341,T001,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2341,T001,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2341,T010,기준,암종,PASS,췌장암 포함
+PT-2341,T010,기준,바이오마커,FAIL,KRAS G12D ≠ 기준 G12C
+PT-2341,T010,기준,치료선,PASS,2차 충족
+PT-2341,T010,기준,나이,PASS,62세 (19세 이상)
+PT-2341,T010,기준,ECOG,PASS,1 (기준 0–1)
+PT-2341,T010,Hard-stop,뇌전이,NA,미확인
+PT-2341,T010,Hard-stop,측정병변,NA,미확인
+PT-2341,T010,Hard-stop,바이러스,NA,미확인
+PT-2341,T010,Hard-stop,면역·이식,NA,미확인
+PT-2341,T010,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2341,T010,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2341,T010,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2341,T010,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2341,T010,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2341,T010,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2341,T010,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2341,T010,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2341,T006,기준,암종,PASS,췌장암 포함
+PT-2341,T006,기준,바이오마커,FAIL,기준 BRCA1/2
+PT-2341,T006,기준,치료선,REVIEW,유지요법 대상 여부 확인
+PT-2341,T006,기준,나이,PASS,62세 (19세 이상)
+PT-2341,T006,기준,ECOG,PASS,1 (기준 0–1)
+PT-2341,T006,Hard-stop,뇌전이,NA,미확인
+PT-2341,T006,Hard-stop,측정병변,NA,미확인
+PT-2341,T006,Hard-stop,바이러스,NA,미확인
+PT-2341,T006,Hard-stop,면역·이식,NA,미확인
+PT-2341,T006,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2341,T006,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2341,T006,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2341,T006,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2341,T006,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2341,T006,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2341,T033,기준,암종,PASS,췌장암 포함
+PT-2341,T033,기준,바이오마커,FAIL,기준 BRCA1/2
+PT-2341,T033,기준,치료선,REVIEW,유지요법 대상 여부 확인
+PT-2341,T033,기준,나이,PASS,62세 (19세 이상)
+PT-2341,T033,기준,ECOG,PASS,1 (기준 0–1)
+PT-2341,T033,Hard-stop,뇌전이,NA,미확인
+PT-2341,T033,Hard-stop,측정병변,NA,미확인
+PT-2341,T033,Hard-stop,바이러스,NA,미확인
+PT-2341,T033,Hard-stop,면역·이식,NA,미확인
+PT-2341,T033,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2341,T033,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2341,T033,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2341,T033,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2341,T033,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2341,T033,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2341,T003,기준,암종,PASS,췌장암 포함
+PT-2341,T003,기준,바이오마커,FAIL,기준 PD-L1+
+PT-2341,T003,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2341,T003,기준,나이,PASS,62세 (19세 이상 75세 이하)
+PT-2341,T003,기준,ECOG,PASS,1 (기준 0–1)
+PT-2341,T003,Hard-stop,뇌전이,NA,미확인
+PT-2341,T003,Hard-stop,측정병변,NA,미확인
+PT-2341,T003,Hard-stop,바이러스,NA,미확인
+PT-2341,T003,Hard-stop,면역·이식,NA,미확인
+PT-2341,T003,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2341,T003,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2341,T003,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2341,T003,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2341,T003,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2341,T003,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T004,기준,암종,PASS,폐암 포함
+PT-2342,T004,기준,바이오마커,PASS,KRAS G12C 일치
+PT-2342,T004,기준,치료선,PASS,2차 충족
+PT-2342,T004,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T004,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T004,Hard-stop,뇌전이,NA,미확인
+PT-2342,T004,Hard-stop,측정병변,NA,미확인
+PT-2342,T004,Hard-stop,바이러스,NA,미확인
+PT-2342,T004,Hard-stop,면역·이식,NA,미확인
+PT-2342,T004,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T004,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T004,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T004,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T004,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T004,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T004,검사수치,QTcF,NA,미확인 (기준 ≤ 470 ms)
+PT-2342,T004,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2342,T010,기준,암종,PASS,폐암 포함
+PT-2342,T010,기준,바이오마커,PASS,KRAS G12C 일치
+PT-2342,T010,기준,치료선,PASS,2차 충족
+PT-2342,T010,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T010,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T010,Hard-stop,뇌전이,NA,미확인
+PT-2342,T010,Hard-stop,측정병변,NA,미확인
+PT-2342,T010,Hard-stop,바이러스,NA,미확인
+PT-2342,T010,Hard-stop,면역·이식,NA,미확인
+PT-2342,T010,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T010,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T010,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T010,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T010,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T010,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T010,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2342,T010,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2342,T011,기준,암종,PASS,폐암 포함
+PT-2342,T011,기준,바이오마커,FAIL,기준 MET exon14
+PT-2342,T011,기준,치료선,PASS,1차 이상 충족
+PT-2342,T011,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T011,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T011,Hard-stop,뇌전이,NA,미확인
+PT-2342,T011,Hard-stop,측정병변,NA,미확인
+PT-2342,T011,Hard-stop,바이러스,NA,미확인
+PT-2342,T011,Hard-stop,면역·이식,NA,미확인
+PT-2342,T011,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T011,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T011,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T011,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T011,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T011,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T011,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2342,T012,기준,암종,PASS,폐암 포함
+PT-2342,T012,기준,바이오마커,FAIL,기준 RET 융합
+PT-2342,T012,기준,치료선,PASS,1차 이상 충족
+PT-2342,T012,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T012,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T012,Hard-stop,뇌전이,NA,미확인
+PT-2342,T012,Hard-stop,측정병변,NA,미확인
+PT-2342,T012,Hard-stop,바이러스,NA,미확인
+PT-2342,T012,Hard-stop,면역·이식,NA,미확인
+PT-2342,T012,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T012,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T012,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T012,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T012,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T012,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T012,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2342,T001,기준,암종,PASS,폐암 포함
+PT-2342,T001,기준,바이오마커,FAIL,KRAS G12C ≠ 기준 G12D
+PT-2342,T001,기준,치료선,PASS,2차 이상 충족
+PT-2342,T001,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T001,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T001,Hard-stop,뇌전이,NA,미확인
+PT-2342,T001,Hard-stop,측정병변,NA,미확인
+PT-2342,T001,Hard-stop,바이러스,NA,미확인
+PT-2342,T001,Hard-stop,면역·이식,NA,미확인
+PT-2342,T001,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T001,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T001,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T001,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T001,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T001,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T001,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2342,T001,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2342,T007,기준,암종,PASS,폐암 포함
+PT-2342,T007,기준,바이오마커,FAIL,기준 TMB-H/PD-L1+
+PT-2342,T007,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2342,T007,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T007,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T007,Hard-stop,뇌전이,NA,미확인
+PT-2342,T007,Hard-stop,측정병변,NA,미확인
+PT-2342,T007,Hard-stop,바이러스,NA,미확인
+PT-2342,T007,Hard-stop,면역·이식,NA,미확인
+PT-2342,T007,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T007,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T007,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T007,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T007,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T007,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T008,기준,암종,PASS,폐암 포함
+PT-2342,T008,기준,바이오마커,FAIL,기준 EGFR ex19del/L858R
+PT-2342,T008,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2342,T008,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T008,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T008,Hard-stop,뇌전이,NA,미확인
+PT-2342,T008,Hard-stop,측정병변,NA,미확인
+PT-2342,T008,Hard-stop,바이러스,NA,미확인
+PT-2342,T008,Hard-stop,면역·이식,NA,미확인
+PT-2342,T008,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T008,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T008,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T008,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T008,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T008,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T013,기준,암종,PASS,폐암 포함
+PT-2342,T013,기준,바이오마커,FAIL,기준 TMB-H
+PT-2342,T013,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2342,T013,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T013,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T013,Hard-stop,뇌전이,NA,미확인
+PT-2342,T013,Hard-stop,측정병변,NA,미확인
+PT-2342,T013,Hard-stop,바이러스,NA,미확인
+PT-2342,T013,Hard-stop,면역·이식,NA,미확인
+PT-2342,T013,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T013,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T013,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T013,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T013,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T013,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2342,T009,기준,암종,PASS,폐암 포함
+PT-2342,T009,기준,바이오마커,FAIL,기준 ALK 양성
+PT-2342,T009,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2342,T009,기준,나이,PASS,57세 (19세 이상)
+PT-2342,T009,기준,ECOG,PASS,0 (기준 0–1)
+PT-2342,T009,Hard-stop,뇌전이,NA,미확인
+PT-2342,T009,Hard-stop,측정병변,NA,미확인
+PT-2342,T009,Hard-stop,바이러스,NA,미확인
+PT-2342,T009,Hard-stop,면역·이식,NA,미확인
+PT-2342,T009,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2342,T009,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2342,T009,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2342,T009,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2342,T009,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2342,T009,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T018,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T018,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-2343,T018,기준,치료선,PASS,1차 충족
+PT-2343,T018,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T018,기준,ECOG,PASS,1 (기준 0–2)
+PT-2343,T018,Hard-stop,뇌전이,NA,미확인
+PT-2343,T018,Hard-stop,측정병변,NA,미확인
+PT-2343,T018,Hard-stop,바이러스,NA,미확인
+PT-2343,T018,Hard-stop,면역·이식,NA,미확인
+PT-2343,T018,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T018,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T018,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T018,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T018,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T018,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T015,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T015,기준,바이오마커,PASS,MSI-H/dMMR 일치
+PT-2343,T015,기준,치료선,PASS,1차 충족
+PT-2343,T015,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T015,기준,ECOG,PASS,1 (기준 0–2)
+PT-2343,T015,Hard-stop,뇌전이,NA,미확인
+PT-2343,T015,Hard-stop,측정병변,NA,미확인
+PT-2343,T015,Hard-stop,바이러스,NA,미확인
+PT-2343,T015,Hard-stop,면역·이식,NA,미확인
+PT-2343,T015,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T015,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T015,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T015,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T015,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T015,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T014,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T014,기준,바이오마커,FAIL,기준 RAS 야생형
+PT-2343,T014,기준,치료선,FAIL,기준 2차 · 환자 1차
+PT-2343,T014,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T014,기준,ECOG,PASS,1 (기준 0–1)
+PT-2343,T014,Hard-stop,뇌전이,NA,미확인
+PT-2343,T014,Hard-stop,측정병변,NA,미확인
+PT-2343,T014,Hard-stop,바이러스,NA,미확인
+PT-2343,T014,Hard-stop,면역·이식,NA,미확인
+PT-2343,T014,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T014,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T014,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T014,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T014,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T014,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T014,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2343,T017,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T017,기준,바이오마커,FAIL,기준 HER2 증폭
+PT-2343,T017,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-2343,T017,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T017,기준,ECOG,PASS,1 (기준 0–1)
+PT-2343,T017,Hard-stop,뇌전이,NA,미확인
+PT-2343,T017,Hard-stop,측정병변,NA,미확인
+PT-2343,T017,Hard-stop,바이러스,NA,미확인
+PT-2343,T017,Hard-stop,면역·이식,NA,미확인
+PT-2343,T017,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T017,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T017,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T017,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T017,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T017,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T017,검사수치,LVEF,NA,미확인 (기준 ≥ 50 %)
+PT-2343,T017,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2343,T017,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2343,T016,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T016,기준,바이오마커,FAIL,기준 BRAF V600E
+PT-2343,T016,기준,치료선,FAIL,기준 2차 · 환자 1차
+PT-2343,T016,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T016,기준,ECOG,PASS,1 (기준 0–1)
+PT-2343,T016,Hard-stop,뇌전이,NA,미확인
+PT-2343,T016,Hard-stop,측정병변,NA,미확인
+PT-2343,T016,Hard-stop,바이러스,NA,미확인
+PT-2343,T016,Hard-stop,면역·이식,NA,미확인
+PT-2343,T016,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T016,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T016,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T016,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T016,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T016,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T016,검사수치,QTcF,NA,미확인 (기준 ≤ 470 ms)
+PT-2343,T016,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2343,T001,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T001,기준,바이오마커,FAIL,기준 KRAS G12D
+PT-2343,T001,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-2343,T001,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T001,기준,ECOG,PASS,1 (기준 0–1)
+PT-2343,T001,Hard-stop,뇌전이,NA,미확인
+PT-2343,T001,Hard-stop,측정병변,NA,미확인
+PT-2343,T001,Hard-stop,바이러스,NA,미확인
+PT-2343,T001,Hard-stop,면역·이식,NA,미확인
+PT-2343,T001,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T001,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T001,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T001,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T001,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T001,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T001,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2343,T001,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2343,T010,기준,암종,PASS,대장암 (결장·직장) 포함
+PT-2343,T010,기준,바이오마커,FAIL,기준 KRAS G12C
+PT-2343,T010,기준,치료선,FAIL,기준 2차 · 환자 1차
+PT-2343,T010,기준,나이,PASS,49세 (19세 이상)
+PT-2343,T010,기준,ECOG,PASS,1 (기준 0–1)
+PT-2343,T010,Hard-stop,뇌전이,NA,미확인
+PT-2343,T010,Hard-stop,측정병변,NA,미확인
+PT-2343,T010,Hard-stop,바이러스,NA,미확인
+PT-2343,T010,Hard-stop,면역·이식,NA,미확인
+PT-2343,T010,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2343,T010,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2343,T010,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2343,T010,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2343,T010,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2343,T010,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2343,T010,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2343,T010,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2344,T020,기준,암종,PASS,유방암 포함
+PT-2344,T020,기준,바이오마커,PASS,HER2+ 일치
+PT-2344,T020,기준,치료선,PASS,2차 충족
+PT-2344,T020,기준,나이,PASS,44세 (19세 이상)
+PT-2344,T020,기준,ECOG,PASS,0 (기준 0–1)
+PT-2344,T020,Hard-stop,뇌전이,NA,미확인
+PT-2344,T020,Hard-stop,측정병변,NA,미확인
+PT-2344,T020,Hard-stop,바이러스,NA,미확인
+PT-2344,T020,Hard-stop,면역·이식,NA,미확인
+PT-2344,T020,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2344,T020,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2344,T020,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2344,T020,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2344,T020,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2344,T020,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2344,T020,검사수치,LVEF,NA,미확인 (기준 ≥ 50 %)
+PT-2344,T020,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2344,T021,기준,암종,PASS,유방암 포함
+PT-2344,T021,기준,바이오마커,FAIL,기준 PIK3CA
+PT-2344,T021,기준,치료선,PASS,2차 충족
+PT-2344,T021,기준,나이,PASS,44세 (19세 이상)
+PT-2344,T021,기준,ECOG,PASS,0 (기준 0–1)
+PT-2344,T021,Hard-stop,뇌전이,NA,미확인
+PT-2344,T021,Hard-stop,측정병변,NA,미확인
+PT-2344,T021,Hard-stop,바이러스,NA,미확인
+PT-2344,T021,Hard-stop,면역·이식,NA,미확인
+PT-2344,T021,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2344,T021,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2344,T021,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2344,T021,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2344,T021,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2344,T021,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2344,T021,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2344,T022,기준,암종,PASS,유방암 포함
+PT-2344,T022,기준,바이오마커,FAIL,기준 PD-L1+
+PT-2344,T022,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2344,T022,기준,나이,PASS,44세 (19세 이상 75세 이하)
+PT-2344,T022,기준,ECOG,PASS,0 (기준 0–1)
+PT-2344,T022,Hard-stop,뇌전이,NA,미확인
+PT-2344,T022,Hard-stop,측정병변,NA,미확인
+PT-2344,T022,Hard-stop,바이러스,NA,미확인
+PT-2344,T022,Hard-stop,면역·이식,NA,미확인
+PT-2344,T022,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2344,T022,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2344,T022,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2344,T022,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2344,T022,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2344,T022,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2344,T024,기준,암종,PASS,유방암 포함
+PT-2344,T024,기준,바이오마커,FAIL,기준 HR+/HER2-
+PT-2344,T024,기준,치료선,FAIL,기준 1차 · 환자 2차
+PT-2344,T024,기준,나이,PASS,44세 (19세 이상)
+PT-2344,T024,기준,ECOG,PASS,0 (기준 0–2)
+PT-2344,T024,Hard-stop,뇌전이,NA,미확인
+PT-2344,T024,Hard-stop,측정병변,NA,미확인
+PT-2344,T024,Hard-stop,바이러스,NA,미확인
+PT-2344,T024,Hard-stop,면역·이식,NA,미확인
+PT-2344,T024,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2344,T024,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2344,T024,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2344,T024,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2344,T024,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2344,T024,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T006,기준,암종,PASS,췌장암 포함
+PT-2346,T006,기준,바이오마커,PASS,BRCA1/2 일치
+PT-2346,T006,기준,치료선,PASS,유지 충족
+PT-2346,T006,기준,나이,PASS,55세 (19세 이상)
+PT-2346,T006,기준,ECOG,PASS,1 (기준 0–1)
+PT-2346,T006,Hard-stop,뇌전이,NA,미확인
+PT-2346,T006,Hard-stop,측정병변,NA,미확인
+PT-2346,T006,Hard-stop,바이러스,NA,미확인
+PT-2346,T006,Hard-stop,면역·이식,NA,미확인
+PT-2346,T006,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2346,T006,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2346,T006,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2346,T006,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2346,T006,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2346,T006,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T033,기준,암종,PASS,췌장암 포함
+PT-2346,T033,기준,바이오마커,PASS,BRCA1/2 일치
+PT-2346,T033,기준,치료선,PASS,유지 충족
+PT-2346,T033,기준,나이,PASS,55세 (19세 이상)
+PT-2346,T033,기준,ECOG,PASS,1 (기준 0–1)
+PT-2346,T033,Hard-stop,뇌전이,NA,미확인
+PT-2346,T033,Hard-stop,측정병변,NA,미확인
+PT-2346,T033,Hard-stop,바이러스,NA,미확인
+PT-2346,T033,Hard-stop,면역·이식,NA,미확인
+PT-2346,T033,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2346,T033,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2346,T033,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2346,T033,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2346,T033,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2346,T033,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T001,기준,암종,PASS,췌장암 포함
+PT-2346,T001,기준,바이오마커,FAIL,기준 KRAS G12D
+PT-2346,T001,기준,치료선,FAIL,기준 2차 이상 · 환자 유지
+PT-2346,T001,기준,나이,PASS,55세 (19세 이상)
+PT-2346,T001,기준,ECOG,PASS,1 (기준 0–1)
+PT-2346,T001,Hard-stop,뇌전이,NA,미확인
+PT-2346,T001,Hard-stop,측정병변,NA,미확인
+PT-2346,T001,Hard-stop,바이러스,NA,미확인
+PT-2346,T001,Hard-stop,면역·이식,NA,미확인
+PT-2346,T001,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2346,T001,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2346,T001,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2346,T001,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2346,T001,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2346,T001,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T001,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2346,T001,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2346,T003,기준,암종,PASS,췌장암 포함
+PT-2346,T003,기준,바이오마커,FAIL,기준 PD-L1+
+PT-2346,T003,기준,치료선,FAIL,기준 1차 · 환자 유지
+PT-2346,T003,기준,나이,PASS,55세 (19세 이상 75세 이하)
+PT-2346,T003,기준,ECOG,PASS,1 (기준 0–1)
+PT-2346,T003,Hard-stop,뇌전이,NA,미확인
+PT-2346,T003,Hard-stop,측정병변,NA,미확인
+PT-2346,T003,Hard-stop,바이러스,NA,미확인
+PT-2346,T003,Hard-stop,면역·이식,NA,미확인
+PT-2346,T003,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2346,T003,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2346,T003,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2346,T003,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2346,T003,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2346,T003,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T010,기준,암종,PASS,췌장암 포함
+PT-2346,T010,기준,바이오마커,FAIL,기준 KRAS G12C
+PT-2346,T010,기준,치료선,FAIL,기준 2차 · 환자 유지
+PT-2346,T010,기준,나이,PASS,55세 (19세 이상)
+PT-2346,T010,기준,ECOG,PASS,1 (기준 0–1)
+PT-2346,T010,Hard-stop,뇌전이,NA,미확인
+PT-2346,T010,Hard-stop,측정병변,NA,미확인
+PT-2346,T010,Hard-stop,바이러스,NA,미확인
+PT-2346,T010,Hard-stop,면역·이식,NA,미확인
+PT-2346,T010,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2346,T010,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2346,T010,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2346,T010,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2346,T010,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2346,T010,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2346,T010,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2346,T010,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2347,T025,기준,암종,PASS,위암 포함
+PT-2347,T025,기준,바이오마커,PASS,HER2+ 일치
+PT-2347,T025,기준,치료선,PASS,1차 충족
+PT-2347,T025,기준,나이,PASS,60세 (19세 이상)
+PT-2347,T025,기준,ECOG,PASS,1 (기준 0–1)
+PT-2347,T025,Hard-stop,뇌전이,NA,미확인
+PT-2347,T025,Hard-stop,측정병변,NA,미확인
+PT-2347,T025,Hard-stop,바이러스,NA,미확인
+PT-2347,T025,Hard-stop,면역·이식,NA,미확인
+PT-2347,T025,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2347,T025,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2347,T025,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2347,T025,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2347,T025,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2347,T025,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2347,T025,검사수치,LVEF,NA,미확인 (기준 ≥ 50 %)
+PT-2347,T005,기준,암종,PASS,위암 포함
+PT-2347,T005,기준,바이오마커,PASS,HER2 3+ 일치
+PT-2347,T005,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-2347,T005,기준,나이,PASS,60세 (19세 이상)
+PT-2347,T005,기준,ECOG,PASS,1 (기준 0–1)
+PT-2347,T005,Hard-stop,뇌전이,NA,미확인
+PT-2347,T005,Hard-stop,측정병변,NA,미확인
+PT-2347,T005,Hard-stop,바이러스,NA,미확인
+PT-2347,T005,Hard-stop,면역·이식,NA,미확인
+PT-2347,T005,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2347,T005,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2347,T005,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2347,T005,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2347,T005,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2347,T005,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2347,T005,검사수치,LVEF,NA,미확인 (기준 ≥ 50 %)
+PT-2347,T005,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2347,T005,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2347,T028,기준,암종,PASS,위암 포함
+PT-2347,T028,기준,바이오마커,FAIL,기준 CLDN18.2+
+PT-2347,T028,기준,치료선,PASS,1차 충족
+PT-2347,T028,기준,나이,PASS,60세 (19세 이상)
+PT-2347,T028,기준,ECOG,PASS,1 (기준 0–1)
+PT-2347,T028,Hard-stop,뇌전이,NA,미확인
+PT-2347,T028,Hard-stop,측정병변,NA,미확인
+PT-2347,T028,Hard-stop,바이러스,NA,미확인
+PT-2347,T028,Hard-stop,면역·이식,NA,미확인
+PT-2347,T028,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2347,T028,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2347,T028,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2347,T028,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2347,T028,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2347,T028,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2347,T028,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2347,T027,기준,암종,PASS,위암 포함
+PT-2347,T027,기준,바이오마커,FAIL,기준 FGFR2b 과발현
+PT-2347,T027,기준,치료선,PASS,1차 충족
+PT-2347,T027,기준,나이,PASS,60세 (19세 이상)
+PT-2347,T027,기준,ECOG,PASS,1 (기준 0–1)
+PT-2347,T027,Hard-stop,뇌전이,NA,미확인
+PT-2347,T027,Hard-stop,측정병변,NA,미확인
+PT-2347,T027,Hard-stop,바이러스,NA,미확인
+PT-2347,T027,Hard-stop,면역·이식,NA,미확인
+PT-2347,T027,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2347,T027,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2347,T027,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2347,T027,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2347,T027,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2347,T027,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2347,T027,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2347,T026,기준,암종,PASS,위암 포함
+PT-2347,T026,기준,바이오마커,FAIL,기준 PD-L1 CPS≥5
+PT-2347,T026,기준,치료선,PASS,1차 충족
+PT-2347,T026,기준,나이,PASS,60세 (19세 이상)
+PT-2347,T026,기준,ECOG,PASS,1 (기준 0–1)
+PT-2347,T026,Hard-stop,뇌전이,NA,미확인
+PT-2347,T026,Hard-stop,측정병변,NA,미확인
+PT-2347,T026,Hard-stop,바이러스,NA,미확인
+PT-2347,T026,Hard-stop,면역·이식,NA,미확인
+PT-2347,T026,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2347,T026,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2347,T026,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2347,T026,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2347,T026,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2347,T026,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2348,T039,기준,암종,PASS,급성골수성백혈병 (AML) ⊂ 시험 기준 혈액암
+PT-2348,T039,기준,바이오마커,PASS,FLT3 변이 일치
+PT-2348,T039,기준,치료선,PASS,재발/불응 충족
+PT-2348,T039,기준,나이,PASS,38세 (19세 이상)
+PT-2348,T039,기준,ECOG,PASS,1 (기준 0–1)
+PT-2348,T039,Hard-stop,뇌전이,NA,미확인
+PT-2348,T039,Hard-stop,측정병변,NA,미확인
+PT-2348,T039,Hard-stop,바이러스,NA,미확인
+PT-2348,T039,Hard-stop,면역·이식,NA,미확인
+PT-2348,T039,검사수치,ANC,NA,미확인 (기준 ≥ 1 ×10³/μL)
+PT-2348,T039,검사수치,Platelet,NA,미확인 (기준 ≥ 50 ×10³/μL)
+PT-2348,T039,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2348,T039,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2348,T039,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2348,T039,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2348,T039,검사수치,QTcF,NA,미확인 (기준 ≤ 470 ms)
+PT-2348,T039,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2348,T040,기준,암종,PASS,급성골수성백혈병 (AML) ⊂ 시험 기준 혈액암
+PT-2348,T040,기준,바이오마커,FAIL,기준 CD19+
+PT-2348,T040,기준,치료선,PASS,재발/불응 충족
+PT-2348,T040,기준,나이,PASS,38세 (19세 이상 75세 이하)
+PT-2348,T040,기준,ECOG,PASS,1 (기준 0–1)
+PT-2348,T040,Hard-stop,뇌전이,NA,미확인
+PT-2348,T040,Hard-stop,측정병변,NA,미확인
+PT-2348,T040,Hard-stop,바이러스,NA,미확인
+PT-2348,T040,Hard-stop,면역·이식,NA,미확인
+PT-2348,T040,검사수치,ANC,NA,미확인 (기준 ≥ 1 ×10³/μL)
+PT-2348,T040,검사수치,Platelet,NA,미확인 (기준 ≥ 50 ×10³/μL)
+PT-2348,T040,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2348,T040,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2348,T040,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2348,T040,검사수치,CrCl,NA,미확인 (기준 ≥ 60 mL/min)
+PT-2348,T040,검사수치,LVEF,NA,미확인 (기준 ≥ 45 %)
+PT-2348,T040,일정,Washout,NA,마지막 치료일 미확인 (기준 2주)
+PT-2349,T023,기준,암종,PASS,난소암 포함
+PT-2349,T023,기준,바이오마커,PASS,BRCA1/2 일치
+PT-2349,T023,기준,치료선,PASS,재발/불응 충족
+PT-2349,T023,기준,나이,PASS,52세 (19세 이상)
+PT-2349,T023,기준,ECOG,PASS,0 (기준 0–1)
+PT-2349,T023,Hard-stop,뇌전이,NA,미확인
+PT-2349,T023,Hard-stop,측정병변,NA,미확인
+PT-2349,T023,Hard-stop,바이러스,NA,미확인
+PT-2349,T023,Hard-stop,면역·이식,NA,미확인
+PT-2349,T023,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2349,T023,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2349,T023,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2349,T023,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2349,T023,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2349,T023,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2349,T023,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2349,T034,기준,암종,PASS,난소암 포함
+PT-2349,T034,기준,바이오마커,FAIL,기준 HRD+
+PT-2349,T034,기준,치료선,REVIEW,유지요법 대상 여부 확인
+PT-2349,T034,기준,나이,PASS,52세 (19세 이상)
+PT-2349,T034,기준,ECOG,PASS,0 (기준 0–2)
+PT-2349,T034,Hard-stop,뇌전이,NA,미확인
+PT-2349,T034,Hard-stop,측정병변,NA,미확인
+PT-2349,T034,Hard-stop,바이러스,NA,미확인
+PT-2349,T034,Hard-stop,면역·이식,NA,미확인
+PT-2349,T034,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2349,T034,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2349,T034,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2349,T034,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2349,T034,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2349,T034,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2350,T035,기준,암종,PASS,방광·요로상피암 포함
+PT-2350,T035,기준,바이오마커,PASS,FGFR3 일치
+PT-2350,T035,기준,치료선,PASS,2차 충족
+PT-2350,T035,기준,나이,PASS,66세 (19세 이상)
+PT-2350,T035,기준,ECOG,PASS,1 (기준 0–1)
+PT-2350,T035,Hard-stop,뇌전이,NA,미확인
+PT-2350,T035,Hard-stop,측정병변,NA,미확인
+PT-2350,T035,Hard-stop,바이러스,NA,미확인
+PT-2350,T035,Hard-stop,면역·이식,NA,미확인
+PT-2350,T035,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2350,T035,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2350,T035,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2350,T035,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2350,T035,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2350,T035,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2350,T035,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2350,T036,기준,암종,PASS,방광·요로상피암 포함
+PT-2350,T036,기준,바이오마커,FAIL,기준 PD-L1+
+PT-2350,T036,기준,치료선,REVIEW,유지요법 대상 여부 확인
+PT-2350,T036,기준,나이,PASS,66세 (19세 이상)
+PT-2350,T036,기준,ECOG,PASS,1 (기준 0–2)
+PT-2350,T036,Hard-stop,뇌전이,NA,미확인
+PT-2350,T036,Hard-stop,측정병변,NA,미확인
+PT-2350,T036,Hard-stop,바이러스,NA,미확인
+PT-2350,T036,Hard-stop,면역·이식,NA,미확인
+PT-2350,T036,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2350,T036,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2350,T036,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2350,T036,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2350,T036,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2350,T036,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2351,T030,기준,암종,PASS,간암 (간세포암) 포함
+PT-2351,T030,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-2351,T030,기준,치료선,PASS,1차 충족
+PT-2351,T030,기준,나이,PASS,58세 (19세 이상)
+PT-2351,T030,기준,ECOG,PASS,1 (기준 0–1)
+PT-2351,T030,Hard-stop,뇌전이,NA,미확인
+PT-2351,T030,Hard-stop,측정병변,NA,미확인
+PT-2351,T030,Hard-stop,바이러스,NA,미확인
+PT-2351,T030,Hard-stop,면역·이식,NA,미확인
+PT-2351,T030,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2351,T030,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2351,T030,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2351,T030,검사수치,AST/ALT,NA,미확인 (기준 ≤ 5 ×ULN)
+PT-2351,T030,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2351,T030,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2351,T029,기준,암종,PASS,간암 (간세포암) 포함
+PT-2351,T029,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-2351,T029,기준,치료선,PASS,1차 충족
+PT-2351,T029,기준,나이,PASS,58세 (19세 이상)
+PT-2351,T029,기준,ECOG,PASS,1 (기준 0–1)
+PT-2351,T029,Hard-stop,뇌전이,NA,미확인
+PT-2351,T029,Hard-stop,측정병변,NA,미확인
+PT-2351,T029,Hard-stop,바이러스,NA,미확인
+PT-2351,T029,Hard-stop,면역·이식,NA,미확인
+PT-2351,T029,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2351,T029,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2351,T029,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2351,T029,검사수치,AST/ALT,NA,미확인 (기준 ≤ 5 ×ULN)
+PT-2351,T029,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2351,T029,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2351,T019,기준,암종,PASS,종양 불문(tumor-agnostic) · 간암 (간세포암) · 바이오마커 NTRK 융합 확인 시 대상
+PT-2351,T019,기준,바이오마커,ASK,미입력 → 확인 필요
+PT-2351,T019,기준,치료선,PASS,1차 이상 충족
+PT-2351,T019,기준,나이,PASS,58세 (19세 이상)
+PT-2351,T019,기준,ECOG,PASS,1 (기준 0–1)
+PT-2351,T019,Hard-stop,뇌전이,NA,미확인
+PT-2351,T019,Hard-stop,측정병변,NA,미확인
+PT-2351,T019,Hard-stop,바이러스,NA,미확인
+PT-2351,T019,Hard-stop,면역·이식,NA,미확인
+PT-2351,T019,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2351,T019,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2351,T019,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2351,T019,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2351,T019,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2351,T019,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2351,T019,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2351,T032,기준,암종,PASS,간암 (간세포암) 포함
+PT-2351,T032,기준,바이오마커,ASK,미입력 → 확인 필요
+PT-2351,T032,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-2351,T032,기준,나이,PASS,58세 (19세 이상 75세 이하)
+PT-2351,T032,기준,ECOG,PASS,1 (기준 0–1)
+PT-2351,T032,Hard-stop,뇌전이,NA,미확인
+PT-2351,T032,Hard-stop,측정병변,NA,미확인
+PT-2351,T032,Hard-stop,바이러스,NA,미확인
+PT-2351,T032,Hard-stop,면역·이식,NA,미확인
+PT-2351,T032,검사수치,ANC,NA,미확인 (기준 ≥ 1 ×10³/μL)
+PT-2351,T032,검사수치,Platelet,NA,미확인 (기준 ≥ 50 ×10³/μL)
+PT-2351,T032,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2351,T032,검사수치,AST/ALT,NA,미확인 (기준 ≤ 5 ×ULN)
+PT-2351,T032,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2351,T032,검사수치,CrCl,NA,미확인 (기준 ≥ 60 mL/min)
+PT-2351,T032,검사수치,LVEF,NA,미확인 (기준 ≥ 45 %)
+PT-2351,T032,일정,Washout,NA,마지막 치료일 미확인 (기준 2주)
+PT-2351,T032,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2352,T037,기준,암종,PASS,흑색종 포함
+PT-2352,T037,기준,바이오마커,PASS,BRAF V600 일치
+PT-2352,T037,기준,치료선,PASS,1차 충족
+PT-2352,T037,기준,나이,PASS,45세 (19세 이상)
+PT-2352,T037,기준,ECOG,PASS,0 (기준 0–1)
+PT-2352,T037,Hard-stop,뇌전이,NA,미확인
+PT-2352,T037,Hard-stop,측정병변,NA,미확인
+PT-2352,T037,Hard-stop,바이러스,NA,미확인
+PT-2352,T037,Hard-stop,면역·이식,NA,미확인
+PT-2352,T037,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2352,T037,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2352,T037,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2352,T037,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2352,T037,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2352,T037,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2352,T038,기준,암종,PASS,흑색종 포함
+PT-2352,T038,기준,바이오마커,PASS,바이오마커 제한 없음
+PT-2352,T038,기준,치료선,PASS,1차 충족
+PT-2352,T038,기준,나이,PASS,45세 (19세 이상)
+PT-2352,T038,기준,ECOG,PASS,0 (기준 0–1)
+PT-2352,T038,Hard-stop,뇌전이,NA,미확인
+PT-2352,T038,Hard-stop,측정병변,NA,미확인
+PT-2352,T038,Hard-stop,바이러스,NA,미확인
+PT-2352,T038,Hard-stop,면역·이식,NA,미확인
+PT-2352,T038,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2352,T038,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2352,T038,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2352,T038,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2352,T038,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2352,T038,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T008,기준,암종,PASS,폐암 포함
+PT-2353,T008,기준,바이오마커,PASS,EGFR ex19del/L858R 일치
+PT-2353,T008,기준,치료선,PASS,1차 충족
+PT-2353,T008,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T008,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T008,Hard-stop,뇌전이,NA,미확인
+PT-2353,T008,Hard-stop,측정병변,NA,미확인
+PT-2353,T008,Hard-stop,바이러스,NA,미확인
+PT-2353,T008,Hard-stop,면역·이식,NA,미확인
+PT-2353,T008,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T008,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T008,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T008,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T008,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T008,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T007,기준,암종,PASS,폐암 포함
+PT-2353,T007,기준,바이오마커,FAIL,기준 TMB-H/PD-L1+
+PT-2353,T007,기준,치료선,PASS,1차 충족
+PT-2353,T007,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T007,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T007,Hard-stop,뇌전이,NA,미확인
+PT-2353,T007,Hard-stop,측정병변,NA,미확인
+PT-2353,T007,Hard-stop,바이러스,NA,미확인
+PT-2353,T007,Hard-stop,면역·이식,NA,미확인
+PT-2353,T007,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T007,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T007,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T007,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T007,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T007,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T011,기준,암종,PASS,폐암 포함
+PT-2353,T011,기준,바이오마커,FAIL,기준 MET exon14
+PT-2353,T011,기준,치료선,PASS,1차 이상 충족
+PT-2353,T011,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T011,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T011,Hard-stop,뇌전이,NA,미확인
+PT-2353,T011,Hard-stop,측정병변,NA,미확인
+PT-2353,T011,Hard-stop,바이러스,NA,미확인
+PT-2353,T011,Hard-stop,면역·이식,NA,미확인
+PT-2353,T011,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T011,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T011,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T011,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T011,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T011,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T011,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2353,T012,기준,암종,PASS,폐암 포함
+PT-2353,T012,기준,바이오마커,FAIL,기준 RET 융합
+PT-2353,T012,기준,치료선,PASS,1차 이상 충족
+PT-2353,T012,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T012,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T012,Hard-stop,뇌전이,NA,미확인
+PT-2353,T012,Hard-stop,측정병변,NA,미확인
+PT-2353,T012,Hard-stop,바이러스,NA,미확인
+PT-2353,T012,Hard-stop,면역·이식,NA,미확인
+PT-2353,T012,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T012,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T012,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T012,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T012,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T012,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T012,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2353,T013,기준,암종,PASS,폐암 포함
+PT-2353,T013,기준,바이오마커,FAIL,기준 TMB-H
+PT-2353,T013,기준,치료선,PASS,1차 충족
+PT-2353,T013,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T013,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T013,Hard-stop,뇌전이,NA,미확인
+PT-2353,T013,Hard-stop,측정병변,NA,미확인
+PT-2353,T013,Hard-stop,바이러스,NA,미확인
+PT-2353,T013,Hard-stop,면역·이식,NA,미확인
+PT-2353,T013,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T013,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T013,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T013,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T013,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T013,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T009,기준,암종,PASS,폐암 포함
+PT-2353,T009,기준,바이오마커,FAIL,기준 ALK 양성
+PT-2353,T009,기준,치료선,PASS,1차 충족
+PT-2353,T009,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T009,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T009,Hard-stop,뇌전이,NA,미확인
+PT-2353,T009,Hard-stop,측정병변,NA,미확인
+PT-2353,T009,Hard-stop,바이러스,NA,미확인
+PT-2353,T009,Hard-stop,면역·이식,NA,미확인
+PT-2353,T009,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T009,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T009,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T009,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T009,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T009,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T004,기준,암종,PASS,폐암 포함
+PT-2353,T004,기준,바이오마커,FAIL,기준 KRAS G12C
+PT-2353,T004,기준,치료선,FAIL,기준 2차 · 환자 1차
+PT-2353,T004,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T004,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T004,Hard-stop,뇌전이,NA,미확인
+PT-2353,T004,Hard-stop,측정병변,NA,미확인
+PT-2353,T004,Hard-stop,바이러스,NA,미확인
+PT-2353,T004,Hard-stop,면역·이식,NA,미확인
+PT-2353,T004,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T004,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T004,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T004,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T004,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T004,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T004,검사수치,QTcF,NA,미확인 (기준 ≤ 470 ms)
+PT-2353,T004,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2353,T010,기준,암종,PASS,폐암 포함
+PT-2353,T010,기준,바이오마커,FAIL,기준 KRAS G12C
+PT-2353,T010,기준,치료선,FAIL,기준 2차 · 환자 1차
+PT-2353,T010,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T010,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T010,Hard-stop,뇌전이,NA,미확인
+PT-2353,T010,Hard-stop,측정병변,NA,미확인
+PT-2353,T010,Hard-stop,바이러스,NA,미확인
+PT-2353,T010,Hard-stop,면역·이식,NA,미확인
+PT-2353,T010,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T010,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T010,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T010,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T010,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T010,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T010,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2353,T010,일정,조직,NA,조직 요건 있음 · 미확인
+PT-2353,T001,기준,암종,PASS,폐암 포함
+PT-2353,T001,기준,바이오마커,FAIL,기준 KRAS G12D
+PT-2353,T001,기준,치료선,FAIL,기준 2차 이상 · 환자 1차
+PT-2353,T001,기준,나이,PASS,63세 (19세 이상)
+PT-2353,T001,기준,ECOG,PASS,1 (기준 0–1)
+PT-2353,T001,Hard-stop,뇌전이,NA,미확인
+PT-2353,T001,Hard-stop,측정병변,NA,미확인
+PT-2353,T001,Hard-stop,바이러스,NA,미확인
+PT-2353,T001,Hard-stop,면역·이식,NA,미확인
+PT-2353,T001,검사수치,ANC,NA,미확인 (기준 ≥ 1.5 ×10³/μL)
+PT-2353,T001,검사수치,Platelet,NA,미확인 (기준 ≥ 100 ×10³/μL)
+PT-2353,T001,검사수치,Hb,NA,미확인 (기준 ≥ 9 g/dL)
+PT-2353,T001,검사수치,AST/ALT,NA,미확인 (기준 ≤ 2.5 ×ULN)
+PT-2353,T001,검사수치,Bilirubin,NA,미확인 (기준 ≤ 1.5 ×ULN)
+PT-2353,T001,검사수치,CrCl,NA,미확인 (기준 ≥ 50 mL/min)
+PT-2353,T001,일정,Washout,NA,마지막 치료일 미확인 (기준 3주)
+PT-2353,T001,일정,조직,NA,조직 요건 있음 · 미확인

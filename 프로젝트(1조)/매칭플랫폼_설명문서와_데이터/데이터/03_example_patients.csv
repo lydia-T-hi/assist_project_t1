@@ -1,0 +1,34 @@
+﻿id,label,cancer,biomarker,line,age,ecog,brain,meas,viral,imm,labs.anc,labs.plt,labs.hb,labs.ast,labs.bili,labs.crcl,labs.lvef,labs.qtc,lastTx,tissue,meds
+PT-A,폐암 · KRAS G12C · 다약제,폐암,KRAS G12C,2차,57,0,treated,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"클래리시드 500mg BID
+Diltiazem 90mg BID
+오메프라졸 20mg QD
+Metformin 1000mg BID
+Amlodipine 5mg QD
+홍삼정 1포 QD"
+PT-B,대장암 · KRAS G12C · 코호트 마감,대장암,KRAS G12C,2차,63,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,35,yes,"Metformin 500mg BID
+리피토 20mg QD
+Aspirin 100mg QD"
+PT-C,위암 · HER2 3+ · 경계 검사수치,위암,HER2 3+,2차,60,1,none,yes,neg,none,2.8,210,8.7,1.1,0.7,78,52,430,30,yes,"와파린 3mg QD
+넥시움 20mg QD
+Tylenol 650mg PRN
+Ursa 100mg TID"
+PT-D,혈액암 · CD19+ · 면역억제제 복용,혈액암,CD19+,재발/불응,58,1,none,,neg,none,1.4,88,11.8,1.1,0.7,78,60,430,21,yes,"소론도 5mg QD
+프로그랍 1mg BID
+캘코트 6mg QD
+바라크루드 0.5mg QD
+Tylenol 650mg PRN"
+PT-E,간암 · 1차 · HBV 조절 중,간암,,1차,58,1,none,yes,hbv_ctrl,none,2.8,210,11.8,2.9,0.7,78,60,430,,,"바라크루드 0.5mg QD
+엘리퀴스 5mg BID
+우루사 100mg TID
+Amlodipine 5mg QD"
+PT-F,유방암 · HER2+ · 약어로 적은 목록,유방암,HER2+,2차,44,0,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,58,430,24,yes,"Clarithro 500mg
+Carba 200mg
+Predni 5mg
+Metformin 1000mg"
+PT-G,흑색종 · BRAF V600E · 한글 혼동 표기,흑색종,BRAF V600E,1차,45,0,,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,,"텔리트로마이신 800mg QD
+테그레톨 200mg BID
+무코스타 100mg TID
+노바스크 5mg QD"
+PT-H,난소암 · BRCA1 · washout 미충족,난소암,BRCA1,재발/불응,52,0,none,yes,neg,none,1.6,210,11.8,1.1,0.7,78,60,430,10,no,"Diflucan 150mg QD
+Lexapro 10mg QD
+Lasix 20mg QD"

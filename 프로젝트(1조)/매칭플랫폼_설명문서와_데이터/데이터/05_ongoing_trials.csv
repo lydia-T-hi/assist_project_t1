@@ -1,0 +1,11 @@
+﻿id,name,alias,cancer,biomarker,line,moa_class,target,enrolled,slots,status
+T001,KRAS G12D 표적치료,KRYSTAL-G12D,췌장암/대장암/폐암,KRAS G12D,2차 이상,Targeted,20,15,2,open
+T004,KRAS G12C 억제제,ADAGRASIB-NSCLC,폐암,KRAS G12C,2차,Targeted,18,10,4,open
+T007,펨브롤리주맙 면역치료,PEMBRO-NSCLC,폐암,TMB-H/PD-L1+,1차,IO,25,18,3,open
+T010,KRAS G12C 바스켓,CodeBreak-G12C,폐암/대장암/췌장암,KRAS G12C,2차,Targeted,25,15,4,open
+T015,MSI-H 면역치료,PEMBRO-MSI,대장암,MSI-H/dMMR,1차,IO,20,14,2,open
+T020,HER2+ 유방암 ADC,T-DM1-BC,유방암,HER2+,2차,ADC,18,11,2,open
+T022,PD-L1+Chemo 유방암,ATEZO-nab-P,유방암,PD-L1+,1차,IO,20,13,3,open
+T023,BRCA 난소암 PARP,RUCAPARIB-OC,난소암,BRCA1/2,재발/불응,Targeted,18,10,5,open
+T029,Atezo+Bev 간암,ATEZO-BEV-HCC,간암,없음(전체),1차,IO,18,10,2,open
+T039,FLT3 바스켓 혈액암,QuANTUM-FLT3,혈액암,FLT3 변이,재발/불응,Targeted,21,12,4,open

@@ -1,0 +1,201 @@
+[
+ {
+  "id": "PT-2341",
+  "cancer": "췌장암",
+  "biomarker": "KRAS G12D",
+  "age": 62,
+  "ecog": "1",
+  "line": "2차",
+  "wait": [
+   "T001",
+   "T003"
+  ],
+  "consent": "완료",
+  "reg": "2026-02-10",
+  "reason": "슬롯 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2342",
+  "cancer": "폐암",
+  "biomarker": "KRAS G12C",
+  "age": 57,
+  "ecog": "0",
+  "line": "2차",
+  "wait": [
+   "T004",
+   "T010"
+  ],
+  "consent": "진행중",
+  "reg": "2026-02-15",
+  "reason": "동의 진행 중",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2343",
+  "cancer": "대장암",
+  "biomarker": "MSI-H",
+  "age": 49,
+  "ecog": "1",
+  "line": "1차",
+  "wait": [
+   "T015"
+  ],
+  "consent": "완료",
+  "reg": "2026-02-18",
+  "reason": "스크리닝 검사 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2344",
+  "cancer": "유방암",
+  "biomarker": "HER2+",
+  "age": 44,
+  "ecog": "0",
+  "line": "2차",
+  "wait": [
+   "T020",
+   "T022"
+  ],
+  "consent": "대기",
+  "reg": "2026-02-20",
+  "reason": "환자 결정 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2346",
+  "cancer": "췌장암",
+  "biomarker": "BRCA2",
+  "age": 55,
+  "ecog": "1",
+  "line": "유지",
+  "wait": [
+   "T006",
+   "T033"
+  ],
+  "consent": "완료",
+  "reg": "2026-02-22",
+  "reason": "washout 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2347",
+  "cancer": "위암",
+  "biomarker": "HER2+",
+  "age": 60,
+  "ecog": "1",
+  "line": "1차",
+  "wait": [
+   "T005",
+   "T025"
+  ],
+  "consent": "진행중",
+  "reg": "2026-02-25",
+  "reason": "동의 진행 중",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2348",
+  "cancer": "급성골수성백혈병",
+  "biomarker": "FLT3-ITD",
+  "age": 38,
+  "ecog": "1",
+  "line": "재발/불응",
+  "wait": [
+   "T039"
+  ],
+  "consent": "완료",
+  "reg": "2026-03-01",
+  "reason": "슬롯 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2349",
+  "cancer": "난소암",
+  "biomarker": "BRCA1",
+  "age": 52,
+  "ecog": "0",
+  "line": "재발/불응",
+  "wait": [
+   "T023",
+   "T034"
+  ],
+  "consent": "완료",
+  "reg": "2026-03-03",
+  "reason": "병용약 조정 중",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2350",
+  "cancer": "방광암",
+  "biomarker": "FGFR3 변이",
+  "age": 66,
+  "ecog": "1",
+  "line": "2차",
+  "wait": [
+   "T035"
+  ],
+  "consent": "대기",
+  "reg": "2026-03-05",
+  "reason": "바이오마커 결과 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2351",
+  "cancer": "간암",
+  "biomarker": "",
+  "age": 58,
+  "ecog": "1",
+  "line": "1차",
+  "wait": [
+   "T029",
+   "T030"
+  ],
+  "consent": "완료",
+  "reg": "2026-03-07",
+  "reason": "스크리닝 검사 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2352",
+  "cancer": "흑색종",
+  "biomarker": "BRAF V600E",
+  "age": 45,
+  "ecog": "0",
+  "line": "1차",
+  "wait": [
+   "T037"
+  ],
+  "consent": "완료",
+  "reg": "2026-03-08",
+  "reason": "슬롯 대기",
+  "labs": {},
+  "meds": ""
+ },
+ {
+  "id": "PT-2353",
+  "cancer": "폐암",
+  "biomarker": "EGFR ex19del",
+  "age": 63,
+  "ecog": "1",
+  "line": "1차",
+  "wait": [
+   "T008"
+  ],
+  "consent": "진행중",
+  "reg": "2026-03-10",
+  "reason": "동의 진행 중",
+  "labs": {},
+  "meds": ""
+ }
+]

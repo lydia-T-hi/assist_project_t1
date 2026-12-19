@@ -1,0 +1,1322 @@
+{
+ "curated": [
+  {
+   "id": "clarithromycin",
+   "en": "clarithromycin",
+   "ko": "클래리트로마이신",
+   "cls": "macrolide antibiotic",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "qt",
+    "pgp"
+   ],
+   "brandsEn": [
+    "Klaricid"
+   ],
+   "brandsKo": [
+    "클래리시드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "itraconazole",
+   "en": "itraconazole",
+   "ko": "이트라코나졸",
+   "cls": "azole antifungal",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "pgp"
+   ],
+   "brandsEn": [
+    "Sporanox"
+   ],
+   "brandsKo": [
+    "스포라녹스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "ketoconazole",
+   "en": "ketoconazole",
+   "ko": "케토코나졸",
+   "cls": "azole antifungal",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "pgp",
+    "qt"
+   ],
+   "brandsEn": [
+    "Nizoral"
+   ],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "voriconazole",
+   "en": "voriconazole",
+   "ko": "보리코나졸",
+   "cls": "azole antifungal",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Vfend"
+   ],
+   "brandsKo": [
+    "브이펜드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "posaconazole",
+   "en": "posaconazole",
+   "ko": "포사코나졸",
+   "cls": "azole antifungal",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Noxafil"
+   ],
+   "brandsKo": [
+    "녹사필"
+   ],
+   "syn": []
+  },
+  {
+   "id": "ritonavir",
+   "en": "ritonavir",
+   "ko": "리토나비르",
+   "cls": "HIV protease inhibitor",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "pgp"
+   ],
+   "brandsEn": [
+    "Norvir"
+   ],
+   "brandsKo": [
+    "노비르"
+   ],
+   "syn": []
+  },
+  {
+   "id": "cobicistat",
+   "en": "cobicistat",
+   "ko": "코비시스타트",
+   "cls": "pharmacokinetic enhancer",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "erythromycin",
+   "en": "erythromycin",
+   "ko": "에리트로마이신",
+   "cls": "macrolide antibiotic",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "fluconazole",
+   "en": "fluconazole",
+   "ko": "플루코나졸",
+   "cls": "azole antifungal",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Diflucan"
+   ],
+   "brandsKo": [
+    "디푸루칸"
+   ],
+   "syn": []
+  },
+  {
+   "id": "diltiazem",
+   "en": "diltiazem",
+   "ko": "딜티아젬",
+   "cls": "calcium channel blocker",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Herben"
+   ],
+   "brandsKo": [
+    "헤르벤"
+   ],
+   "syn": []
+  },
+  {
+   "id": "verapamil",
+   "en": "verapamil",
+   "ko": "베라파밀",
+   "cls": "calcium channel blocker",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [
+    "pgp"
+   ],
+   "brandsEn": [
+    "Isoptin"
+   ],
+   "brandsKo": [
+    "이솦틴"
+   ],
+   "syn": []
+  },
+  {
+   "id": "aprepitant",
+   "en": "aprepitant",
+   "ko": "아프레피탄트",
+   "cls": "NK1 antagonist",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Emend"
+   ],
+   "brandsKo": [
+    "에멘드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "ciprofloxacin",
+   "en": "ciprofloxacin",
+   "ko": "시프로플록사신",
+   "cls": "fluoroquinolone",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Ciprobay"
+   ],
+   "brandsKo": [
+    "씨프로바이"
+   ],
+   "syn": []
+  },
+  {
+   "id": "rifampin",
+   "en": "rifampin",
+   "ko": "리팜핀",
+   "cls": "antimycobacterial",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Rifadin"
+   ],
+   "brandsKo": [
+    "리팜핀"
+   ],
+   "syn": [
+    "rifampicin",
+    "리팜피신"
+   ]
+  },
+  {
+   "id": "carbamazepine",
+   "en": "carbamazepine",
+   "ko": "카르바마제핀",
+   "cls": "anticonvulsant",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Tegretol"
+   ],
+   "brandsKo": [
+    "테그레톨"
+   ],
+   "syn": []
+  },
+  {
+   "id": "phenytoin",
+   "en": "phenytoin",
+   "ko": "페니토인",
+   "cls": "anticonvulsant",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Dilantin"
+   ],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "enzalutamide",
+   "en": "enzalutamide",
+   "ko": "엔잘루타마이드",
+   "cls": "androgen receptor inhibitor",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Xtandi"
+   ],
+   "brandsKo": [
+    "엑스탄디"
+   ],
+   "syn": []
+  },
+  {
+   "id": "stjohnswort",
+   "en": "St. John's wort",
+   "ko": "세인트존스워트",
+   "cls": "herbal product",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": [
+    "st johns wort",
+    "hypericum",
+    "성요한풀"
+   ]
+  },
+  {
+   "id": "efavirenz",
+   "en": "efavirenz",
+   "ko": "에파비렌즈",
+   "cls": "NNRTI",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "moderate"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Stocrin"
+   ],
+   "brandsKo": [
+    "스토크린"
+   ],
+   "syn": []
+  },
+  {
+   "id": "phenobarbital",
+   "en": "phenobarbital",
+   "ko": "페노바르비탈",
+   "cls": "anticonvulsant",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "moderate"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "bosentan",
+   "en": "bosentan",
+   "ko": "보센탄",
+   "cls": "endothelin antagonist",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "moderate"
+    ]
+   ],
+   "tags": [],
+   "brandsEn": [
+    "Tracleer"
+   ],
+   "brandsKo": [
+    "트라클리어"
+   ],
+   "syn": []
+  },
+  {
+   "id": "prednisolone",
+   "en": "prednisolone",
+   "ko": "프레드니솔론",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Solondo"
+   ],
+   "brandsKo": [
+    "소론도"
+   ],
+   "syn": []
+  },
+  {
+   "id": "prednisone",
+   "en": "prednisone",
+   "ko": "프레드니손",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "dexamethasone",
+   "en": "dexamethasone",
+   "ko": "덱사메타손",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "methylprednisolone",
+   "en": "methylprednisolone",
+   "ko": "메틸프레드니솔론",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Medrol"
+   ],
+   "brandsKo": [
+    "메드롤"
+   ],
+   "syn": []
+  },
+  {
+   "id": "hydrocortisone",
+   "en": "hydrocortisone",
+   "ko": "히드로코르티손",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "tacrolimus",
+   "en": "tacrolimus",
+   "ko": "타크로리무스",
+   "cls": "calcineurin inhibitor",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Prograf"
+   ],
+   "brandsKo": [
+    "프로그랍"
+   ],
+   "syn": []
+  },
+  {
+   "id": "cyclosporine",
+   "en": "cyclosporine",
+   "ko": "사이클로스포린",
+   "cls": "calcineurin inhibitor",
+   "mech": [],
+   "tags": [
+    "pgp"
+   ],
+   "brandsEn": [
+    "Sandimmun"
+   ],
+   "brandsKo": [
+    "산디문"
+   ],
+   "syn": [
+    "ciclosporin"
+   ]
+  },
+  {
+   "id": "sirolimus",
+   "en": "sirolimus",
+   "ko": "시롤리무스",
+   "cls": "mTOR inhibitor",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Rapamune"
+   ],
+   "brandsKo": [
+    "라파뮨"
+   ],
+   "syn": []
+  },
+  {
+   "id": "everolimus",
+   "en": "everolimus",
+   "ko": "에베로리무스",
+   "cls": "mTOR inhibitor",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Certican"
+   ],
+   "brandsKo": [
+    "써티칸"
+   ],
+   "syn": []
+  },
+  {
+   "id": "mycophenolate",
+   "en": "mycophenolate",
+   "ko": "미코페놀레이트",
+   "cls": "antimetabolite immunosuppressant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Cellcept"
+   ],
+   "brandsKo": [
+    "셀셉트"
+   ],
+   "syn": [
+    "mycophenolate mofetil"
+   ]
+  },
+  {
+   "id": "azathioprine",
+   "en": "azathioprine",
+   "ko": "아자티오프린",
+   "cls": "antimetabolite immunosuppressant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Imuran"
+   ],
+   "brandsKo": [
+    "이무란"
+   ],
+   "syn": []
+  },
+  {
+   "id": "methotrexate",
+   "en": "methotrexate",
+   "ko": "메토트렉세이트",
+   "cls": "antimetabolite immunosuppressant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": [
+    "mtx"
+   ]
+  },
+  {
+   "id": "omeprazole",
+   "en": "omeprazole",
+   "ko": "오메프라졸",
+   "cls": "proton pump inhibitor",
+   "mech": [],
+   "tags": [
+    "ppi"
+   ],
+   "brandsEn": [
+    "Losec"
+   ],
+   "brandsKo": [
+    "로섹"
+   ],
+   "syn": []
+  },
+  {
+   "id": "esomeprazole",
+   "en": "esomeprazole",
+   "ko": "에스오메프라졸",
+   "cls": "proton pump inhibitor",
+   "mech": [],
+   "tags": [
+    "ppi"
+   ],
+   "brandsEn": [
+    "Nexium"
+   ],
+   "brandsKo": [
+    "넥시움"
+   ],
+   "syn": []
+  },
+  {
+   "id": "pantoprazole",
+   "en": "pantoprazole",
+   "ko": "판토프라졸",
+   "cls": "proton pump inhibitor",
+   "mech": [],
+   "tags": [
+    "ppi"
+   ],
+   "brandsEn": [
+    "Pantoloc"
+   ],
+   "brandsKo": [
+    "판토록"
+   ],
+   "syn": []
+  },
+  {
+   "id": "lansoprazole",
+   "en": "lansoprazole",
+   "ko": "란소프라졸",
+   "cls": "proton pump inhibitor",
+   "mech": [],
+   "tags": [
+    "ppi"
+   ],
+   "brandsEn": [
+    "Lanston"
+   ],
+   "brandsKo": [
+    "란스톤"
+   ],
+   "syn": []
+  },
+  {
+   "id": "rabeprazole",
+   "en": "rabeprazole",
+   "ko": "라베프라졸",
+   "cls": "proton pump inhibitor",
+   "mech": [],
+   "tags": [
+    "ppi"
+   ],
+   "brandsEn": [
+    "Pariet"
+   ],
+   "brandsKo": [
+    "파리에트"
+   ],
+   "syn": []
+  },
+  {
+   "id": "famotidine",
+   "en": "famotidine",
+   "ko": "파모티딘",
+   "cls": "H2 receptor antagonist",
+   "mech": [],
+   "tags": [
+    "h2ra"
+   ],
+   "brandsEn": [
+    "Gaster"
+   ],
+   "brandsKo": [
+    "가스터"
+   ],
+   "syn": []
+  },
+  {
+   "id": "warfarin",
+   "en": "warfarin",
+   "ko": "와파린",
+   "cls": "anticoagulant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Coumadin"
+   ],
+   "brandsKo": [
+    "쿠마딘"
+   ],
+   "syn": []
+  },
+  {
+   "id": "apixaban",
+   "en": "apixaban",
+   "ko": "아픽사반",
+   "cls": "anticoagulant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Eliquis"
+   ],
+   "brandsKo": [
+    "엘리퀴스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "rivaroxaban",
+   "en": "rivaroxaban",
+   "ko": "리바록사반",
+   "cls": "anticoagulant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Xarelto"
+   ],
+   "brandsKo": [
+    "자렐토"
+   ],
+   "syn": []
+  },
+  {
+   "id": "amiodarone",
+   "en": "amiodarone",
+   "ko": "아미오다론",
+   "cls": "antiarrhythmic",
+   "mech": [],
+   "tags": [
+    "qt",
+    "pgp"
+   ],
+   "brandsEn": [
+    "Cordarone"
+   ],
+   "brandsKo": [
+    "코다론"
+   ],
+   "syn": []
+  },
+  {
+   "id": "ondansetron",
+   "en": "ondansetron",
+   "ko": "온단세트론",
+   "cls": "5-HT3 antagonist",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Zofran"
+   ],
+   "brandsKo": [
+    "조프란"
+   ],
+   "syn": []
+  },
+  {
+   "id": "escitalopram",
+   "en": "escitalopram",
+   "ko": "에스시탈로프람",
+   "cls": "SSRI",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Lexapro"
+   ],
+   "brandsKo": [
+    "렉사프로"
+   ],
+   "syn": []
+  },
+  {
+   "id": "haloperidol",
+   "en": "haloperidol",
+   "ko": "할로페리돌",
+   "cls": "antipsychotic",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "levofloxacin",
+   "en": "levofloxacin",
+   "ko": "레보플록사신",
+   "cls": "fluoroquinolone",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Cravit"
+   ],
+   "brandsKo": [
+    "크라비트"
+   ],
+   "syn": []
+  },
+  {
+   "id": "azithromycin",
+   "en": "azithromycin",
+   "ko": "아지트로마이신",
+   "cls": "macrolide antibiotic",
+   "mech": [],
+   "tags": [
+    "qt"
+   ],
+   "brandsEn": [
+    "Zithromax"
+   ],
+   "brandsKo": [
+    "지스로맥스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "metformin",
+   "en": "metformin",
+   "ko": "메트포르민",
+   "cls": "biguanide",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Diabex"
+   ],
+   "brandsKo": [
+    "다이아벡스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "amlodipine",
+   "en": "amlodipine",
+   "ko": "암로디핀",
+   "cls": "calcium channel blocker",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Norvasc"
+   ],
+   "brandsKo": [
+    "노바스크"
+   ],
+   "syn": []
+  },
+  {
+   "id": "losartan",
+   "en": "losartan",
+   "ko": "로사르탄",
+   "cls": "ARB",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Cozaar"
+   ],
+   "brandsKo": [
+    "코자"
+   ],
+   "syn": []
+  },
+  {
+   "id": "atorvastatin",
+   "en": "atorvastatin",
+   "ko": "아토르바스타틴",
+   "cls": "statin",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Lipitor"
+   ],
+   "brandsKo": [
+    "리피토"
+   ],
+   "syn": []
+  },
+  {
+   "id": "rosuvastatin",
+   "en": "rosuvastatin",
+   "ko": "로수바스타틴",
+   "cls": "statin",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Crestor"
+   ],
+   "brandsKo": [
+    "크레스토"
+   ],
+   "syn": []
+  },
+  {
+   "id": "levothyroxine",
+   "en": "levothyroxine",
+   "ko": "레보티록신",
+   "cls": "thyroid hormone",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Synthyroid"
+   ],
+   "brandsKo": [
+    "씬지로이드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "aspirin",
+   "en": "aspirin",
+   "ko": "아스피린",
+   "cls": "antiplatelet",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "acetaminophen",
+   "en": "acetaminophen",
+   "ko": "아세트아미노펜",
+   "cls": "analgesic",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Tylenol"
+   ],
+   "brandsKo": [
+    "타이레놀"
+   ],
+   "syn": [
+    "paracetamol"
+   ]
+  },
+  {
+   "id": "levetiracetam",
+   "en": "levetiracetam",
+   "ko": "레비티라세탐",
+   "cls": "anticonvulsant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Keppra"
+   ],
+   "brandsKo": [
+    "케프라"
+   ],
+   "syn": []
+  },
+  {
+   "id": "lamotrigine",
+   "en": "lamotrigine",
+   "ko": "라모트리진",
+   "cls": "anticonvulsant",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Lamictal"
+   ],
+   "brandsKo": [
+    "라믹탈"
+   ],
+   "syn": []
+  },
+  {
+   "id": "sertraline",
+   "en": "sertraline",
+   "ko": "설트랄린",
+   "cls": "SSRI",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Zoloft"
+   ],
+   "brandsKo": [
+    "졸로푸트"
+   ],
+   "syn": []
+  },
+  {
+   "id": "pregabalin",
+   "en": "pregabalin",
+   "ko": "프레가발린",
+   "cls": "gabapentinoid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Lyrica"
+   ],
+   "brandsKo": [
+    "리리카"
+   ],
+   "syn": []
+  },
+  {
+   "id": "tamsulosin",
+   "en": "tamsulosin",
+   "ko": "탐스로신",
+   "cls": "alpha blocker",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Harnal"
+   ],
+   "brandsKo": [
+    "하루날"
+   ],
+   "syn": []
+  },
+  {
+   "id": "furosemide",
+   "en": "furosemide",
+   "ko": "푸로세미드",
+   "cls": "loop diuretic",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Lasix"
+   ],
+   "brandsKo": [
+    "라식스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "bisoprolol",
+   "en": "bisoprolol",
+   "ko": "비소프롤롤",
+   "cls": "beta blocker",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Concor"
+   ],
+   "brandsKo": [
+    "콩코르"
+   ],
+   "syn": []
+  },
+  {
+   "id": "clopidogrel",
+   "en": "clopidogrel",
+   "ko": "클로피도그렐",
+   "cls": "antiplatelet",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Plavix"
+   ],
+   "brandsKo": [
+    "플라빅스"
+   ],
+   "syn": []
+  },
+  {
+   "id": "micafungin",
+   "en": "micafungin",
+   "ko": "미카펀긴",
+   "cls": "echinocandin antifungal",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Mycamine"
+   ],
+   "brandsKo": [
+    "마이카민"
+   ],
+   "syn": []
+  },
+  {
+   "id": "entecavir",
+   "en": "entecavir",
+   "ko": "엔테카비르",
+   "cls": "HBV antiviral",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Baraclude"
+   ],
+   "brandsKo": [
+    "바라크루드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "tenofovir",
+   "en": "tenofovir",
+   "ko": "테노포비르",
+   "cls": "HBV antiviral",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Viread"
+   ],
+   "brandsKo": [
+    "비리어드"
+   ],
+   "syn": []
+  },
+  {
+   "id": "oxycodone",
+   "en": "oxycodone",
+   "ko": "옥시코돈",
+   "cls": "opioid analgesic",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [],
+   "brandsKo": [],
+   "syn": []
+  },
+  {
+   "id": "ursodeoxycholicacid",
+   "en": "ursodeoxycholic acid",
+   "ko": "우르소데옥시콜산",
+   "cls": "bile acid",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Ursa"
+   ],
+   "brandsKo": [
+    "우루사"
+   ],
+   "syn": [
+    "udca"
+   ]
+  },
+  {
+   "id": "megestrol",
+   "en": "megestrol",
+   "ko": "메게스트롤",
+   "cls": "progestin",
+   "mech": [],
+   "tags": [],
+   "brandsEn": [
+    "Megace"
+   ],
+   "brandsKo": [
+    "메게이스"
+   ],
+   "syn": []
+  }
+ ],
+ "register": [
+  {
+   "id": "deflazacort",
+   "en": "deflazacort",
+   "ko": "데플라자코트",
+   "brandsEn": [
+    "Calcort"
+   ],
+   "brandsKo": [
+    "캘코트"
+   ],
+   "syn": [],
+   "reg": true,
+   "classNo": 245,
+   "cls": "register entry (not assessed)",
+   "mech": [],
+   "tags": []
+  },
+  {
+   "id": "rebamipide",
+   "en": "rebamipide",
+   "ko": "레바미피드",
+   "brandsEn": [
+    "Mucosta"
+   ],
+   "brandsKo": [
+    "무코스타"
+   ],
+   "syn": [],
+   "reg": true,
+   "classNo": null,
+   "cls": "register entry (not assessed)",
+   "mech": [],
+   "tags": []
+  },
+  {
+   "id": "itopride",
+   "en": "itopride",
+   "ko": "이토프리드",
+   "brandsEn": [
+    "Ganaton"
+   ],
+   "brandsKo": [
+    "가나톤"
+   ],
+   "syn": [],
+   "reg": true,
+   "classNo": null,
+   "cls": "register entry (not assessed)",
+   "mech": [],
+   "tags": []
+  },
+  {
+   "id": "erdosteine",
+   "en": "erdosteine",
+   "ko": "에르도스테인",
+   "brandsEn": [],
+   "brandsKo": [
+    "엘도스"
+   ],
+   "syn": [],
+   "reg": true,
+   "classNo": null,
+   "cls": "register entry (not assessed)",
+   "mech": [],
+   "tags": []
+  }
+ ],
+ "gold_only": [
+  {
+   "id": "telithromycin",
+   "en": "telithromycin",
+   "ko": "텔리트로마이신",
+   "cls": "ketolide antibiotic",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": [
+    "qt"
+   ]
+  },
+  {
+   "id": "nefazodone",
+   "en": "nefazodone",
+   "ko": "네파조돈",
+   "cls": "antidepressant",
+   "mech": [
+    [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   ],
+   "tags": []
+  },
+  {
+   "id": "apalutamide",
+   "en": "apalutamide",
+   "ko": "아팔루타마이드",
+   "cls": "androgen receptor inhibitor",
+   "mech": [
+    [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   ],
+   "tags": []
+  },
+  {
+   "id": "triamcinolone",
+   "en": "triamcinolone",
+   "ko": "트리암시놀론",
+   "cls": "systemic corticosteroid",
+   "mech": [],
+   "tags": []
+  }
+ ]
+}

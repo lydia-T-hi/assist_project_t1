@@ -1,0 +1,41 @@
+﻿id,name,alias,cancer,biomarker,line,slots,status,moa,enrolled,target,moaCat,profileType,virtual,crit.ageMin,crit.ageMax,crit.ecogMax,crit.labs.anc,crit.labs.plt,crit.labs.hb,crit.labs.ast,crit.labs.bili,crit.labs.crcl,crit.labs.lvef,crit.labs.qtc,crit.washoutWeeks,crit.tissue,crit.brain,crit.measurable,crit.io,crit.hepTox
+T001,KRAS G12D 표적치료,KRYSTAL-G12D,췌장암/대장암/폐암,KRAS G12D,2차 이상,2,open,KRAS G12D 억제 (경구),15,20,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,true,treated,true,false,true
+T002,FGFR2 억제제 연구,FGFR2-SELECT,담관암,FGFR2 융합,2차,3,open,FGFR2 선택적 억제 (경구),8,15,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,5,1.5,50,,,3,false,treated,true,false,true
+T003,PD-1 병용요법,PEMBRO-GnP,췌장암,PD-L1+,1차,0,closed,PD-1 억제 + Chemo,20,20,IO,IMMUNE,true,19,75,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,true
+T004,KRAS G12C 억제제,ADAGRASIB-NSCLC,폐암,KRAS G12C,2차,4,open,KRAS G12C 억제 (경구),10,18,Targeted,CYP3A_QT,true,19,,1,1.5,100,9,2.5,1.5,50,,470,3,false,treated,true,false,true
+T005,HER2 ADC 치료,T-DXd-GC,위암,HER2 3+,2차 이상,2,open,HER2 ADC,12,20,ADC,LOW,true,19,,1,1.5,100,9,2.5,1.5,50,50,,3,true,treated,true,false,true
+T006,PARP 억제제 유지요법,OLAPARIB-MAINT,췌장암,BRCA1/2,유지,5,open,PARP 억제 유지 (경구),7,15,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,false,false,true
+T007,펨브롤리주맙 면역치료,PEMBRO-NSCLC,폐암,TMB-H/PD-L1+,1차,3,open,PD-1 면역관문억제,18,25,IO,IMMUNE,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,false
+T008,EGFR/MET 이중표적,AMIVA-LAZER,폐암,EGFR ex19del/L858R,1차,2,open,EGFR/MET 이중표적 (항체 + 경구 TKI),9,18,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,false,true
+T009,ALK 3세대 억제제,LORLATINIB-ALK,폐암,ALK 양성,1차,0,closed,ALK 억제 (경구),15,15,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,false,true
+T010,KRAS G12C 바스켓,CodeBreak-G12C,폐암/대장암/췌장암,KRAS G12C,2차,4,open,KRAS G12C 억제 (경구),15,25,Targeted,CYP3A_ACID,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,true,treated,true,false,true
+T011,MET exon14 억제제,CAPMATINIB-MET,폐암,MET exon14,1차 이상,3,open,MET 억제 (경구),8,15,Targeted,CYP3A_ACID,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T012,RET 선택적 억제제,SELPERCATINIB-RET,폐암,RET 융합,1차 이상,2,open,RET 억제 (경구),6,12,Targeted,CYP3A_ACID,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T013,Nivo+Ipi 면역병합,NIVO-IPI-TMB,폐암,TMB-H,1차,1,open,PD-1 + CTLA-4 면역병합,10,15,IO,IMMUNE,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,false
+T014,FOLFIRI+Cetuximab,CETUX-CRC,대장암,RAS 야생형,2차,5,open,EGFR 항체 + Chemo,12,20,Chemo,CHEMO,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T015,MSI-H 면역치료,PEMBRO-MSI,대장암,MSI-H/dMMR,1차,2,open,PD-1 면역관문억제,14,20,IO,IMMUNE,true,19,,2,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,false
+T016,BRAF/MEK 이중억제,ENCO-BINI-CRC,대장암,BRAF V600E,2차,3,open,BRAF/MEK 억제 (경구),8,15,Targeted,CYP3A_QT,true,19,,1,1.5,100,9,2.5,1.5,50,,470,3,false,treated,true,false,true
+T017,HER2 ADC 대장암,T-DXd-CRC,대장암,HER2 증폭,2차 이상,4,open,HER2 ADC,7,15,ADC,LOW,true,19,,1,1.5,100,9,2.5,1.5,50,50,,3,true,treated,true,false,true
+T018,FOLFOXIRI+Bev,FOLXIRI-BEV,대장암,없음(전체),1차,6,open,VEGF 항체 + Chemo,15,25,Chemo,CHEMO,true,19,,2,1.5,100,9,2.5,1.5,50,,,,false,treated,true,false,true
+T019,TRK 억제제,LAROTRECTINIB-TRK,고형암(TRK),NTRK 융합,1차 이상,3,open,TRK 억제 (경구),6,12,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T020,HER2+ 유방암 ADC,T-DM1-BC,유방암,HER2+,2차,2,open,HER2 ADC,11,18,ADC,LOW,true,19,,1,1.5,100,9,2.5,1.5,50,50,,3,false,treated,true,false,true
+T021,PI3K 억제+ET,ALPELISIB-BC,유방암,PIK3CA,2차,4,open,PI3K 억제 + 내분비요법,9,18,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T022,PD-L1+Chemo 유방암,ATEZO-nab-P,유방암,PD-L1+,1차,3,open,PD-L1 억제 + Chemo,13,20,IO,IMMUNE,true,19,75,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,true
+T023,BRCA 난소암 PARP,RUCAPARIB-OC,난소암,BRCA1/2,재발/불응,5,open,PARP 억제 (경구),10,18,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T024,CDK4/6 억제제,PALBO-LETRO,유방암,HR+/HER2-,1차,3,open,CDK4/6 억제 + 내분비요법,14,20,Targeted,CYP3A_SUB,true,19,,2,1.5,100,9,2.5,1.5,50,,,,false,treated,true,false,true
+T025,HER2 표적 위암,TRASTU-CAPOX,위암,HER2+,1차,4,open,HER2 항체 + Chemo,10,18,Chemo,CHEMO,true,19,,1,1.5,100,9,2.5,1.5,50,50,,,false,treated,true,false,true
+T026,Nivo+FOLFOX 위암,NIVO-FOLFOX,위암,PD-L1 CPS≥5,1차,2,open,PD-1 억제 + Chemo,12,20,IO,IMMUNE,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,true
+T027,FGFR2b 표적 위암,BEMA-GC,위암,FGFR2b 과발현,1차,3,open,FGFR2b 항체,8,15,Antibody,LOW,true,19,,1,1.5,100,9,2.5,1.5,50,,,,true,treated,true,false,false
+T028,Claudin18.2 위암,ZOLBETU-GC,위암,CLDN18.2+,1차,5,open,Claudin18.2 항체,7,15,Antibody,LOW,true,19,,1,1.5,100,9,2.5,1.5,50,,,,true,treated,true,false,false
+T029,Atezo+Bev 간암,ATEZO-BEV-HCC,간암,없음(전체),1차,2,open,PD-L1 + VEGF 억제,10,18,IO,IMMUNE_COAG,true,19,,1,1.5,100,9,5,1.5,50,,,,false,treated,true,true,false
+T030,Lenva+Pembro 간암,LENVA-PEMBRO,간암,없음(전체),1차,3,open,VEGFR TKI + PD-1 억제,8,15,IO,IMMUNE,true,19,,1,1.5,100,9,5,1.5,50,,,,false,treated,true,true,false
+T031,IDH1 억제제,IVOSIDENIB-IDH1,담관암,IDH1,2차 이상,4,open,IDH1 억제 (경구),6,12,Targeted,CYP3A_QT,true,19,,1,1.5,100,9,5,1.5,50,,470,3,false,treated,true,false,true
+T032,GPC3 CAR-T,GPC3-CART-HCC,간암,GPC3+,2차 이상,3,open,GPC3 CAR-T 세포치료,4,9,Cell,IMMUNE,true,19,75,1,1,50,9,5,1.5,60,45,,2,true,none,true,true,false
+T033,BRCA 췌장암 PARP,RUCAPARIB-PC,췌장암,BRCA1/2,유지,5,open,PARP 억제 (경구),7,15,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,false,false,true
+T034,Niraparib 난소암,NIRAPARIB-OC,난소암,HRD+,유지,4,open,PARP 억제 유지 (경구),9,16,Targeted,CYP3A_SUB,true,19,,2,1.5,100,9,2.5,1.5,50,,,,false,treated,false,false,true
+T035,FGFR3 방광암,ERDAFITINIB-UC,방광암,FGFR3,2차,3,open,FGFR3 억제 (경구),7,12,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,3,false,treated,true,false,true
+T036,Avelumab 유지 방광암,AVELUMAB-MAINT,방광암,PD-L1+,유지,2,open,PD-L1 유지,8,12,IO,IMMUNE,true,19,,2,1.5,100,9,2.5,1.5,50,,,,false,treated,false,true,false
+T037,BRAF/MEK 흑색종,DABRA-TRAME,흑색종,BRAF V600,1차,4,open,BRAF/MEK 억제 (경구),10,18,Targeted,CYP3A_SUB,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,false,true
+T038,Nivo+Ipi 흑색종,NIVO-IPI-MEL,흑색종,없음(전체),1차,3,open,CTLA-4 + PD-1 면역병합,9,15,IO,IMMUNE,true,19,,1,1.5,100,9,2.5,1.5,50,,,,false,treated,true,true,false
+T039,FLT3 바스켓 혈액암,QuANTUM-FLT3,혈액암,FLT3 변이,재발/불응,4,open,FLT3 억제 (경구),12,21,Targeted,CYP3A_QT,true,19,,1,1,50,9,2.5,1.5,50,,470,3,false,treated,false,false,true
+T040,CD19 CAR-T,AXICO-CAR19,혈액암,CD19+,재발/불응,2,open,CD19 CAR-T 세포치료,5,10,Cell,IMMUNE,true,19,75,1,1,50,9,2.5,1.5,60,45,,2,false,none,false,true,false

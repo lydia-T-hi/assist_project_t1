@@ -1,0 +1,345 @@
+{
+ "profile_types": {
+  "CYP3A_SUB": {
+   "name": "CYP3A 기질형",
+   "desc": "경구 표적치료제. 강력한 CYP3A 억제제·유도제 금지, 중등도 주의",
+   "rules": [
+    [
+     "S3I",
+     "prohibited"
+    ],
+    [
+     "S3D",
+     "prohibited"
+    ],
+    [
+     "M3I",
+     "caution"
+    ],
+    [
+     "M3D",
+     "caution"
+    ]
+   ]
+  },
+  "CYP3A_ACID": {
+   "name": "CYP3A 기질 + 위산분비억제제 민감형",
+   "desc": "CYP3A 규칙에 더해 PPI 금지, H2RA 주의",
+   "rules": [
+    [
+     "S3I",
+     "prohibited"
+    ],
+    [
+     "S3D",
+     "prohibited"
+    ],
+    [
+     "M3I",
+     "caution"
+    ],
+    [
+     "M3D",
+     "caution"
+    ],
+    [
+     "PPI",
+     "prohibited"
+    ],
+    [
+     "H2",
+     "caution"
+    ]
+   ]
+  },
+  "CYP3A_QT": {
+   "name": "CYP3A 기질 + QT 연장 주의형",
+   "desc": "CYP3A 규칙에 더해 QT 연장 약물 주의",
+   "rules": [
+    [
+     "S3I",
+     "prohibited"
+    ],
+    [
+     "S3D",
+     "prohibited"
+    ],
+    [
+     "M3I",
+     "caution"
+    ],
+    [
+     "M3D",
+     "caution"
+    ],
+    [
+     "QT",
+     "caution"
+    ]
+   ]
+  },
+  "IMMUNE": {
+   "name": "면역억제제 금지형",
+   "desc": "면역항암제·세포치료제. 전신 스테로이드와 면역억제제 금지",
+   "rules": [
+    [
+     "STER",
+     "prohibited"
+    ],
+    [
+     "CNI",
+     "prohibited"
+    ],
+    [
+     "MTOR",
+     "prohibited"
+    ],
+    [
+     "AMI",
+     "prohibited"
+    ]
+   ]
+  },
+  "IMMUNE_COAG": {
+   "name": "면역억제제 금지 + 항응고제 주의형",
+   "desc": "면역억제제 금지에 더해 항응고제 주의(anti-VEGF 병용)",
+   "rules": [
+    [
+     "STER",
+     "prohibited"
+    ],
+    [
+     "CNI",
+     "prohibited"
+    ],
+    [
+     "MTOR",
+     "prohibited"
+    ],
+    [
+     "AMI",
+     "prohibited"
+    ],
+    [
+     "COAG",
+     "caution"
+    ]
+   ]
+  },
+  "CHEMO": {
+   "name": "화학요법 병용형",
+   "desc": "강력한 CYP3A 억제제·유도제 주의, 항응고제 주의",
+   "rules": [
+    [
+     "S3I",
+     "caution"
+    ],
+    [
+     "S3D",
+     "caution"
+    ],
+    [
+     "COAG",
+     "caution"
+    ]
+   ]
+  },
+  "LOW": {
+   "name": "저상호작용형(항체·ADC)",
+   "desc": "기전 기반 금지 규칙 없음. 지식베이스에 없는 약만 검토",
+   "rules": []
+  }
+ },
+ "rules": {
+  "S3I": {
+   "id": "R-3A-SI",
+   "label": "강력한 CYP3A 억제제",
+   "test": {
+    "mech": [
+     "CYP3A",
+     "inh",
+     "strong"
+    ]
+   }
+  },
+  "S3D": {
+   "id": "R-3A-SD",
+   "label": "강력한 CYP3A 유도제",
+   "test": {
+    "mech": [
+     "CYP3A",
+     "ind",
+     "strong"
+    ]
+   }
+  },
+  "M3I": {
+   "id": "R-3A-MI",
+   "label": "중등도 CYP3A 억제제",
+   "test": {
+    "mech": [
+     "CYP3A",
+     "inh",
+     "moderate"
+    ]
+   }
+  },
+  "M3D": {
+   "id": "R-3A-MD",
+   "label": "중등도 CYP3A 유도제",
+   "test": {
+    "mech": [
+     "CYP3A",
+     "ind",
+     "moderate"
+    ]
+   }
+  },
+  "PPI": {
+   "id": "R-ACID-PPI",
+   "label": "양성자펌프억제제",
+   "test": {
+    "tag": "ppi"
+   }
+  },
+  "H2": {
+   "id": "R-ACID-H2",
+   "label": "H2 수용체 길항제",
+   "test": {
+    "tag": "h2ra"
+   }
+  },
+  "QT": {
+   "id": "R-QT",
+   "label": "QT 연장 약물",
+   "test": {
+    "tag": "qt"
+   }
+  },
+  "PGP": {
+   "id": "R-PGP",
+   "label": "P-gp 억제제",
+   "test": {
+    "tag": "pgp"
+   }
+  },
+  "STER": {
+   "id": "R-IS-STER",
+   "label": "전신 코르티코스테로이드",
+   "test": {
+    "cls": "systemic corticosteroid"
+   }
+  },
+  "CNI": {
+   "id": "R-IS-CNI",
+   "label": "Calcineurin 억제제",
+   "test": {
+    "cls": "calcineurin inhibitor"
+   }
+  },
+  "MTOR": {
+   "id": "R-IS-MTOR",
+   "label": "mTOR 억제제",
+   "test": {
+    "cls": "mTOR inhibitor"
+   }
+  },
+  "AMI": {
+   "id": "R-IS-AMI",
+   "label": "항대사 면역억제제",
+   "test": {
+    "cls": "antimetabolite immunosuppressant"
+   }
+  },
+  "COAG": {
+   "id": "R-COAG",
+   "label": "항응고제",
+   "test": {
+    "cls": "anticoagulant"
+   }
+  }
+ },
+ "class_map": {
+  "142": {
+   "label": "[142] 자격요법제",
+   "cls": [
+    "antimetabolite immunosuppressant",
+    "mTOR inhibitor",
+    "calcineurin inhibitor"
+   ]
+  },
+  "245": {
+   "label": "[245] 부신호르몬제",
+   "cls": [
+    "systemic corticosteroid"
+   ]
+  }
+ },
+ "alternatives": {
+  "clarithromycin": [
+   "azithromycin",
+   "levofloxacin"
+  ],
+  "erythromycin": [
+   "azithromycin"
+  ],
+  "itraconazole": [
+   "micafungin",
+   "fluconazole"
+  ],
+  "ketoconazole": [
+   "micafungin",
+   "fluconazole"
+  ],
+  "voriconazole": [
+   "micafungin"
+  ],
+  "posaconazole": [
+   "micafungin"
+  ],
+  "fluconazole": [
+   "micafungin"
+  ],
+  "diltiazem": [
+   "amlodipine"
+  ],
+  "verapamil": [
+   "amlodipine",
+   "bisoprolol"
+  ],
+  "carbamazepine": [
+   "levetiracetam",
+   "lamotrigine"
+  ],
+  "phenytoin": [
+   "levetiracetam"
+  ],
+  "phenobarbital": [
+   "levetiracetam"
+  ],
+  "ciprofloxacin": [
+   "levofloxacin"
+  ],
+  "ondansetron": [],
+  "escitalopram": [
+   "sertraline"
+  ],
+  "omeprazole": [
+   "famotidine"
+  ],
+  "esomeprazole": [
+   "famotidine"
+  ],
+  "pantoprazole": [
+   "famotidine"
+  ],
+  "lansoprazole": [
+   "famotidine"
+  ],
+  "rabeprazole": [
+   "famotidine"
+  ],
+  "levofloxacin": [],
+  "azithromycin": []
+ }
+}

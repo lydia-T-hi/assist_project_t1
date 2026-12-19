@@ -1,0 +1,1298 @@
+﻿variant,where,expected,result,ok
+나이 하한 미달 → FAIL,T001,FAIL,FAIL,1
+ECOG 초과 → FAIL,T001,FAIL,FAIL,1
+ECOG 미입력 → ASK,T001,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T001 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T001 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T001 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T001 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T001 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T001 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T001 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T001 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T001 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T001,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T001,REVIEW,REVIEW,1
+washout 미입력 → NA,T001,NA,NA,1
+측정 병변 없음 → FAIL,T001,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T001,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T002,FAIL,FAIL,1
+ECOG 초과 → FAIL,T002,FAIL,FAIL,1
+ECOG 미입력 → ASK,T002,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T002 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T002 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T002 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T002 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T002 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T002 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T002 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T002 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T002 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T002,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T002,REVIEW,REVIEW,1
+washout 미입력 → NA,T002,NA,NA,1
+측정 병변 없음 → FAIL,T002,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T002,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T002,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T003,FAIL,FAIL,1
+나이 상한 초과 → FAIL,T003,FAIL,FAIL,1
+ECOG 초과 → FAIL,T003,FAIL,FAIL,1
+ECOG 미입력 → ASK,T003,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T003 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T003 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T003 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T003 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T003 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T003 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T003 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T003 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T003 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T003,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T003,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T003,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T004,FAIL,FAIL,1
+ECOG 초과 → FAIL,T004,FAIL,FAIL,1
+ECOG 미입력 → ASK,T004,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T004 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T004 QTcF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T004 QTcF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T004 QTcF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T004 QTcF,NA,NA,1
+QTcF 기준 +20 ms → FAIL (10% 일괄 경계 회귀 방지),T004,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T004,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T004,REVIEW,REVIEW,1
+washout 미입력 → NA,T004,NA,NA,1
+측정 병변 없음 → FAIL,T004,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T004,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T004,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T005,FAIL,FAIL,1
+ECOG 초과 → FAIL,T005,FAIL,FAIL,1
+ECOG 미입력 → ASK,T005,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T005 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T005 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T005 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T005 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T005 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T005,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T005,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T005,REVIEW,REVIEW,1
+washout 미입력 → NA,T005,NA,NA,1
+측정 병변 없음 → FAIL,T005,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T005,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T006,FAIL,FAIL,1
+ECOG 초과 → FAIL,T006,FAIL,FAIL,1
+ECOG 미입력 → ASK,T006,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T006 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T006 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T006 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T006 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T006 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T006 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T006 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T006 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T006 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T006,ASK/PASS,ASK,1
+미치료 뇌전이 → FAIL,T006,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T007,FAIL,FAIL,1
+ECOG 초과 → FAIL,T007,FAIL,FAIL,1
+ECOG 미입력 → ASK,T007,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T007 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T007 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T007 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T007 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T007 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T007 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T007 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T007 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T007 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T007,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T007,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T007,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T008,FAIL,FAIL,1
+ECOG 초과 → FAIL,T008,FAIL,FAIL,1
+ECOG 미입력 → ASK,T008,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T008 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T008 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T008 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T008 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T008 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T008 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T008 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T008 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T008 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T008,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T008,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T008,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T009,FAIL,FAIL,1
+ECOG 초과 → FAIL,T009,FAIL,FAIL,1
+ECOG 미입력 → ASK,T009,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T009 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T009 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T009 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T009 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T009 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T009 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T009 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T009 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T009 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T009,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T009,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T009,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T010,FAIL,FAIL,1
+ECOG 초과 → FAIL,T010,FAIL,FAIL,1
+ECOG 미입력 → ASK,T010,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T010 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T010 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T010 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T010 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T010 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T010 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T010 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T010 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T010 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T010,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T010,REVIEW,REVIEW,1
+washout 미입력 → NA,T010,NA,NA,1
+측정 병변 없음 → FAIL,T010,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T010,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T010,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T011,FAIL,FAIL,1
+ECOG 초과 → FAIL,T011,FAIL,FAIL,1
+ECOG 미입력 → ASK,T011,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T011 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T011 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T011 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T011 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T011 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T011 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T011 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T011 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T011 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T011,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T011,REVIEW,REVIEW,1
+washout 미입력 → NA,T011,NA,NA,1
+측정 병변 없음 → FAIL,T011,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T011,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T012,FAIL,FAIL,1
+ECOG 초과 → FAIL,T012,FAIL,FAIL,1
+ECOG 미입력 → ASK,T012,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T012 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T012 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T012 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T012 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T012 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T012 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T012 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T012 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T012 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T012,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T012,REVIEW,REVIEW,1
+washout 미입력 → NA,T012,NA,NA,1
+측정 병변 없음 → FAIL,T012,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T012,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T013,FAIL,FAIL,1
+ECOG 초과 → FAIL,T013,FAIL,FAIL,1
+ECOG 미입력 → ASK,T013,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T013 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T013 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T013 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T013 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T013 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T013 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T013 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T013 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T013 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T013,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T013,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T013,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T014,FAIL,FAIL,1
+ECOG 초과 → FAIL,T014,FAIL,FAIL,1
+ECOG 미입력 → ASK,T014,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T014 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T014 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T014 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T014 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T014 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T014 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T014 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T014 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T014 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T014,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T014,REVIEW,REVIEW,1
+washout 미입력 → NA,T014,NA,NA,1
+측정 병변 없음 → FAIL,T014,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T014,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T014,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T015,FAIL,FAIL,1
+ECOG 초과 → FAIL,T015,FAIL,FAIL,1
+ECOG 미입력 → ASK,T015,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T015 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T015 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T015 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T015 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T015 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T015 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T015 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T015 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T015 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T015,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T015,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T015,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T016,FAIL,FAIL,1
+ECOG 초과 → FAIL,T016,FAIL,FAIL,1
+ECOG 미입력 → ASK,T016,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T016 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T016 QTcF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T016 QTcF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T016 QTcF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T016 QTcF,NA,NA,1
+QTcF 기준 +20 ms → FAIL (10% 일괄 경계 회귀 방지),T016,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T016,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T016,REVIEW,REVIEW,1
+washout 미입력 → NA,T016,NA,NA,1
+측정 병변 없음 → FAIL,T016,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T016,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T016,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T017,FAIL,FAIL,1
+ECOG 초과 → FAIL,T017,FAIL,FAIL,1
+ECOG 미입력 → ASK,T017,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T017 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T017 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T017 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T017 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T017 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T017,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T017,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T017,REVIEW,REVIEW,1
+washout 미입력 → NA,T017,NA,NA,1
+측정 병변 없음 → FAIL,T017,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T017,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T018,FAIL,FAIL,1
+ECOG 초과 → FAIL,T018,FAIL,FAIL,1
+ECOG 미입력 → ASK,T018,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T018 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T018 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T018 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T018 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T018 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T018 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T018 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T018 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T018 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T018,ASK/PASS,PASS,1
+측정 병변 없음 → FAIL,T018,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T018,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T019,FAIL,FAIL,1
+ECOG 초과 → FAIL,T019,FAIL,FAIL,1
+ECOG 미입력 → ASK,T019,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T019 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T019 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T019 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T019 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T019 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T019 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T019 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T019 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T019 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T019,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T019,REVIEW,REVIEW,1
+washout 미입력 → NA,T019,NA,NA,1
+측정 병변 없음 → FAIL,T019,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T019,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T020,FAIL,FAIL,1
+ECOG 초과 → FAIL,T020,FAIL,FAIL,1
+ECOG 미입력 → ASK,T020,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T020 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T020 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T020 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T020 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T020 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T020,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T020,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T020,REVIEW,REVIEW,1
+washout 미입력 → NA,T020,NA,NA,1
+측정 병변 없음 → FAIL,T020,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T020,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T020,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T021,FAIL,FAIL,1
+ECOG 초과 → FAIL,T021,FAIL,FAIL,1
+ECOG 미입력 → ASK,T021,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T021 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T021 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T021 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T021 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T021 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T021 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T021 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T021 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T021 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T021,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T021,REVIEW,REVIEW,1
+washout 미입력 → NA,T021,NA,NA,1
+측정 병변 없음 → FAIL,T021,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T021,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T021,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T022,FAIL,FAIL,1
+나이 상한 초과 → FAIL,T022,FAIL,FAIL,1
+ECOG 초과 → FAIL,T022,FAIL,FAIL,1
+ECOG 미입력 → ASK,T022,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T022 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T022 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T022 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T022 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T022 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T022 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T022 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T022 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T022 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T022,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T022,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T022,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T023,FAIL,FAIL,1
+ECOG 초과 → FAIL,T023,FAIL,FAIL,1
+ECOG 미입력 → ASK,T023,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T023 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T023 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T023 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T023 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T023 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T023 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T023 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T023 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T023 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T023,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T023,REVIEW,REVIEW,1
+washout 미입력 → NA,T023,NA,NA,1
+측정 병변 없음 → FAIL,T023,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T023,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T024,FAIL,FAIL,1
+ECOG 초과 → FAIL,T024,FAIL,FAIL,1
+ECOG 미입력 → ASK,T024,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T024 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T024 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T024 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T024 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T024 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T024 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T024 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T024 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T024 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T024,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T024,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T024,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T025,FAIL,FAIL,1
+ECOG 초과 → FAIL,T025,FAIL,FAIL,1
+ECOG 미입력 → ASK,T025,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T025 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T025 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T025 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T025 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T025 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T025,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T025,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T025,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T025,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T026,FAIL,FAIL,1
+ECOG 초과 → FAIL,T026,FAIL,FAIL,1
+ECOG 미입력 → ASK,T026,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T026 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T026 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T026 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T026 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T026 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T026 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T026 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T026 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T026 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T026,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T026,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T026,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T027,FAIL,FAIL,1
+ECOG 초과 → FAIL,T027,FAIL,FAIL,1
+ECOG 미입력 → ASK,T027,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T027 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T027 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T027 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T027 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T027 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T027 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T027 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T027 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T027 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T027,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T027,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T027,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T028,FAIL,FAIL,1
+ECOG 초과 → FAIL,T028,FAIL,FAIL,1
+ECOG 미입력 → ASK,T028,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T028 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T028 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T028 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T028 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T028 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T028 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T028 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T028 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T028 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T028,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T028,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T028,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T029,FAIL,FAIL,1
+ECOG 초과 → FAIL,T029,FAIL,FAIL,1
+ECOG 미입력 → ASK,T029,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T029 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T029 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T029 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T029 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T029 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T029 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T029 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T029 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T029 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T029,ASK/PASS,PASS,1
+측정 병변 없음 → FAIL,T029,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T029,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T030,FAIL,FAIL,1
+ECOG 초과 → FAIL,T030,FAIL,FAIL,1
+ECOG 미입력 → ASK,T030,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T030 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T030 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T030 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T030 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T030 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T030 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T030 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T030 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T030 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T030,ASK/PASS,PASS,1
+측정 병변 없음 → FAIL,T030,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T030,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T031,FAIL,FAIL,1
+ECOG 초과 → FAIL,T031,FAIL,FAIL,1
+ECOG 미입력 → ASK,T031,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T031 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T031 QTcF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T031 QTcF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T031 QTcF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T031 QTcF,NA,NA,1
+QTcF 기준 +20 ms → FAIL (10% 일괄 경계 회귀 방지),T031,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T031,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T031,REVIEW,REVIEW,1
+washout 미입력 → NA,T031,NA,NA,1
+측정 병변 없음 → FAIL,T031,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T031,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T032,FAIL,FAIL,1
+나이 상한 초과 → FAIL,T032,FAIL,FAIL,1
+ECOG 초과 → FAIL,T032,FAIL,FAIL,1
+ECOG 미입력 → ASK,T032,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T032 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T032 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T032 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T032 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T032 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T032,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T032,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T032,REVIEW,REVIEW,1
+washout 미입력 → NA,T032,NA,NA,1
+측정 병변 없음 → FAIL,T032,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T032,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T033,FAIL,FAIL,1
+ECOG 초과 → FAIL,T033,FAIL,FAIL,1
+ECOG 미입력 → ASK,T033,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T033 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T033 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T033 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T033 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T033 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T033 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T033 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T033 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T033 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T033,ASK/PASS,ASK,1
+미치료 뇌전이 → FAIL,T033,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T034,FAIL,FAIL,1
+ECOG 초과 → FAIL,T034,FAIL,FAIL,1
+ECOG 미입력 → ASK,T034,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T034 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T034 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T034 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T034 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T034 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T034 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T034 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T034 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T034 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T034,ASK/PASS,ASK,1
+미치료 뇌전이 → FAIL,T034,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T035,FAIL,FAIL,1
+ECOG 초과 → FAIL,T035,FAIL,FAIL,1
+ECOG 미입력 → ASK,T035,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T035 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T035 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T035 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T035 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T035 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T035 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T035 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T035 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T035 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T035,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T035,REVIEW,REVIEW,1
+washout 미입력 → NA,T035,NA,NA,1
+측정 병변 없음 → FAIL,T035,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T035,FAIL,FAIL,1
+치료선: 재발/불응 환자 vs 숫자 기준 → REVIEW,T035,REVIEW,REVIEW,1
+나이 하한 미달 → FAIL,T036,FAIL,FAIL,1
+ECOG 초과 → FAIL,T036,FAIL,FAIL,1
+ECOG 미입력 → ASK,T036,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T036 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T036 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T036 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T036 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T036 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T036 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T036 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T036 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T036 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T036,ASK/PASS,ASK,1
+미치료 뇌전이 → FAIL,T036,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T037,FAIL,FAIL,1
+ECOG 초과 → FAIL,T037,FAIL,FAIL,1
+ECOG 미입력 → ASK,T037,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T037 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T037 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T037 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T037 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T037 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T037 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T037 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T037 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T037 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T037,ASK/PASS,ASK,1
+측정 병변 없음 → FAIL,T037,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T037,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T038,FAIL,FAIL,1
+ECOG 초과 → FAIL,T038,FAIL,FAIL,1
+ECOG 미입력 → ASK,T038,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T038 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T038 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T038 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T038 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T038 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T038 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T038 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T038 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T038 CrCl,NA,NA,1
+바이오마커 미입력 → ASK(목록 유지),T038,ASK/PASS,PASS,1
+측정 병변 없음 → FAIL,T038,FAIL,FAIL,1
+미치료 뇌전이 → FAIL,T038,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T039,FAIL,FAIL,1
+ECOG 초과 → FAIL,T039,FAIL,FAIL,1
+ECOG 미입력 → ASK,T039,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T039 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T039 QTcF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T039 QTcF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T039 QTcF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T039 QTcF,NA,NA,1
+QTcF 기준 +20 ms → FAIL (10% 일괄 경계 회귀 방지),T039,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T039,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T039,REVIEW,REVIEW,1
+washout 미입력 → NA,T039,NA,NA,1
+미치료 뇌전이 → FAIL,T039,FAIL,FAIL,1
+나이 하한 미달 → FAIL,T040,FAIL,FAIL,1
+나이 상한 초과 → FAIL,T040,FAIL,FAIL,1
+ECOG 초과 → FAIL,T040,FAIL,FAIL,1
+ECOG 미입력 → ASK,T040,ASK,ASK,1
+검사수치 크게 벗어남 → FAIL,T040 ANC,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 ANC,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 ANC,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 ANC,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 Platelet,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 Platelet,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 Platelet,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 Platelet,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 Hb,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 Hb,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 Hb,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 Hb,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 AST/ALT,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 AST/ALT,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 AST/ALT,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 AST/ALT,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 Bilirubin,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 Bilirubin,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 Bilirubin,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 Bilirubin,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 CrCl,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 CrCl,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 CrCl,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 CrCl,NA,NA,1
+검사수치 크게 벗어남 → FAIL,T040 LVEF,FAIL,FAIL,1
+검사수치 경계(허용폭 안) → REVIEW,T040 LVEF,REVIEW,REVIEW,1
+검사수치 정상 → PASS,T040 LVEF,PASS,PASS,1
+검사수치 미입력 → NA(스크리닝 확인),T040 LVEF,NA,NA,1
+LVEF 기준 −7 %p → FAIL (10% 일괄 경계 회귀 방지),T040,FAIL,FAIL,1
+바이오마커 미입력 → ASK(목록 유지),T040,ASK/PASS,ASK,1
+washout 미충족 → REVIEW(남은 일수),T040,REVIEW,REVIEW,1
+washout 미입력 → NA,T040,NA,NA,1
+미치료 뇌전이 → FAIL,T040,FAIL,FAIL,1
+종양 불문 과제 · 바이오마커 미상 → 목록 유지 + ASK,T019,ASK,ASK,1
+종양 불문 과제 · 다른 바이오마커 → 제외,T019,목록 없음,목록 없음,1
+유전자명 오타(KRAD) → REVIEW,T004,REVIEW,REVIEW,1

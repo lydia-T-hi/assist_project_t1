@@ -1,0 +1,101 @@
+[
+ {
+  "id": "new1",
+  "label": "줄바꿈된 본문, 문장형 기준",
+  "text": "임상연구 심의 신청 요약서\nIRB 과제번호: 2026-2001\n계획서 번호: VTX-118-203\n계획서 버전: Version 1.1 (2026-07-02)\n연구과제명: EGFR 변이 비소세포폐암에서 VTX-118의 제2상 임상시험\n연구책임자: ○○○\n목표 대상자 수: 전체 90명, 본원 11명\n\n선정기준\n1. 동의 시점의 나이가 만 20세 이상인 사람\n2. 전이성 비소세포폐암으로 확진되고 EGFR L858R 변이가 있는 사람\n3. 전이 단계에서 전신 치료를 한 번도 받지 않은 사람\n4. ECOG 점수가 1점 이하인 사람\n5. 골수 기능이 적절한 사람: 절대호중구수 1,500/mm³ 이상,\n   혈소판 100,000/mm³ 이상, 혈색소 90 g/L 이상\n6. 총빌리루빈이 정상 상한치의 1.5배 이하이고 AST와 ALT가 각각 정상 상한치의 3배 이하인 사람\n\n제외기준\n1. 조절되지 않는 중추신경계 전이가 있는 사람\n2. QTcB가 480 msec를 초과하는 사람\n3. 전신 치료가 필요한 자가면역질환이 있는 사람\n",
+  "gold": {
+   "irbNo": "2026-2001",
+   "protocolNo": "VTX-118-203",
+   "phase": "2상",
+   "target": "11",
+   "cancer": "폐암",
+   "biomarker": "EGFR L858R",
+   "line": "1차",
+   "ageMin": 20,
+   "ecog": "0–1",
+   "washout": null,
+   "immune": "자가면역",
+   "labs": {
+    "ANC": 1500,
+    "Platelet": 100000,
+    "Hb": 90,
+    "AST/ALT": 3,
+    "Bilirubin": 1.5
+   },
+   "dropped": 1
+  }
+ },
+ {
+  "id": "new2",
+  "label": "제외기준에만 적힌 검사 기준, 일 단위 휴약",
+  "text": "[연구계획서 요약]\nIRB 과제번호: 2026-2002\n계획서 번호: ORN-45-101\n임상시험 단계: 제1b/2상\n목표 대상자 수: 본원 8명\n\n선정기준\n- 만 19세부터 80세까지\n- BRAF V600E 변이가 있는 전이성 대장암\n- 표준 치료를 2회 이상 받은 후 진행한 환자\n- ECOG PS 0~2\n- 측정 가능 병변 보유\n\n제외기준\n- 호중구 < 1.0 × 10³/μL 또는 혈소판 < 75 × 10³/μL\n- 헤모글로빈 8.0 g/dL 미만\n- 총 빌리루빈 > 2 × ULN\n- eGFR < 45 mL/min/1.73m²\n- 시험약 투여 시작 전 28일 이내에 항암화학요법을 받은 경우\n- 고형 장기 이식을 받은 경우\n\n병용금지 약물\n- Itraconazole, ritonavir 등 CYP3A를 강하게 억제하는 약은 사용할 수 없음\n- 와파린은 주의\n",
+  "gold": {
+   "irbNo": "2026-2002",
+   "protocolNo": "ORN-45-101",
+   "phase": "1b/2상",
+   "target": "8",
+   "cancer": "대장암",
+   "biomarker": "BRAF V600E",
+   "line": "3차 이상",
+   "ageMin": 19,
+   "ecog": "0–2",
+   "washout": "4주",
+   "immune": "이식",
+   "labs": {
+    "ANC": 1.0,
+    "Platelet": 75,
+    "Hb": 8,
+    "Bilirubin": 2
+   },
+   "dropped": 0
+  }
+ },
+ {
+  "id": "new3",
+  "label": "영문, 로마 숫자 단계",
+  "text": "IRB No.: 2026-2003\nProtocol Number: QLB-9-302\nTitle: A randomized Phase III study of QLB-9 in patients with previously untreated, MSI-H or dMMR metastatic colorectal cancer\nTarget Enrollment: 400 globally; site: 15\nPrincipal Investigator: Dr. ○○○\n\nInclusion Criteria\n1. Male or female, 18 years of age or older\n2. Histologically confirmed metastatic colorectal cancer with MSI-H or dMMR status\n3. No prior systemic therapy for metastatic disease\n4. Eastern Cooperative Oncology Group (ECOG) performance status of 0 to 1\n5. Adequate organ function, defined as absolute neutrophil count of at least 1.5 x 10^9/L, platelet count >= 100 x 10^9/L, hemoglobin >= 90 g/L, ALT and AST <= 2.5 x ULN (<= 5 x ULN for patients with liver metastases), total bilirubin <= 1.5 x ULN\n\nExclusion Criteria\n1. Active autoimmune disease requiring systemic treatment within the past 2 years\n2. Prior allogeneic organ transplantation\n3. Live vaccine within 30 days of first dose\n",
+  "gold": {
+   "irbNo": "2026-2003",
+   "protocolNo": "QLB-9-302",
+   "phase": "3상",
+   "target": "15",
+   "cancer": "대장암",
+   "biomarker": "MSI-H",
+   "line": "1차",
+   "ageMin": 18,
+   "ecog": "0–1",
+   "washout": null,
+   "immune": "자가면역",
+   "labs": {
+    "ANC": 1.5,
+    "Platelet": 100,
+    "Hb": 90,
+    "AST/ALT": 2.5,
+    "Bilirubin": 1.5
+   },
+   "dropped": 1
+  }
+ },
+ {
+  "id": "new4",
+  "label": "유지요법, 기재가 적은 문서",
+  "text": "IRB 과제번호 : 2026-2004\n계획서 번호 : PRB-7-301\n임상시험 단계 : 제3상\n대상자 수 : 총 300명 (본원 6명)\n\n■ 선정기준\n○ 19세 이상\n○ BRCA1 또는 BRCA2 변이가 있는 고도 장액성 난소암\n○ 1차 백금 기반 화학요법에 반응한 후 유지요법 대상인 환자\n○ ECOG 0-1\n○ 혈색소 10 g/dL 이상 (최근 28일 이내 수혈 없음)\n\n■ 제외기준\n○ 무작위배정 전 3주 이내 항암제 투여\n○ 골수이형성증후군 병력\n\n■ 병용 금기 요법\n○ 자세한 내용은 계획서 본문 6.5절 참조\n",
+  "gold": {
+   "irbNo": "2026-2004",
+   "protocolNo": "PRB-7-301",
+   "phase": "3상",
+   "target": "6",
+   "cancer": "난소암",
+   "biomarker": "BRCA1",
+   "line": "유지",
+   "ageMin": 19,
+   "ecog": "0–1",
+   "washout": "3주",
+   "immune": null,
+   "labs": {
+    "Hb": 10
+   },
+   "dropped": 0
+  }
+ }
+]

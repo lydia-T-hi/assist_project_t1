@@ -1,0 +1,1156 @@
+﻿trial,profile,scenario,scenario_label,line,text,gold,gold_ingredient
+T001,CYP3A_SUB,mix,① 성분명 · 복합,1,Itraconazole 1T BID,prohibited,itraconazole
+T001,CYP3A_SUB,mix,① 성분명 · 복합,2,Posaconazole 1T BID,prohibited,posaconazole
+T001,CYP3A_SUB,mix,① 성분명 · 복합,3,Fluconazole 1T QD,caution,fluconazole
+T001,CYP3A_SUB,mix,① 성분명 · 복합,4,Ursodeoxycholic acid 1T QD,permitted,ursodeoxycholicacid
+T001,CYP3A_SUB,mix,① 성분명 · 복합,5,Entecavir 1T QD,permitted,entecavir
+T001,CYP3A_SUB,mix,① 성분명 · 복합,6,Bisoprolol 1T QD,permitted,bisoprolol
+T001,CYP3A_SUB,brand,② 상품명 · 한글,1,스포라녹스 1정 1일 2회,prohibited,itraconazole
+T001,CYP3A_SUB,brand,② 상품명 · 한글,2,플루코나졸 1정 1일 1회,caution,fluconazole
+T001,CYP3A_SUB,brand,② 상품명 · 한글,3,우루사 1정 1일 1회,permitted,ursodeoxycholicacid
+T001,CYP3A_SUB,brand,② 상품명 · 한글,4,Baraclude 1정 1일 1회,permitted,entecavir
+T001,CYP3A_SUB,brand,② 상품명 · 한글,5,콩코르 1정 1일 1회,permitted,bisoprolol
+T001,CYP3A_SUB,abbr,③ 약어 · 오타,1,Itracona 1T BID,prohibited,itraconazole
+T001,CYP3A_SUB,abbr,③ 약어 · 오타,2,Posac 1T QD,prohibited,posaconazole
+T001,CYP3A_SUB,abbr,③ 약어 · 오타,3,Urosdeoxycholic acid 1T QD,permitted,ursodeoxycholicacid
+T001,CYP3A_SUB,abbr,③ 약어 · 오타,4,Entecavir 1T QD,permitted,entecavir
+T001,CYP3A_SUB,abbr,③ 약어 · 오타,5,Bisoprolol 1T QD,permitted,bisoprolol
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,우르소데옥시콜산 1정 QD,permitted,ursodeoxycholicacid
+T001,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,엔테카비르 1정 QD,permitted,entecavir
+T001,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T001,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Ursodeoxycholic acid 1T QD,permitted,ursodeoxycholicacid
+T001,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Entecavir 1T QD,permitted,entecavir
+T001,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Bisoprolol 1T QD,permitted,bisoprolol
+T001,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Oxycodone 1T QD,permitted,oxycodone
+T001,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,미카펀긴 1T QD,permitted,micafungin
+T001,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Furosemide 1T QD,permitted,furosemide
+T001,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,설트랄린 1T QD,permitted,sertraline
+T001,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Acetaminophen 1T QD,permitted,acetaminophen
+T002,CYP3A_SUB,mix,① 성분명 · 복합,1,Ketoconazole 1T BID,prohibited,ketoconazole
+T002,CYP3A_SUB,mix,① 성분명 · 복합,2,Ritonavir 1T BID,prohibited,ritonavir
+T002,CYP3A_SUB,mix,① 성분명 · 복합,3,Diltiazem 1T QD,caution,diltiazem
+T002,CYP3A_SUB,mix,① 성분명 · 복합,4,Oxycodone 1T QD,permitted,oxycodone
+T002,CYP3A_SUB,mix,① 성분명 · 복합,5,Micafungin 1T QD,permitted,micafungin
+T002,CYP3A_SUB,mix,① 성분명 · 복합,6,Furosemide 1T QD,permitted,furosemide
+T002,CYP3A_SUB,brand,② 상품명 · 한글,1,케토코나졸 1정 1일 2회,prohibited,ketoconazole
+T002,CYP3A_SUB,brand,② 상품명 · 한글,2,딜티아젬 1정 1일 1회,caution,diltiazem
+T002,CYP3A_SUB,brand,② 상품명 · 한글,3,옥시코돈 1정 1일 1회,permitted,oxycodone
+T002,CYP3A_SUB,brand,② 상품명 · 한글,4,Mycamine 1정 1일 1회,permitted,micafungin
+T002,CYP3A_SUB,brand,② 상품명 · 한글,5,라식스 1정 1일 1회,permitted,furosemide
+T002,CYP3A_SUB,abbr,③ 약어 · 오타,1,Ketocona 1T BID,prohibited,ketoconazole
+T002,CYP3A_SUB,abbr,③ 약어 · 오타,2,Riton 1T QD,prohibited,ritonavir
+T002,CYP3A_SUB,abbr,③ 약어 · 오타,3,Oxcyodone 1T QD,permitted,oxycodone
+T002,CYP3A_SUB,abbr,③ 약어 · 오타,4,Micafungin 1T QD,permitted,micafungin
+T002,CYP3A_SUB,abbr,③ 약어 · 오타,5,Furosemide 1T QD,permitted,furosemide
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,옥시코돈 1정 QD,permitted,oxycodone
+T002,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,미카펀긴 1정 QD,permitted,micafungin
+T002,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T002,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Oxycodone 1T QD,permitted,oxycodone
+T002,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Micafungin 1T QD,permitted,micafungin
+T002,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Furosemide 1T QD,permitted,furosemide
+T002,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Tenofovir 1T QD,permitted,tenofovir
+T002,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,클로피도그렐 1T QD,permitted,clopidogrel
+T002,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Tamsulosin 1T QD,permitted,tamsulosin
+T002,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,라모트리진 1T QD,permitted,lamotrigine
+T002,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Aspirin 1T QD,permitted,aspirin
+T003,IMMUNE,mix,① 성분명 · 복합,1,Methylprednisolone 1T BID,prohibited,methylprednisolone
+T003,IMMUNE,mix,① 성분명 · 복합,2,Cyclosporine 1T BID,prohibited,cyclosporine
+T003,IMMUNE,mix,① 성분명 · 복합,3,Tenofovir 1T QD,permitted,tenofovir
+T003,IMMUNE,mix,① 성분명 · 복합,4,Clopidogrel 1T QD,permitted,clopidogrel
+T003,IMMUNE,mix,① 성분명 · 복합,5,Tamsulosin 1T QD,permitted,tamsulosin
+T003,IMMUNE,brand,② 상품명 · 한글,1,메드롤 1정 1일 2회,prohibited,methylprednisolone
+T003,IMMUNE,brand,② 상품명 · 한글,2,비리어드 1정 1일 1회,permitted,tenofovir
+T003,IMMUNE,brand,② 상품명 · 한글,3,Plavix 1정 1일 1회,permitted,clopidogrel
+T003,IMMUNE,brand,② 상품명 · 한글,4,하루날 1정 1일 1회,permitted,tamsulosin
+T003,IMMUNE,abbr,③ 약어 · 오타,1,Methylpredni 1T BID,prohibited,methylprednisolone
+T003,IMMUNE,abbr,③ 약어 · 오타,2,Cyclo 1T QD,prohibited,cyclosporine
+T003,IMMUNE,abbr,③ 약어 · 오타,3,Teonfovir 1T QD,permitted,tenofovir
+T003,IMMUNE,abbr,③ 약어 · 오타,4,Clopidogrel 1T QD,permitted,clopidogrel
+T003,IMMUNE,abbr,③ 약어 · 오타,5,Tamsulosin 1T QD,permitted,tamsulosin
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,테노포비르 1정 QD,permitted,tenofovir
+T003,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,클로피도그렐 1정 QD,permitted,clopidogrel
+T003,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T003,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Tenofovir 1T QD,permitted,tenofovir
+T003,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Clopidogrel 1T QD,permitted,clopidogrel
+T003,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Tamsulosin 1T QD,permitted,tamsulosin
+T003,IMMUNE,clean,⑥ 문제 없는 목록,1,Entecavir 1T QD,permitted,entecavir
+T003,IMMUNE,clean,⑥ 문제 없는 목록,2,비소프롤롤 1T QD,permitted,bisoprolol
+T003,IMMUNE,clean,⑥ 문제 없는 목록,3,Pregabalin 1T QD,permitted,pregabalin
+T003,IMMUNE,clean,⑥ 문제 없는 목록,4,레비티라세탐 1T QD,permitted,levetiracetam
+T003,IMMUNE,clean,⑥ 문제 없는 목록,5,Levothyroxine 1T QD,permitted,levothyroxine
+T004,CYP3A_QT,mix,① 성분명 · 복합,1,Posaconazole 1T BID,prohibited,posaconazole
+T004,CYP3A_QT,mix,① 성분명 · 복합,2,Rifampin 1T BID,prohibited,rifampin
+T004,CYP3A_QT,mix,① 성분명 · 복합,3,Aprepitant 1T QD,caution,aprepitant
+T004,CYP3A_QT,mix,① 성분명 · 복합,4,Entecavir 1T QD,permitted,entecavir
+T004,CYP3A_QT,mix,① 성분명 · 복합,5,Bisoprolol 1T QD,permitted,bisoprolol
+T004,CYP3A_QT,mix,① 성분명 · 복합,6,Pregabalin 1T QD,permitted,pregabalin
+T004,CYP3A_QT,brand,② 상품명 · 한글,1,녹사필 1정 1일 2회,prohibited,posaconazole
+T004,CYP3A_QT,brand,② 상품명 · 한글,2,아프레피탄트 1정 1일 1회,caution,aprepitant
+T004,CYP3A_QT,brand,② 상품명 · 한글,3,바라크루드 1정 1일 1회,permitted,entecavir
+T004,CYP3A_QT,brand,② 상품명 · 한글,4,Concor 1정 1일 1회,permitted,bisoprolol
+T004,CYP3A_QT,brand,② 상품명 · 한글,5,리리카 1정 1일 1회,permitted,pregabalin
+T004,CYP3A_QT,abbr,③ 약어 · 오타,1,Posacona 1T BID,prohibited,posaconazole
+T004,CYP3A_QT,abbr,③ 약어 · 오타,2,Rifam 1T QD,prohibited,rifampin
+T004,CYP3A_QT,abbr,③ 약어 · 오타,3,Enetcavir 1T QD,permitted,entecavir
+T004,CYP3A_QT,abbr,③ 약어 · 오타,4,Bisoprolol 1T QD,permitted,bisoprolol
+T004,CYP3A_QT,abbr,③ 약어 · 오타,5,Pregabalin 1T QD,permitted,pregabalin
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,5,엔테카비르 1정 QD,permitted,entecavir
+T004,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,6,비소프롤롤 1정 QD,permitted,bisoprolol
+T004,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T004,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,2,Entecavir 1T QD,permitted,entecavir
+T004,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,3,Bisoprolol 1T QD,permitted,bisoprolol
+T004,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,4,Pregabalin 1T QD,permitted,pregabalin
+T004,CYP3A_QT,clean,⑥ 문제 없는 목록,1,Micafungin 1T QD,permitted,micafungin
+T004,CYP3A_QT,clean,⑥ 문제 없는 목록,2,푸로세미드 1T QD,permitted,furosemide
+T004,CYP3A_QT,clean,⑥ 문제 없는 목록,3,Sertraline 1T QD,permitted,sertraline
+T004,CYP3A_QT,clean,⑥ 문제 없는 목록,4,아세트아미노펜 1T QD,permitted,acetaminophen
+T004,CYP3A_QT,clean,⑥ 문제 없는 목록,5,Rosuvastatin 1T QD,permitted,rosuvastatin
+T005,LOW,mix,① 성분명 · 복합,1,Micafungin 1T QD,permitted,micafungin
+T005,LOW,mix,① 성분명 · 복합,2,Furosemide 1T QD,permitted,furosemide
+T005,LOW,mix,① 성분명 · 복합,3,Sertraline 1T QD,permitted,sertraline
+T005,LOW,brand,② 상품명 · 한글,1,마이카민 1정 1일 1회,permitted,micafungin
+T005,LOW,brand,② 상품명 · 한글,2,Lasix 1정 1일 1회,permitted,furosemide
+T005,LOW,brand,② 상품명 · 한글,3,졸로푸트 1정 1일 1회,permitted,sertraline
+T005,LOW,abbr,③ 약어 · 오타,1,Miacfungin 1T QD,permitted,micafungin
+T005,LOW,abbr,③ 약어 · 오타,2,Furosemide 1T QD,permitted,furosemide
+T005,LOW,abbr,③ 약어 · 오타,3,Sertraline 1T QD,permitted,sertraline
+T005,LOW,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T005,LOW,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T005,LOW,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T005,LOW,edge,④ 지식베이스 밖 · 미평가,4,미카펀긴 1정 QD,permitted,micafungin
+T005,LOW,edge,④ 지식베이스 밖 · 미평가,5,푸로세미드 1정 QD,permitted,furosemide
+T005,LOW,confus,⑤ 한글 혼동 표기 단독,1,Micafungin 1T QD,permitted,micafungin
+T005,LOW,confus,⑤ 한글 혼동 표기 단독,2,Furosemide 1T QD,permitted,furosemide
+T005,LOW,confus,⑤ 한글 혼동 표기 단독,3,Sertraline 1T QD,permitted,sertraline
+T005,LOW,clean,⑥ 문제 없는 목록,1,Clopidogrel 1T QD,permitted,clopidogrel
+T005,LOW,clean,⑥ 문제 없는 목록,2,탐스로신 1T QD,permitted,tamsulosin
+T005,LOW,clean,⑥ 문제 없는 목록,3,Lamotrigine 1T QD,permitted,lamotrigine
+T005,LOW,clean,⑥ 문제 없는 목록,4,아스피린 1T QD,permitted,aspirin
+T005,LOW,clean,⑥ 문제 없는 목록,5,Atorvastatin 1T QD,permitted,atorvastatin
+T006,CYP3A_SUB,mix,① 성분명 · 복합,1,Cobicistat 1T BID,prohibited,cobicistat
+T006,CYP3A_SUB,mix,① 성분명 · 복합,2,Phenytoin 1T BID,prohibited,phenytoin
+T006,CYP3A_SUB,mix,① 성분명 · 복합,3,Efavirenz 1T QD,caution,efavirenz
+T006,CYP3A_SUB,mix,① 성분명 · 복합,4,Clopidogrel 1T QD,permitted,clopidogrel
+T006,CYP3A_SUB,mix,① 성분명 · 복합,5,Tamsulosin 1T QD,permitted,tamsulosin
+T006,CYP3A_SUB,mix,① 성분명 · 복합,6,Lamotrigine 1T QD,permitted,lamotrigine
+T006,CYP3A_SUB,brand,② 상품명 · 한글,1,코비시스타트 1정 1일 2회,prohibited,cobicistat
+T006,CYP3A_SUB,brand,② 상품명 · 한글,2,에파비렌즈 1정 1일 1회,caution,efavirenz
+T006,CYP3A_SUB,brand,② 상품명 · 한글,3,플라빅스 1정 1일 1회,permitted,clopidogrel
+T006,CYP3A_SUB,brand,② 상품명 · 한글,4,Harnal 1정 1일 1회,permitted,tamsulosin
+T006,CYP3A_SUB,brand,② 상품명 · 한글,5,라믹탈 1정 1일 1회,permitted,lamotrigine
+T006,CYP3A_SUB,abbr,③ 약어 · 오타,1,Cobicis 1T BID,prohibited,cobicistat
+T006,CYP3A_SUB,abbr,③ 약어 · 오타,2,Pheny 1T QD,prohibited,phenytoin
+T006,CYP3A_SUB,abbr,③ 약어 · 오타,3,Clpoidogrel 1T QD,permitted,clopidogrel
+T006,CYP3A_SUB,abbr,③ 약어 · 오타,4,Tamsulosin 1T QD,permitted,tamsulosin
+T006,CYP3A_SUB,abbr,③ 약어 · 오타,5,Lamotrigine 1T QD,permitted,lamotrigine
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,클로피도그렐 1정 QD,permitted,clopidogrel
+T006,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,탐스로신 1정 QD,permitted,tamsulosin
+T006,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T006,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Clopidogrel 1T QD,permitted,clopidogrel
+T006,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Tamsulosin 1T QD,permitted,tamsulosin
+T006,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Lamotrigine 1T QD,permitted,lamotrigine
+T006,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Bisoprolol 1T QD,permitted,bisoprolol
+T006,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,프레가발린 1T QD,permitted,pregabalin
+T006,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Levetiracetam 1T QD,permitted,levetiracetam
+T006,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,레보티록신 1T QD,permitted,levothyroxine
+T006,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Losartan 1T QD,permitted,losartan
+T007,IMMUNE,mix,① 성분명 · 복합,1,Sirolimus 1T BID,prohibited,sirolimus
+T007,IMMUNE,mix,① 성분명 · 복합,2,Azathioprine 1T BID,prohibited,azathioprine
+T007,IMMUNE,mix,① 성분명 · 복합,3,Bisoprolol 1T QD,permitted,bisoprolol
+T007,IMMUNE,mix,① 성분명 · 복합,4,Pregabalin 1T QD,permitted,pregabalin
+T007,IMMUNE,mix,① 성분명 · 복합,5,Levetiracetam 1T QD,permitted,levetiracetam
+T007,IMMUNE,brand,② 상품명 · 한글,1,라파뮨 1정 1일 2회,prohibited,sirolimus
+T007,IMMUNE,brand,② 상품명 · 한글,2,콩코르 1정 1일 1회,permitted,bisoprolol
+T007,IMMUNE,brand,② 상품명 · 한글,3,Lyrica 1정 1일 1회,permitted,pregabalin
+T007,IMMUNE,brand,② 상품명 · 한글,4,케프라 1정 1일 1회,permitted,levetiracetam
+T007,IMMUNE,abbr,③ 약어 · 오타,1,Siroli 1T BID,prohibited,sirolimus
+T007,IMMUNE,abbr,③ 약어 · 오타,2,Azath 1T QD,prohibited,azathioprine
+T007,IMMUNE,abbr,③ 약어 · 오타,3,Biosprolol 1T QD,permitted,bisoprolol
+T007,IMMUNE,abbr,③ 약어 · 오타,4,Pregabalin 1T QD,permitted,pregabalin
+T007,IMMUNE,abbr,③ 약어 · 오타,5,Levetiracetam 1T QD,permitted,levetiracetam
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,비소프롤롤 1정 QD,permitted,bisoprolol
+T007,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,프레가발린 1정 QD,permitted,pregabalin
+T007,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T007,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Bisoprolol 1T QD,permitted,bisoprolol
+T007,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Pregabalin 1T QD,permitted,pregabalin
+T007,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Levetiracetam 1T QD,permitted,levetiracetam
+T007,IMMUNE,clean,⑥ 문제 없는 목록,1,Furosemide 1T QD,permitted,furosemide
+T007,IMMUNE,clean,⑥ 문제 없는 목록,2,설트랄린 1T QD,permitted,sertraline
+T007,IMMUNE,clean,⑥ 문제 없는 목록,3,Acetaminophen 1T QD,permitted,acetaminophen
+T007,IMMUNE,clean,⑥ 문제 없는 목록,4,로수바스타틴 1T QD,permitted,rosuvastatin
+T007,IMMUNE,clean,⑥ 문제 없는 목록,5,Amlodipine 1T QD,permitted,amlodipine
+T008,CYP3A_SUB,mix,① 성분명 · 복합,1,Carbamazepine 1T BID,prohibited,carbamazepine
+T008,CYP3A_SUB,mix,① 성분명 · 복합,2,St. John's wort 1T BID,prohibited,stjohnswort
+T008,CYP3A_SUB,mix,① 성분명 · 복합,3,Bosentan 1T QD,caution,bosentan
+T008,CYP3A_SUB,mix,① 성분명 · 복합,4,Furosemide 1T QD,permitted,furosemide
+T008,CYP3A_SUB,mix,① 성분명 · 복합,5,Sertraline 1T QD,permitted,sertraline
+T008,CYP3A_SUB,mix,① 성분명 · 복합,6,Acetaminophen 1T QD,permitted,acetaminophen
+T008,CYP3A_SUB,brand,② 상품명 · 한글,1,테그레톨 1정 1일 2회,prohibited,carbamazepine
+T008,CYP3A_SUB,brand,② 상품명 · 한글,2,보센탄 1정 1일 1회,caution,bosentan
+T008,CYP3A_SUB,brand,② 상품명 · 한글,3,라식스 1정 1일 1회,permitted,furosemide
+T008,CYP3A_SUB,brand,② 상품명 · 한글,4,Zoloft 1정 1일 1회,permitted,sertraline
+T008,CYP3A_SUB,brand,② 상품명 · 한글,5,타이레놀 1정 1일 1회,permitted,acetaminophen
+T008,CYP3A_SUB,abbr,③ 약어 · 오타,1,Carbamaze 1T BID,prohibited,carbamazepine
+T008,CYP3A_SUB,abbr,③ 약어 · 오타,2,St. J 1T QD,prohibited,stjohnswort
+T008,CYP3A_SUB,abbr,③ 약어 · 오타,3,Fuorsemide 1T QD,permitted,furosemide
+T008,CYP3A_SUB,abbr,③ 약어 · 오타,4,Sertraline 1T QD,permitted,sertraline
+T008,CYP3A_SUB,abbr,③ 약어 · 오타,5,Acetaminophen 1T QD,permitted,acetaminophen
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,푸로세미드 1정 QD,permitted,furosemide
+T008,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,설트랄린 1정 QD,permitted,sertraline
+T008,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T008,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Furosemide 1T QD,permitted,furosemide
+T008,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Sertraline 1T QD,permitted,sertraline
+T008,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Acetaminophen 1T QD,permitted,acetaminophen
+T008,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Tamsulosin 1T QD,permitted,tamsulosin
+T008,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,라모트리진 1T QD,permitted,lamotrigine
+T008,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Aspirin 1T QD,permitted,aspirin
+T008,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,아토르바스타틴 1T QD,permitted,atorvastatin
+T008,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Metformin 1T QD,permitted,metformin
+T009,CYP3A_SUB,mix,① 성분명 · 복합,1,Phenytoin 1T BID,prohibited,phenytoin
+T009,CYP3A_SUB,mix,① 성분명 · 복합,2,Clarithromycin 1T BID,prohibited,clarithromycin
+T009,CYP3A_SUB,mix,① 성분명 · 복합,3,Erythromycin 1T QD,caution,erythromycin
+T009,CYP3A_SUB,mix,① 성분명 · 복합,4,Tamsulosin 1T QD,permitted,tamsulosin
+T009,CYP3A_SUB,mix,① 성분명 · 복합,5,Lamotrigine 1T QD,permitted,lamotrigine
+T009,CYP3A_SUB,mix,① 성분명 · 복합,6,Aspirin 1T QD,permitted,aspirin
+T009,CYP3A_SUB,brand,② 상품명 · 한글,1,페니토인 1정 1일 2회,prohibited,phenytoin
+T009,CYP3A_SUB,brand,② 상품명 · 한글,2,에리트로마이신 1정 1일 1회,caution,erythromycin
+T009,CYP3A_SUB,brand,② 상품명 · 한글,3,하루날 1정 1일 1회,permitted,tamsulosin
+T009,CYP3A_SUB,brand,② 상품명 · 한글,4,Lamictal 1정 1일 1회,permitted,lamotrigine
+T009,CYP3A_SUB,brand,② 상품명 · 한글,5,아스피린 1정 1일 1회,permitted,aspirin
+T009,CYP3A_SUB,abbr,③ 약어 · 오타,1,Phenyt 1T BID,prohibited,phenytoin
+T009,CYP3A_SUB,abbr,③ 약어 · 오타,2,Clari 1T QD,prohibited,clarithromycin
+T009,CYP3A_SUB,abbr,③ 약어 · 오타,3,Tasmulosin 1T QD,permitted,tamsulosin
+T009,CYP3A_SUB,abbr,③ 약어 · 오타,4,Lamotrigine 1T QD,permitted,lamotrigine
+T009,CYP3A_SUB,abbr,③ 약어 · 오타,5,Aspirin 1T QD,permitted,aspirin
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,탐스로신 1정 QD,permitted,tamsulosin
+T009,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,라모트리진 1정 QD,permitted,lamotrigine
+T009,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T009,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Tamsulosin 1T QD,permitted,tamsulosin
+T009,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Lamotrigine 1T QD,permitted,lamotrigine
+T009,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Aspirin 1T QD,permitted,aspirin
+T009,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Pregabalin 1T QD,permitted,pregabalin
+T009,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,레비티라세탐 1T QD,permitted,levetiracetam
+T009,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Levothyroxine 1T QD,permitted,levothyroxine
+T009,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,로사르탄 1T QD,permitted,losartan
+T009,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Azithromycin 1T QD,permitted,azithromycin
+T010,CYP3A_ACID,mix,① 성분명 · 복합,1,Enzalutamide 1T BID,prohibited,enzalutamide
+T010,CYP3A_ACID,mix,① 성분명 · 복합,2,Esomeprazole 1T BID,prohibited,esomeprazole
+T010,CYP3A_ACID,mix,① 성분명 · 복합,3,Erythromycin 1T QD,caution,erythromycin
+T010,CYP3A_ACID,mix,① 성분명 · 복합,4,Pregabalin 1T QD,permitted,pregabalin
+T010,CYP3A_ACID,mix,① 성분명 · 복합,5,Levetiracetam 1T QD,permitted,levetiracetam
+T010,CYP3A_ACID,mix,① 성분명 · 복합,6,Levothyroxine 1T QD,permitted,levothyroxine
+T010,CYP3A_ACID,brand,② 상품명 · 한글,1,엑스탄디 1정 1일 2회,prohibited,enzalutamide
+T010,CYP3A_ACID,brand,② 상품명 · 한글,2,에리트로마이신 1정 1일 1회,caution,erythromycin
+T010,CYP3A_ACID,brand,② 상품명 · 한글,3,리리카 1정 1일 1회,permitted,pregabalin
+T010,CYP3A_ACID,brand,② 상품명 · 한글,4,Keppra 1정 1일 1회,permitted,levetiracetam
+T010,CYP3A_ACID,brand,② 상품명 · 한글,5,씬지로이드 1정 1일 1회,permitted,levothyroxine
+T010,CYP3A_ACID,abbr,③ 약어 · 오타,1,Enzaluta 1T BID,prohibited,enzalutamide
+T010,CYP3A_ACID,abbr,③ 약어 · 오타,2,Esome 1T QD,prohibited,esomeprazole
+T010,CYP3A_ACID,abbr,③ 약어 · 오타,3,Prgeabalin 1T QD,permitted,pregabalin
+T010,CYP3A_ACID,abbr,③ 약어 · 오타,4,Levetiracetam 1T QD,permitted,levetiracetam
+T010,CYP3A_ACID,abbr,③ 약어 · 오타,5,Levothyroxine 1T QD,permitted,levothyroxine
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,5,프레가발린 1정 QD,permitted,pregabalin
+T010,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,6,레비티라세탐 1정 QD,permitted,levetiracetam
+T010,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T010,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,2,Pregabalin 1T QD,permitted,pregabalin
+T010,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,3,Levetiracetam 1T QD,permitted,levetiracetam
+T010,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,4,Levothyroxine 1T QD,permitted,levothyroxine
+T010,CYP3A_ACID,clean,⑥ 문제 없는 목록,1,Sertraline 1T QD,permitted,sertraline
+T010,CYP3A_ACID,clean,⑥ 문제 없는 목록,2,아세트아미노펜 1T QD,permitted,acetaminophen
+T010,CYP3A_ACID,clean,⑥ 문제 없는 목록,3,Rosuvastatin 1T QD,permitted,rosuvastatin
+T010,CYP3A_ACID,clean,⑥ 문제 없는 목록,4,암로디핀 1T QD,permitted,amlodipine
+T010,CYP3A_ACID,clean,⑥ 문제 없는 목록,5,Levofloxacin 1T QD,permitted,levofloxacin
+T011,CYP3A_ACID,mix,① 성분명 · 복합,1,St. John's wort 1T BID,prohibited,stjohnswort
+T011,CYP3A_ACID,mix,① 성분명 · 복합,2,Pantoprazole 1T BID,prohibited,pantoprazole
+T011,CYP3A_ACID,mix,① 성분명 · 복합,3,Fluconazole 1T QD,caution,fluconazole
+T011,CYP3A_ACID,mix,① 성분명 · 복합,4,Sertraline 1T QD,permitted,sertraline
+T011,CYP3A_ACID,mix,① 성분명 · 복합,5,Acetaminophen 1T QD,permitted,acetaminophen
+T011,CYP3A_ACID,mix,① 성분명 · 복합,6,Rosuvastatin 1T QD,permitted,rosuvastatin
+T011,CYP3A_ACID,brand,② 상품명 · 한글,1,세인트존스워트 1정 1일 2회,prohibited,stjohnswort
+T011,CYP3A_ACID,brand,② 상품명 · 한글,2,플루코나졸 1정 1일 1회,caution,fluconazole
+T011,CYP3A_ACID,brand,② 상품명 · 한글,3,졸로푸트 1정 1일 1회,permitted,sertraline
+T011,CYP3A_ACID,brand,② 상품명 · 한글,4,Tylenol 1정 1일 1회,permitted,acetaminophen
+T011,CYP3A_ACID,brand,② 상품명 · 한글,5,크레스토 1정 1일 1회,permitted,rosuvastatin
+T011,CYP3A_ACID,abbr,③ 약어 · 오타,1,St. John's 1T BID,prohibited,stjohnswort
+T011,CYP3A_ACID,abbr,③ 약어 · 오타,2,Panto 1T QD,prohibited,pantoprazole
+T011,CYP3A_ACID,abbr,③ 약어 · 오타,3,Setrraline 1T QD,permitted,sertraline
+T011,CYP3A_ACID,abbr,③ 약어 · 오타,4,Acetaminophen 1T QD,permitted,acetaminophen
+T011,CYP3A_ACID,abbr,③ 약어 · 오타,5,Rosuvastatin 1T QD,permitted,rosuvastatin
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,5,설트랄린 1정 QD,permitted,sertraline
+T011,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,6,아세트아미노펜 1정 QD,permitted,acetaminophen
+T011,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T011,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,2,Sertraline 1T QD,permitted,sertraline
+T011,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,3,Acetaminophen 1T QD,permitted,acetaminophen
+T011,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,4,Rosuvastatin 1T QD,permitted,rosuvastatin
+T011,CYP3A_ACID,clean,⑥ 문제 없는 목록,1,Lamotrigine 1T QD,permitted,lamotrigine
+T011,CYP3A_ACID,clean,⑥ 문제 없는 목록,2,아스피린 1T QD,permitted,aspirin
+T011,CYP3A_ACID,clean,⑥ 문제 없는 목록,3,Atorvastatin 1T QD,permitted,atorvastatin
+T011,CYP3A_ACID,clean,⑥ 문제 없는 목록,4,메트포르민 1T QD,permitted,metformin
+T011,CYP3A_ACID,clean,⑥ 문제 없는 목록,5,Haloperidol 1T QD,permitted,haloperidol
+T012,CYP3A_ACID,mix,① 성분명 · 복합,1,Omeprazole 1T BID,prohibited,omeprazole
+T012,CYP3A_ACID,mix,① 성분명 · 복합,2,Lansoprazole 1T BID,prohibited,lansoprazole
+T012,CYP3A_ACID,mix,① 성분명 · 복합,3,Diltiazem 1T QD,caution,diltiazem
+T012,CYP3A_ACID,mix,① 성분명 · 복합,4,Lamotrigine 1T QD,permitted,lamotrigine
+T012,CYP3A_ACID,mix,① 성분명 · 복합,5,Aspirin 1T QD,permitted,aspirin
+T012,CYP3A_ACID,mix,① 성분명 · 복합,6,Atorvastatin 1T QD,permitted,atorvastatin
+T012,CYP3A_ACID,brand,② 상품명 · 한글,1,로섹 1정 1일 2회,prohibited,omeprazole
+T012,CYP3A_ACID,brand,② 상품명 · 한글,2,딜티아젬 1정 1일 1회,caution,diltiazem
+T012,CYP3A_ACID,brand,② 상품명 · 한글,3,라믹탈 1정 1일 1회,permitted,lamotrigine
+T012,CYP3A_ACID,brand,② 상품명 · 한글,4,Aspirin 1정 1일 1회,permitted,aspirin
+T012,CYP3A_ACID,brand,② 상품명 · 한글,5,리피토 1정 1일 1회,permitted,atorvastatin
+T012,CYP3A_ACID,abbr,③ 약어 · 오타,1,Omepraz 1T BID,prohibited,omeprazole
+T012,CYP3A_ACID,abbr,③ 약어 · 오타,2,Lanso 1T QD,prohibited,lansoprazole
+T012,CYP3A_ACID,abbr,③ 약어 · 오타,3,Laomtrigine 1T QD,permitted,lamotrigine
+T012,CYP3A_ACID,abbr,③ 약어 · 오타,4,Aspirin 1T QD,permitted,aspirin
+T012,CYP3A_ACID,abbr,③ 약어 · 오타,5,Atorvastatin 1T QD,permitted,atorvastatin
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,5,라모트리진 1정 QD,permitted,lamotrigine
+T012,CYP3A_ACID,edge,④ 지식베이스 밖 · 미평가,6,아스피린 1정 QD,permitted,aspirin
+T012,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T012,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,2,Lamotrigine 1T QD,permitted,lamotrigine
+T012,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,3,Aspirin 1T QD,permitted,aspirin
+T012,CYP3A_ACID,confus,⑤ 한글 혼동 표기 단독,4,Atorvastatin 1T QD,permitted,atorvastatin
+T012,CYP3A_ACID,clean,⑥ 문제 없는 목록,1,Levetiracetam 1T QD,permitted,levetiracetam
+T012,CYP3A_ACID,clean,⑥ 문제 없는 목록,2,레보티록신 1T QD,permitted,levothyroxine
+T012,CYP3A_ACID,clean,⑥ 문제 없는 목록,3,Losartan 1T QD,permitted,losartan
+T012,CYP3A_ACID,clean,⑥ 문제 없는 목록,4,아지트로마이신 1T QD,permitted,azithromycin
+T012,CYP3A_ACID,clean,⑥ 문제 없는 목록,5,Escitalopram 1T QD,permitted,escitalopram
+T013,IMMUNE,mix,① 성분명 · 복합,1,Prednisone 1T BID,prohibited,prednisone
+T013,IMMUNE,mix,① 성분명 · 복합,2,Hydrocortisone 1T BID,prohibited,hydrocortisone
+T013,IMMUNE,mix,① 성분명 · 복합,3,Levetiracetam 1T QD,permitted,levetiracetam
+T013,IMMUNE,mix,① 성분명 · 복합,4,Levothyroxine 1T QD,permitted,levothyroxine
+T013,IMMUNE,mix,① 성분명 · 복합,5,Losartan 1T QD,permitted,losartan
+T013,IMMUNE,brand,② 상품명 · 한글,1,프레드니손 1정 1일 2회,prohibited,prednisone
+T013,IMMUNE,brand,② 상품명 · 한글,2,케프라 1정 1일 1회,permitted,levetiracetam
+T013,IMMUNE,brand,② 상품명 · 한글,3,Synthyroid 1정 1일 1회,permitted,levothyroxine
+T013,IMMUNE,brand,② 상품명 · 한글,4,코자 1정 1일 1회,permitted,losartan
+T013,IMMUNE,abbr,③ 약어 · 오타,1,Prednis 1T BID,prohibited,prednisone
+T013,IMMUNE,abbr,③ 약어 · 오타,2,Hydro 1T QD,prohibited,hydrocortisone
+T013,IMMUNE,abbr,③ 약어 · 오타,3,Leevtiracetam 1T QD,permitted,levetiracetam
+T013,IMMUNE,abbr,③ 약어 · 오타,4,Levothyroxine 1T QD,permitted,levothyroxine
+T013,IMMUNE,abbr,③ 약어 · 오타,5,Losartan 1T QD,permitted,losartan
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,레비티라세탐 1정 QD,permitted,levetiracetam
+T013,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,레보티록신 1정 QD,permitted,levothyroxine
+T013,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T013,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Levetiracetam 1T QD,permitted,levetiracetam
+T013,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Levothyroxine 1T QD,permitted,levothyroxine
+T013,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Losartan 1T QD,permitted,losartan
+T013,IMMUNE,clean,⑥ 문제 없는 목록,1,Acetaminophen 1T QD,permitted,acetaminophen
+T013,IMMUNE,clean,⑥ 문제 없는 목록,2,로수바스타틴 1T QD,permitted,rosuvastatin
+T013,IMMUNE,clean,⑥ 문제 없는 목록,3,Amlodipine 1T QD,permitted,amlodipine
+T013,IMMUNE,clean,⑥ 문제 없는 목록,4,레보플록사신 1T QD,permitted,levofloxacin
+T013,IMMUNE,clean,⑥ 문제 없는 목록,5,Ondansetron 1T QD,permitted,ondansetron
+T014,CHEMO,mix,① 성분명 · 복합,1,Rivaroxaban 1T QD,caution,rivaroxaban
+T014,CHEMO,mix,① 성분명 · 복합,2,Acetaminophen 1T QD,permitted,acetaminophen
+T014,CHEMO,mix,① 성분명 · 복합,3,Rosuvastatin 1T QD,permitted,rosuvastatin
+T014,CHEMO,mix,① 성분명 · 복합,4,Amlodipine 1T QD,permitted,amlodipine
+T014,CHEMO,brand,② 상품명 · 한글,1,리바록사반 1정 1일 1회,caution,rivaroxaban
+T014,CHEMO,brand,② 상품명 · 한글,2,타이레놀 1정 1일 1회,permitted,acetaminophen
+T014,CHEMO,brand,② 상품명 · 한글,3,Crestor 1정 1일 1회,permitted,rosuvastatin
+T014,CHEMO,brand,② 상품명 · 한글,4,노바스크 1정 1일 1회,permitted,amlodipine
+T014,CHEMO,abbr,③ 약어 · 오타,1,Rivar 1T QD,caution,rivaroxaban
+T014,CHEMO,abbr,③ 약어 · 오타,2,Acteaminophen 1T QD,permitted,acetaminophen
+T014,CHEMO,abbr,③ 약어 · 오타,3,Rosuvastatin 1T QD,permitted,rosuvastatin
+T014,CHEMO,abbr,③ 약어 · 오타,4,Amlodipine 1T QD,permitted,amlodipine
+T014,CHEMO,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T014,CHEMO,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T014,CHEMO,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T014,CHEMO,edge,④ 지식베이스 밖 · 미평가,4,아세트아미노펜 1정 QD,permitted,acetaminophen
+T014,CHEMO,edge,④ 지식베이스 밖 · 미평가,5,로수바스타틴 1정 QD,permitted,rosuvastatin
+T014,CHEMO,confus,⑤ 한글 혼동 표기 단독,1,Acetaminophen 1T QD,permitted,acetaminophen
+T014,CHEMO,confus,⑤ 한글 혼동 표기 단독,2,Rosuvastatin 1T QD,permitted,rosuvastatin
+T014,CHEMO,confus,⑤ 한글 혼동 표기 단독,3,Amlodipine 1T QD,permitted,amlodipine
+T014,CHEMO,clean,⑥ 문제 없는 목록,1,Aspirin 1T QD,permitted,aspirin
+T014,CHEMO,clean,⑥ 문제 없는 목록,2,아토르바스타틴 1T QD,permitted,atorvastatin
+T014,CHEMO,clean,⑥ 문제 없는 목록,3,Metformin 1T QD,permitted,metformin
+T014,CHEMO,clean,⑥ 문제 없는 목록,4,할로페리돌 1T QD,permitted,haloperidol
+T014,CHEMO,clean,⑥ 문제 없는 목록,5,Amiodarone 1T QD,permitted,amiodarone
+T015,IMMUNE,mix,① 성분명 · 복합,1,Methylprednisolone 1T BID,prohibited,methylprednisolone
+T015,IMMUNE,mix,① 성분명 · 복합,2,Cyclosporine 1T BID,prohibited,cyclosporine
+T015,IMMUNE,mix,① 성분명 · 복합,3,Aspirin 1T QD,permitted,aspirin
+T015,IMMUNE,mix,① 성분명 · 복합,4,Atorvastatin 1T QD,permitted,atorvastatin
+T015,IMMUNE,mix,① 성분명 · 복합,5,Metformin 1T QD,permitted,metformin
+T015,IMMUNE,brand,② 상품명 · 한글,1,메드롤 1정 1일 2회,prohibited,methylprednisolone
+T015,IMMUNE,brand,② 상품명 · 한글,2,아스피린 1정 1일 1회,permitted,aspirin
+T015,IMMUNE,brand,② 상품명 · 한글,3,Lipitor 1정 1일 1회,permitted,atorvastatin
+T015,IMMUNE,brand,② 상품명 · 한글,4,다이아벡스 1정 1일 1회,permitted,metformin
+T015,IMMUNE,abbr,③ 약어 · 오타,1,Methylpredni 1T BID,prohibited,methylprednisolone
+T015,IMMUNE,abbr,③ 약어 · 오타,2,Cyclo 1T QD,prohibited,cyclosporine
+T015,IMMUNE,abbr,③ 약어 · 오타,3,Asiprin 1T QD,permitted,aspirin
+T015,IMMUNE,abbr,③ 약어 · 오타,4,Atorvastatin 1T QD,permitted,atorvastatin
+T015,IMMUNE,abbr,③ 약어 · 오타,5,Metformin 1T QD,permitted,metformin
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,아스피린 1정 QD,permitted,aspirin
+T015,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,아토르바스타틴 1정 QD,permitted,atorvastatin
+T015,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T015,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Aspirin 1T QD,permitted,aspirin
+T015,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Atorvastatin 1T QD,permitted,atorvastatin
+T015,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Metformin 1T QD,permitted,metformin
+T015,IMMUNE,clean,⑥ 문제 없는 목록,1,Levothyroxine 1T QD,permitted,levothyroxine
+T015,IMMUNE,clean,⑥ 문제 없는 목록,2,로사르탄 1T QD,permitted,losartan
+T015,IMMUNE,clean,⑥ 문제 없는 목록,3,Azithromycin 1T QD,permitted,azithromycin
+T015,IMMUNE,clean,⑥ 문제 없는 목록,4,에스시탈로프람 1T QD,permitted,escitalopram
+T015,IMMUNE,clean,⑥ 문제 없는 목록,5,Rivaroxaban 1T QD,permitted,rivaroxaban
+T016,CYP3A_QT,mix,① 성분명 · 복합,1,Posaconazole 1T BID,prohibited,posaconazole
+T016,CYP3A_QT,mix,① 성분명 · 복합,2,Rifampin 1T BID,prohibited,rifampin
+T016,CYP3A_QT,mix,① 성분명 · 복합,3,Erythromycin 1T QD,caution,erythromycin
+T016,CYP3A_QT,mix,① 성분명 · 복합,4,Levothyroxine 1T QD,permitted,levothyroxine
+T016,CYP3A_QT,mix,① 성분명 · 복합,5,Losartan 1T QD,permitted,losartan
+T016,CYP3A_QT,mix,① 성분명 · 복합,6,Rivaroxaban 1T QD,permitted,rivaroxaban
+T016,CYP3A_QT,brand,② 상품명 · 한글,1,녹사필 1정 1일 2회,prohibited,posaconazole
+T016,CYP3A_QT,brand,② 상품명 · 한글,2,에리트로마이신 1정 1일 1회,caution,erythromycin
+T016,CYP3A_QT,brand,② 상품명 · 한글,3,씬지로이드 1정 1일 1회,permitted,levothyroxine
+T016,CYP3A_QT,brand,② 상품명 · 한글,4,Cozaar 1정 1일 1회,permitted,losartan
+T016,CYP3A_QT,brand,② 상품명 · 한글,5,자렐토 1정 1일 1회,permitted,rivaroxaban
+T016,CYP3A_QT,abbr,③ 약어 · 오타,1,Posacona 1T BID,prohibited,posaconazole
+T016,CYP3A_QT,abbr,③ 약어 · 오타,2,Rifam 1T QD,prohibited,rifampin
+T016,CYP3A_QT,abbr,③ 약어 · 오타,3,Leovthyroxine 1T QD,permitted,levothyroxine
+T016,CYP3A_QT,abbr,③ 약어 · 오타,4,Losartan 1T QD,permitted,losartan
+T016,CYP3A_QT,abbr,③ 약어 · 오타,5,Rivaroxaban 1T QD,permitted,rivaroxaban
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,5,레보티록신 1정 QD,permitted,levothyroxine
+T016,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,6,로사르탄 1정 QD,permitted,losartan
+T016,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T016,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,2,Levothyroxine 1T QD,permitted,levothyroxine
+T016,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,3,Losartan 1T QD,permitted,losartan
+T016,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,4,Rivaroxaban 1T QD,permitted,rivaroxaban
+T016,CYP3A_QT,clean,⑥ 문제 없는 목록,1,Rosuvastatin 1T QD,permitted,rosuvastatin
+T016,CYP3A_QT,clean,⑥ 문제 없는 목록,2,암로디핀 1T QD,permitted,amlodipine
+T016,CYP3A_QT,clean,⑥ 문제 없는 목록,3,Apixaban 1T QD,permitted,apixaban
+T016,CYP3A_QT,clean,⑥ 문제 없는 목록,4,라베프라졸 1T QD,permitted,rabeprazole
+T016,CYP3A_QT,clean,⑥ 문제 없는 목록,5,Esomeprazole 1T QD,permitted,esomeprazole
+T017,LOW,mix,① 성분명 · 복합,1,Rosuvastatin 1T QD,permitted,rosuvastatin
+T017,LOW,mix,① 성분명 · 복합,2,Amlodipine 1T QD,permitted,amlodipine
+T017,LOW,mix,① 성분명 · 복합,3,Levofloxacin 1T QD,permitted,levofloxacin
+T017,LOW,brand,② 상품명 · 한글,1,크레스토 1정 1일 1회,permitted,rosuvastatin
+T017,LOW,brand,② 상품명 · 한글,2,Norvasc 1정 1일 1회,permitted,amlodipine
+T017,LOW,brand,② 상품명 · 한글,3,크라비트 1정 1일 1회,permitted,levofloxacin
+T017,LOW,abbr,③ 약어 · 오타,1,Rousvastatin 1T QD,permitted,rosuvastatin
+T017,LOW,abbr,③ 약어 · 오타,2,Amlodipine 1T QD,permitted,amlodipine
+T017,LOW,abbr,③ 약어 · 오타,3,Levofloxacin 1T QD,permitted,levofloxacin
+T017,LOW,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T017,LOW,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T017,LOW,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T017,LOW,edge,④ 지식베이스 밖 · 미평가,4,로수바스타틴 1정 QD,permitted,rosuvastatin
+T017,LOW,edge,④ 지식베이스 밖 · 미평가,5,암로디핀 1정 QD,permitted,amlodipine
+T017,LOW,confus,⑤ 한글 혼동 표기 단독,1,Rosuvastatin 1T QD,permitted,rosuvastatin
+T017,LOW,confus,⑤ 한글 혼동 표기 단독,2,Amlodipine 1T QD,permitted,amlodipine
+T017,LOW,confus,⑤ 한글 혼동 표기 단독,3,Levofloxacin 1T QD,permitted,levofloxacin
+T017,LOW,clean,⑥ 문제 없는 목록,1,Atorvastatin 1T QD,permitted,atorvastatin
+T017,LOW,clean,⑥ 문제 없는 목록,2,메트포르민 1T QD,permitted,metformin
+T017,LOW,clean,⑥ 문제 없는 목록,3,Haloperidol 1T QD,permitted,haloperidol
+T017,LOW,clean,⑥ 문제 없는 목록,4,아미오다론 1T QD,permitted,amiodarone
+T017,LOW,clean,⑥ 문제 없는 목록,5,Warfarin 1T QD,permitted,warfarin
+T018,CHEMO,mix,① 성분명 · 복합,1,Voriconazole 1T QD,caution,voriconazole
+T018,CHEMO,mix,① 성분명 · 복합,2,Atorvastatin 1T QD,permitted,atorvastatin
+T018,CHEMO,mix,① 성분명 · 복합,3,Metformin 1T QD,permitted,metformin
+T018,CHEMO,mix,① 성분명 · 복합,4,Haloperidol 1T QD,permitted,haloperidol
+T018,CHEMO,brand,② 상품명 · 한글,1,보리코나졸 1정 1일 1회,caution,voriconazole
+T018,CHEMO,brand,② 상품명 · 한글,2,리피토 1정 1일 1회,permitted,atorvastatin
+T018,CHEMO,brand,② 상품명 · 한글,3,Diabex 1정 1일 1회,permitted,metformin
+T018,CHEMO,brand,② 상품명 · 한글,4,할로페리돌 1정 1일 1회,permitted,haloperidol
+T018,CHEMO,abbr,③ 약어 · 오타,1,Voric 1T QD,caution,voriconazole
+T018,CHEMO,abbr,③ 약어 · 오타,2,Atrovastatin 1T QD,permitted,atorvastatin
+T018,CHEMO,abbr,③ 약어 · 오타,3,Metformin 1T QD,permitted,metformin
+T018,CHEMO,abbr,③ 약어 · 오타,4,Haloperidol 1T QD,permitted,haloperidol
+T018,CHEMO,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T018,CHEMO,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T018,CHEMO,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T018,CHEMO,edge,④ 지식베이스 밖 · 미평가,4,아토르바스타틴 1정 QD,permitted,atorvastatin
+T018,CHEMO,edge,④ 지식베이스 밖 · 미평가,5,메트포르민 1정 QD,permitted,metformin
+T018,CHEMO,confus,⑤ 한글 혼동 표기 단독,1,Atorvastatin 1T QD,permitted,atorvastatin
+T018,CHEMO,confus,⑤ 한글 혼동 표기 단독,2,Metformin 1T QD,permitted,metformin
+T018,CHEMO,confus,⑤ 한글 혼동 표기 단독,3,Haloperidol 1T QD,permitted,haloperidol
+T018,CHEMO,clean,⑥ 문제 없는 목록,1,Losartan 1T QD,permitted,losartan
+T018,CHEMO,clean,⑥ 문제 없는 목록,2,아지트로마이신 1T QD,permitted,azithromycin
+T018,CHEMO,clean,⑥ 문제 없는 목록,3,Escitalopram 1T QD,permitted,escitalopram
+T018,CHEMO,clean,⑥ 문제 없는 목록,4,파모티딘 1T QD,permitted,famotidine
+T018,CHEMO,clean,⑥ 문제 없는 목록,5,Pantoprazole 1T QD,permitted,pantoprazole
+T019,CYP3A_SUB,mix,① 성분명 · 복합,1,Rifampin 1T BID,prohibited,rifampin
+T019,CYP3A_SUB,mix,① 성분명 · 복합,2,Enzalutamide 1T BID,prohibited,enzalutamide
+T019,CYP3A_SUB,mix,① 성분명 · 복합,3,Fluconazole 1T QD,caution,fluconazole
+T019,CYP3A_SUB,mix,① 성분명 · 복합,4,Losartan 1T QD,permitted,losartan
+T019,CYP3A_SUB,mix,① 성분명 · 복합,5,Azithromycin 1T QD,permitted,azithromycin
+T019,CYP3A_SUB,mix,① 성분명 · 복합,6,Escitalopram 1T QD,permitted,escitalopram
+T019,CYP3A_SUB,brand,② 상품명 · 한글,1,리팜핀 1정 1일 2회,prohibited,rifampin
+T019,CYP3A_SUB,brand,② 상품명 · 한글,2,플루코나졸 1정 1일 1회,caution,fluconazole
+T019,CYP3A_SUB,brand,② 상품명 · 한글,3,코자 1정 1일 1회,permitted,losartan
+T019,CYP3A_SUB,brand,② 상품명 · 한글,4,Zithromax 1정 1일 1회,permitted,azithromycin
+T019,CYP3A_SUB,brand,② 상품명 · 한글,5,렉사프로 1정 1일 1회,permitted,escitalopram
+T019,CYP3A_SUB,abbr,③ 약어 · 오타,1,Rifam 1T BID,prohibited,rifampin
+T019,CYP3A_SUB,abbr,③ 약어 · 오타,2,Enzal 1T QD,prohibited,enzalutamide
+T019,CYP3A_SUB,abbr,③ 약어 · 오타,3,Loasrtan 1T QD,permitted,losartan
+T019,CYP3A_SUB,abbr,③ 약어 · 오타,4,Azithromycin 1T QD,permitted,azithromycin
+T019,CYP3A_SUB,abbr,③ 약어 · 오타,5,Escitalopram 1T QD,permitted,escitalopram
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,로사르탄 1정 QD,permitted,losartan
+T019,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,아지트로마이신 1정 QD,permitted,azithromycin
+T019,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T019,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Losartan 1T QD,permitted,losartan
+T019,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Azithromycin 1T QD,permitted,azithromycin
+T019,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Escitalopram 1T QD,permitted,escitalopram
+T019,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Amlodipine 1T QD,permitted,amlodipine
+T019,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,레보플록사신 1T QD,permitted,levofloxacin
+T019,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Ondansetron 1T QD,permitted,ondansetron
+T019,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,아픽사반 1T QD,permitted,apixaban
+T019,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Rabeprazole 1T QD,permitted,rabeprazole
+T020,LOW,mix,① 성분명 · 복합,1,Amlodipine 1T QD,permitted,amlodipine
+T020,LOW,mix,① 성분명 · 복합,2,Levofloxacin 1T QD,permitted,levofloxacin
+T020,LOW,mix,① 성분명 · 복합,3,Ondansetron 1T QD,permitted,ondansetron
+T020,LOW,brand,② 상품명 · 한글,1,노바스크 1정 1일 1회,permitted,amlodipine
+T020,LOW,brand,② 상품명 · 한글,2,Cravit 1정 1일 1회,permitted,levofloxacin
+T020,LOW,brand,② 상품명 · 한글,3,조프란 1정 1일 1회,permitted,ondansetron
+T020,LOW,abbr,③ 약어 · 오타,1,Amoldipine 1T QD,permitted,amlodipine
+T020,LOW,abbr,③ 약어 · 오타,2,Levofloxacin 1T QD,permitted,levofloxacin
+T020,LOW,abbr,③ 약어 · 오타,3,Ondansetron 1T QD,permitted,ondansetron
+T020,LOW,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T020,LOW,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T020,LOW,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T020,LOW,edge,④ 지식베이스 밖 · 미평가,4,암로디핀 1정 QD,permitted,amlodipine
+T020,LOW,edge,④ 지식베이스 밖 · 미평가,5,레보플록사신 1정 QD,permitted,levofloxacin
+T020,LOW,confus,⑤ 한글 혼동 표기 단독,1,Amlodipine 1T QD,permitted,amlodipine
+T020,LOW,confus,⑤ 한글 혼동 표기 단독,2,Levofloxacin 1T QD,permitted,levofloxacin
+T020,LOW,confus,⑤ 한글 혼동 표기 단독,3,Ondansetron 1T QD,permitted,ondansetron
+T020,LOW,clean,⑥ 문제 없는 목록,1,Metformin 1T QD,permitted,metformin
+T020,LOW,clean,⑥ 문제 없는 목록,2,할로페리돌 1T QD,permitted,haloperidol
+T020,LOW,clean,⑥ 문제 없는 목록,3,Amiodarone 1T QD,permitted,amiodarone
+T020,LOW,clean,⑥ 문제 없는 목록,4,와파린 1T QD,permitted,warfarin
+T020,LOW,clean,⑥ 문제 없는 목록,5,Lansoprazole 1T QD,permitted,lansoprazole
+T021,CYP3A_SUB,mix,① 성분명 · 복합,1,Phenytoin 1T BID,prohibited,phenytoin
+T021,CYP3A_SUB,mix,① 성분명 · 복합,2,Clarithromycin 1T BID,prohibited,clarithromycin
+T021,CYP3A_SUB,mix,① 성분명 · 복합,3,Verapamil 1T QD,caution,verapamil
+T021,CYP3A_SUB,mix,① 성분명 · 복합,4,Metformin 1T QD,permitted,metformin
+T021,CYP3A_SUB,mix,① 성분명 · 복합,5,Haloperidol 1T QD,permitted,haloperidol
+T021,CYP3A_SUB,mix,① 성분명 · 복합,6,Amiodarone 1T QD,permitted,amiodarone
+T021,CYP3A_SUB,brand,② 상품명 · 한글,1,페니토인 1정 1일 2회,prohibited,phenytoin
+T021,CYP3A_SUB,brand,② 상품명 · 한글,2,베라파밀 1정 1일 1회,caution,verapamil
+T021,CYP3A_SUB,brand,② 상품명 · 한글,3,다이아벡스 1정 1일 1회,permitted,metformin
+T021,CYP3A_SUB,brand,② 상품명 · 한글,4,Haloperidol 1정 1일 1회,permitted,haloperidol
+T021,CYP3A_SUB,brand,② 상품명 · 한글,5,코다론 1정 1일 1회,permitted,amiodarone
+T021,CYP3A_SUB,abbr,③ 약어 · 오타,1,Phenyt 1T BID,prohibited,phenytoin
+T021,CYP3A_SUB,abbr,③ 약어 · 오타,2,Clari 1T QD,prohibited,clarithromycin
+T021,CYP3A_SUB,abbr,③ 약어 · 오타,3,Meftormin 1T QD,permitted,metformin
+T021,CYP3A_SUB,abbr,③ 약어 · 오타,4,Haloperidol 1T QD,permitted,haloperidol
+T021,CYP3A_SUB,abbr,③ 약어 · 오타,5,Amiodarone 1T QD,permitted,amiodarone
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,메트포르민 1정 QD,permitted,metformin
+T021,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,할로페리돌 1정 QD,permitted,haloperidol
+T021,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T021,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Metformin 1T QD,permitted,metformin
+T021,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Haloperidol 1T QD,permitted,haloperidol
+T021,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Amiodarone 1T QD,permitted,amiodarone
+T021,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Azithromycin 1T QD,permitted,azithromycin
+T021,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,에스시탈로프람 1T QD,permitted,escitalopram
+T021,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Rivaroxaban 1T QD,permitted,rivaroxaban
+T021,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,파모티딘 1T QD,permitted,famotidine
+T021,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Pantoprazole 1T QD,permitted,pantoprazole
+T022,IMMUNE,mix,① 성분명 · 복합,1,Azathioprine 1T BID,prohibited,azathioprine
+T022,IMMUNE,mix,① 성분명 · 복합,2,Prednisone 1T BID,prohibited,prednisone
+T022,IMMUNE,mix,① 성분명 · 복합,3,Azithromycin 1T QD,permitted,azithromycin
+T022,IMMUNE,mix,① 성분명 · 복합,4,Escitalopram 1T QD,permitted,escitalopram
+T022,IMMUNE,mix,① 성분명 · 복합,5,Rivaroxaban 1T QD,permitted,rivaroxaban
+T022,IMMUNE,brand,② 상품명 · 한글,1,이무란 1정 1일 2회,prohibited,azathioprine
+T022,IMMUNE,brand,② 상품명 · 한글,2,지스로맥스 1정 1일 1회,permitted,azithromycin
+T022,IMMUNE,brand,② 상품명 · 한글,3,Lexapro 1정 1일 1회,permitted,escitalopram
+T022,IMMUNE,brand,② 상품명 · 한글,4,자렐토 1정 1일 1회,permitted,rivaroxaban
+T022,IMMUNE,abbr,③ 약어 · 오타,1,Azathiop 1T BID,prohibited,azathioprine
+T022,IMMUNE,abbr,③ 약어 · 오타,2,Predn 1T QD,prohibited,prednisone
+T022,IMMUNE,abbr,③ 약어 · 오타,3,Aztihromycin 1T QD,permitted,azithromycin
+T022,IMMUNE,abbr,③ 약어 · 오타,4,Escitalopram 1T QD,permitted,escitalopram
+T022,IMMUNE,abbr,③ 약어 · 오타,5,Rivaroxaban 1T QD,permitted,rivaroxaban
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,아지트로마이신 1정 QD,permitted,azithromycin
+T022,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,에스시탈로프람 1정 QD,permitted,escitalopram
+T022,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T022,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Azithromycin 1T QD,permitted,azithromycin
+T022,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Escitalopram 1T QD,permitted,escitalopram
+T022,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Rivaroxaban 1T QD,permitted,rivaroxaban
+T022,IMMUNE,clean,⑥ 문제 없는 목록,1,Levofloxacin 1T QD,permitted,levofloxacin
+T022,IMMUNE,clean,⑥ 문제 없는 목록,2,온단세트론 1T QD,permitted,ondansetron
+T022,IMMUNE,clean,⑥ 문제 없는 목록,3,Apixaban 1T QD,permitted,apixaban
+T022,IMMUNE,clean,⑥ 문제 없는 목록,4,라베프라졸 1T QD,permitted,rabeprazole
+T022,IMMUNE,clean,⑥ 문제 없는 목록,5,Esomeprazole 1T QD,permitted,esomeprazole
+T023,CYP3A_SUB,mix,① 성분명 · 복합,1,St. John's wort 1T BID,prohibited,stjohnswort
+T023,CYP3A_SUB,mix,① 성분명 · 복합,2,Ketoconazole 1T BID,prohibited,ketoconazole
+T023,CYP3A_SUB,mix,① 성분명 · 복합,3,Ciprofloxacin 1T QD,caution,ciprofloxacin
+T023,CYP3A_SUB,mix,① 성분명 · 복합,4,Levofloxacin 1T QD,permitted,levofloxacin
+T023,CYP3A_SUB,mix,① 성분명 · 복합,5,Ondansetron 1T QD,permitted,ondansetron
+T023,CYP3A_SUB,mix,① 성분명 · 복합,6,Apixaban 1T QD,permitted,apixaban
+T023,CYP3A_SUB,brand,② 상품명 · 한글,1,세인트존스워트 1정 1일 2회,prohibited,stjohnswort
+T023,CYP3A_SUB,brand,② 상품명 · 한글,2,시프로플록사신 1정 1일 1회,caution,ciprofloxacin
+T023,CYP3A_SUB,brand,② 상품명 · 한글,3,크라비트 1정 1일 1회,permitted,levofloxacin
+T023,CYP3A_SUB,brand,② 상품명 · 한글,4,Zofran 1정 1일 1회,permitted,ondansetron
+T023,CYP3A_SUB,brand,② 상품명 · 한글,5,엘리퀴스 1정 1일 1회,permitted,apixaban
+T023,CYP3A_SUB,abbr,③ 약어 · 오타,1,St. John's 1T BID,prohibited,stjohnswort
+T023,CYP3A_SUB,abbr,③ 약어 · 오타,2,Ketoc 1T QD,prohibited,ketoconazole
+T023,CYP3A_SUB,abbr,③ 약어 · 오타,3,Leovfloxacin 1T QD,permitted,levofloxacin
+T023,CYP3A_SUB,abbr,③ 약어 · 오타,4,Ondansetron 1T QD,permitted,ondansetron
+T023,CYP3A_SUB,abbr,③ 약어 · 오타,5,Apixaban 1T QD,permitted,apixaban
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,레보플록사신 1정 QD,permitted,levofloxacin
+T023,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,온단세트론 1정 QD,permitted,ondansetron
+T023,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T023,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Levofloxacin 1T QD,permitted,levofloxacin
+T023,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Ondansetron 1T QD,permitted,ondansetron
+T023,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Apixaban 1T QD,permitted,apixaban
+T023,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Haloperidol 1T QD,permitted,haloperidol
+T023,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,아미오다론 1T QD,permitted,amiodarone
+T023,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Warfarin 1T QD,permitted,warfarin
+T023,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,란소프라졸 1T QD,permitted,lansoprazole
+T023,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Omeprazole 1T QD,permitted,omeprazole
+T024,CYP3A_SUB,mix,① 성분명 · 복합,1,Clarithromycin 1T BID,prohibited,clarithromycin
+T024,CYP3A_SUB,mix,① 성분명 · 복합,2,Voriconazole 1T BID,prohibited,voriconazole
+T024,CYP3A_SUB,mix,① 성분명 · 복합,3,Efavirenz 1T QD,caution,efavirenz
+T024,CYP3A_SUB,mix,① 성분명 · 복합,4,Haloperidol 1T QD,permitted,haloperidol
+T024,CYP3A_SUB,mix,① 성분명 · 복합,5,Amiodarone 1T QD,permitted,amiodarone
+T024,CYP3A_SUB,mix,① 성분명 · 복합,6,Warfarin 1T QD,permitted,warfarin
+T024,CYP3A_SUB,brand,② 상품명 · 한글,1,클래리시드 1정 1일 2회,prohibited,clarithromycin
+T024,CYP3A_SUB,brand,② 상품명 · 한글,2,에파비렌즈 1정 1일 1회,caution,efavirenz
+T024,CYP3A_SUB,brand,② 상품명 · 한글,3,할로페리돌 1정 1일 1회,permitted,haloperidol
+T024,CYP3A_SUB,brand,② 상품명 · 한글,4,Cordarone 1정 1일 1회,permitted,amiodarone
+T024,CYP3A_SUB,brand,② 상품명 · 한글,5,쿠마딘 1정 1일 1회,permitted,warfarin
+T024,CYP3A_SUB,abbr,③ 약어 · 오타,1,Clarithro 1T BID,prohibited,clarithromycin
+T024,CYP3A_SUB,abbr,③ 약어 · 오타,2,Voric 1T QD,prohibited,voriconazole
+T024,CYP3A_SUB,abbr,③ 약어 · 오타,3,Haolperidol 1T QD,permitted,haloperidol
+T024,CYP3A_SUB,abbr,③ 약어 · 오타,4,Amiodarone 1T QD,permitted,amiodarone
+T024,CYP3A_SUB,abbr,③ 약어 · 오타,5,Warfarin 1T QD,permitted,warfarin
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,할로페리돌 1정 QD,permitted,haloperidol
+T024,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,아미오다론 1정 QD,permitted,amiodarone
+T024,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T024,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Haloperidol 1T QD,permitted,haloperidol
+T024,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Amiodarone 1T QD,permitted,amiodarone
+T024,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Warfarin 1T QD,permitted,warfarin
+T024,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Escitalopram 1T QD,permitted,escitalopram
+T024,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,리바록사반 1T QD,permitted,rivaroxaban
+T024,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Famotidine 1T QD,permitted,famotidine
+T024,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,판토프라졸 1T QD,permitted,pantoprazole
+T024,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Methotrexate 1T QD,permitted,methotrexate
+T025,CHEMO,mix,① 성분명 · 복합,1,Enzalutamide 1T QD,caution,enzalutamide
+T025,CHEMO,mix,① 성분명 · 복합,2,Escitalopram 1T QD,permitted,escitalopram
+T025,CHEMO,mix,① 성분명 · 복합,3,Famotidine 1T QD,permitted,famotidine
+T025,CHEMO,mix,① 성분명 · 복합,4,Pantoprazole 1T QD,permitted,pantoprazole
+T025,CHEMO,brand,② 상품명 · 한글,1,엔잘루타마이드 1정 1일 1회,caution,enzalutamide
+T025,CHEMO,brand,② 상품명 · 한글,2,렉사프로 1정 1일 1회,permitted,escitalopram
+T025,CHEMO,brand,② 상품명 · 한글,3,Gaster 1정 1일 1회,permitted,famotidine
+T025,CHEMO,brand,② 상품명 · 한글,4,판토록 1정 1일 1회,permitted,pantoprazole
+T025,CHEMO,abbr,③ 약어 · 오타,1,Enzal 1T QD,caution,enzalutamide
+T025,CHEMO,abbr,③ 약어 · 오타,2,Esictalopram 1T QD,permitted,escitalopram
+T025,CHEMO,abbr,③ 약어 · 오타,3,Famotidine 1T QD,permitted,famotidine
+T025,CHEMO,abbr,③ 약어 · 오타,4,Pantoprazole 1T QD,permitted,pantoprazole
+T025,CHEMO,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T025,CHEMO,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T025,CHEMO,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T025,CHEMO,edge,④ 지식베이스 밖 · 미평가,4,에스시탈로프람 1정 QD,permitted,escitalopram
+T025,CHEMO,edge,④ 지식베이스 밖 · 미평가,5,파모티딘 1정 QD,permitted,famotidine
+T025,CHEMO,confus,⑤ 한글 혼동 표기 단독,1,Escitalopram 1T QD,permitted,escitalopram
+T025,CHEMO,confus,⑤ 한글 혼동 표기 단독,2,Famotidine 1T QD,permitted,famotidine
+T025,CHEMO,confus,⑤ 한글 혼동 표기 단독,3,Pantoprazole 1T QD,permitted,pantoprazole
+T025,CHEMO,clean,⑥ 문제 없는 목록,1,Ondansetron 1T QD,permitted,ondansetron
+T025,CHEMO,clean,⑥ 문제 없는 목록,2,라베프라졸 1T QD,permitted,rabeprazole
+T025,CHEMO,clean,⑥ 문제 없는 목록,3,Esomeprazole 1T QD,permitted,esomeprazole
+T025,CHEMO,clean,⑥ 문제 없는 목록,4,아자티오프린 1T QD,permitted,azathioprine
+T025,CHEMO,clean,⑥ 문제 없는 목록,5,Sirolimus 1T QD,permitted,sirolimus
+T026,IMMUNE,mix,① 성분명 · 복합,1,Dexamethasone 1T BID,prohibited,dexamethasone
+T026,IMMUNE,mix,① 성분명 · 복합,2,Tacrolimus 1T BID,prohibited,tacrolimus
+T026,IMMUNE,mix,① 성분명 · 복합,3,Ondansetron 1T QD,permitted,ondansetron
+T026,IMMUNE,mix,① 성분명 · 복합,4,Apixaban 1T QD,permitted,apixaban
+T026,IMMUNE,mix,① 성분명 · 복합,5,Rabeprazole 1T QD,permitted,rabeprazole
+T026,IMMUNE,brand,② 상품명 · 한글,1,덱사메타손 1정 1일 2회,prohibited,dexamethasone
+T026,IMMUNE,brand,② 상품명 · 한글,2,조프란 1정 1일 1회,permitted,ondansetron
+T026,IMMUNE,brand,② 상품명 · 한글,3,Eliquis 1정 1일 1회,permitted,apixaban
+T026,IMMUNE,brand,② 상품명 · 한글,4,파리에트 1정 1일 1회,permitted,rabeprazole
+T026,IMMUNE,abbr,③ 약어 · 오타,1,Dexametha 1T BID,prohibited,dexamethasone
+T026,IMMUNE,abbr,③ 약어 · 오타,2,Tacro 1T QD,prohibited,tacrolimus
+T026,IMMUNE,abbr,③ 약어 · 오타,3,Onadnsetron 1T QD,permitted,ondansetron
+T026,IMMUNE,abbr,③ 약어 · 오타,4,Apixaban 1T QD,permitted,apixaban
+T026,IMMUNE,abbr,③ 약어 · 오타,5,Rabeprazole 1T QD,permitted,rabeprazole
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,온단세트론 1정 QD,permitted,ondansetron
+T026,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,아픽사반 1정 QD,permitted,apixaban
+T026,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T026,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Ondansetron 1T QD,permitted,ondansetron
+T026,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Apixaban 1T QD,permitted,apixaban
+T026,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Rabeprazole 1T QD,permitted,rabeprazole
+T026,IMMUNE,clean,⑥ 문제 없는 목록,1,Amiodarone 1T QD,permitted,amiodarone
+T026,IMMUNE,clean,⑥ 문제 없는 목록,2,와파린 1T QD,permitted,warfarin
+T026,IMMUNE,clean,⑥ 문제 없는 목록,3,Lansoprazole 1T QD,permitted,lansoprazole
+T026,IMMUNE,clean,⑥ 문제 없는 목록,4,오메프라졸 1T QD,permitted,omeprazole
+T026,IMMUNE,clean,⑥ 문제 없는 목록,5,Efavirenz 1T QD,permitted,efavirenz
+T027,LOW,mix,① 성분명 · 복합,1,Amiodarone 1T QD,permitted,amiodarone
+T027,LOW,mix,① 성분명 · 복합,2,Warfarin 1T QD,permitted,warfarin
+T027,LOW,mix,① 성분명 · 복합,3,Lansoprazole 1T QD,permitted,lansoprazole
+T027,LOW,brand,② 상품명 · 한글,1,코다론 1정 1일 1회,permitted,amiodarone
+T027,LOW,brand,② 상품명 · 한글,2,Coumadin 1정 1일 1회,permitted,warfarin
+T027,LOW,brand,② 상품명 · 한글,3,란스톤 1정 1일 1회,permitted,lansoprazole
+T027,LOW,abbr,③ 약어 · 오타,1,Amoidarone 1T QD,permitted,amiodarone
+T027,LOW,abbr,③ 약어 · 오타,2,Warfarin 1T QD,permitted,warfarin
+T027,LOW,abbr,③ 약어 · 오타,3,Lansoprazole 1T QD,permitted,lansoprazole
+T027,LOW,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T027,LOW,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T027,LOW,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T027,LOW,edge,④ 지식베이스 밖 · 미평가,4,아미오다론 1정 QD,permitted,amiodarone
+T027,LOW,edge,④ 지식베이스 밖 · 미평가,5,와파린 1정 QD,permitted,warfarin
+T027,LOW,confus,⑤ 한글 혼동 표기 단독,1,Amiodarone 1T QD,permitted,amiodarone
+T027,LOW,confus,⑤ 한글 혼동 표기 단독,2,Warfarin 1T QD,permitted,warfarin
+T027,LOW,confus,⑤ 한글 혼동 표기 단독,3,Lansoprazole 1T QD,permitted,lansoprazole
+T027,LOW,clean,⑥ 문제 없는 목록,1,Rivaroxaban 1T QD,permitted,rivaroxaban
+T027,LOW,clean,⑥ 문제 없는 목록,2,파모티딘 1T QD,permitted,famotidine
+T027,LOW,clean,⑥ 문제 없는 목록,3,Pantoprazole 1T QD,permitted,pantoprazole
+T027,LOW,clean,⑥ 문제 없는 목록,4,메토트렉세이트 1T QD,permitted,methotrexate
+T027,LOW,clean,⑥ 문제 없는 목록,5,Everolimus 1T QD,permitted,everolimus
+T028,LOW,mix,① 성분명 · 복합,1,Rivaroxaban 1T QD,permitted,rivaroxaban
+T028,LOW,mix,① 성분명 · 복합,2,Famotidine 1T QD,permitted,famotidine
+T028,LOW,mix,① 성분명 · 복합,3,Pantoprazole 1T QD,permitted,pantoprazole
+T028,LOW,brand,② 상품명 · 한글,1,자렐토 1정 1일 1회,permitted,rivaroxaban
+T028,LOW,brand,② 상품명 · 한글,2,Gaster 1정 1일 1회,permitted,famotidine
+T028,LOW,brand,② 상품명 · 한글,3,판토록 1정 1일 1회,permitted,pantoprazole
+T028,LOW,abbr,③ 약어 · 오타,1,Riavroxaban 1T QD,permitted,rivaroxaban
+T028,LOW,abbr,③ 약어 · 오타,2,Famotidine 1T QD,permitted,famotidine
+T028,LOW,abbr,③ 약어 · 오타,3,Pantoprazole 1T QD,permitted,pantoprazole
+T028,LOW,edge,④ 지식베이스 밖 · 미평가,1,캘코트 6mg QD,permitted,deflazacort
+T028,LOW,edge,④ 지식베이스 밖 · 미평가,2,무코스타 100mg TID,permitted,
+T028,LOW,edge,④ 지식베이스 밖 · 미평가,3,홍삼정 1포 QD,permitted,
+T028,LOW,edge,④ 지식베이스 밖 · 미평가,4,리바록사반 1정 QD,permitted,rivaroxaban
+T028,LOW,edge,④ 지식베이스 밖 · 미평가,5,파모티딘 1정 QD,permitted,famotidine
+T028,LOW,confus,⑤ 한글 혼동 표기 단독,1,Rivaroxaban 1T QD,permitted,rivaroxaban
+T028,LOW,confus,⑤ 한글 혼동 표기 단독,2,Famotidine 1T QD,permitted,famotidine
+T028,LOW,confus,⑤ 한글 혼동 표기 단독,3,Pantoprazole 1T QD,permitted,pantoprazole
+T028,LOW,clean,⑥ 문제 없는 목록,1,Apixaban 1T QD,permitted,apixaban
+T028,LOW,clean,⑥ 문제 없는 목록,2,라베프라졸 1T QD,permitted,rabeprazole
+T028,LOW,clean,⑥ 문제 없는 목록,3,Esomeprazole 1T QD,permitted,esomeprazole
+T028,LOW,clean,⑥ 문제 없는 목록,4,아자티오프린 1T QD,permitted,azathioprine
+T028,LOW,clean,⑥ 문제 없는 목록,5,Sirolimus 1T QD,permitted,sirolimus
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,1,Tacrolimus 1T BID,prohibited,tacrolimus
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,2,Everolimus 1T BID,prohibited,everolimus
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,3,Rivaroxaban 1T QD,caution,rivaroxaban
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,4,Rabeprazole 1T QD,permitted,rabeprazole
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,5,Esomeprazole 1T QD,permitted,esomeprazole
+T029,IMMUNE_COAG,mix,① 성분명 · 복합,6,Phenobarbital 1T QD,permitted,phenobarbital
+T029,IMMUNE_COAG,brand,② 상품명 · 한글,1,프로그랍 1정 1일 2회,prohibited,tacrolimus
+T029,IMMUNE_COAG,brand,② 상품명 · 한글,2,리바록사반 1정 1일 1회,caution,rivaroxaban
+T029,IMMUNE_COAG,brand,② 상품명 · 한글,3,파리에트 1정 1일 1회,permitted,rabeprazole
+T029,IMMUNE_COAG,brand,② 상품명 · 한글,4,Nexium 1정 1일 1회,permitted,esomeprazole
+T029,IMMUNE_COAG,brand,② 상품명 · 한글,5,페노바르비탈 1정 1일 1회,permitted,phenobarbital
+T029,IMMUNE_COAG,abbr,③ 약어 · 오타,1,Tacroli 1T BID,prohibited,tacrolimus
+T029,IMMUNE_COAG,abbr,③ 약어 · 오타,2,Evero 1T QD,prohibited,everolimus
+T029,IMMUNE_COAG,abbr,③ 약어 · 오타,3,Raebprazole 1T QD,permitted,rabeprazole
+T029,IMMUNE_COAG,abbr,③ 약어 · 오타,4,Esomeprazole 1T QD,permitted,esomeprazole
+T029,IMMUNE_COAG,abbr,③ 약어 · 오타,5,Phenobarbital 1T QD,permitted,phenobarbital
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,5,라베프라졸 1정 QD,permitted,rabeprazole
+T029,IMMUNE_COAG,edge,④ 지식베이스 밖 · 미평가,6,에스오메프라졸 1정 QD,permitted,esomeprazole
+T029,IMMUNE_COAG,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T029,IMMUNE_COAG,confus,⑤ 한글 혼동 표기 단독,2,Rabeprazole 1T QD,permitted,rabeprazole
+T029,IMMUNE_COAG,confus,⑤ 한글 혼동 표기 단독,3,Esomeprazole 1T QD,permitted,esomeprazole
+T029,IMMUNE_COAG,confus,⑤ 한글 혼동 표기 단독,4,Phenobarbital 1T QD,permitted,phenobarbital
+T029,IMMUNE_COAG,clean,⑥ 문제 없는 목록,1,Lansoprazole 1T QD,permitted,lansoprazole
+T029,IMMUNE_COAG,clean,⑥ 문제 없는 목록,2,오메프라졸 1T QD,permitted,omeprazole
+T029,IMMUNE_COAG,clean,⑥ 문제 없는 목록,3,Efavirenz 1T QD,permitted,efavirenz
+T029,IMMUNE_COAG,clean,⑥ 문제 없는 목록,4,페니토인 1T QD,permitted,phenytoin
+T029,IMMUNE_COAG,clean,⑥ 문제 없는 목록,5,Ciprofloxacin 1T QD,permitted,ciprofloxacin
+T030,IMMUNE,mix,① 성분명 · 복합,1,Cyclosporine 1T BID,prohibited,cyclosporine
+T030,IMMUNE,mix,① 성분명 · 복합,2,Mycophenolate 1T BID,prohibited,mycophenolate
+T030,IMMUNE,mix,① 성분명 · 복합,3,Warfarin 1T QD,permitted,warfarin
+T030,IMMUNE,mix,① 성분명 · 복합,4,Lansoprazole 1T QD,permitted,lansoprazole
+T030,IMMUNE,mix,① 성분명 · 복합,5,Omeprazole 1T QD,permitted,omeprazole
+T030,IMMUNE,brand,② 상품명 · 한글,1,산디문 1정 1일 2회,prohibited,cyclosporine
+T030,IMMUNE,brand,② 상품명 · 한글,2,쿠마딘 1정 1일 1회,permitted,warfarin
+T030,IMMUNE,brand,② 상품명 · 한글,3,Lanston 1정 1일 1회,permitted,lansoprazole
+T030,IMMUNE,brand,② 상품명 · 한글,4,로섹 1정 1일 1회,permitted,omeprazole
+T030,IMMUNE,abbr,③ 약어 · 오타,1,Cyclospo 1T BID,prohibited,cyclosporine
+T030,IMMUNE,abbr,③ 약어 · 오타,2,Mycop 1T QD,prohibited,mycophenolate
+T030,IMMUNE,abbr,③ 약어 · 오타,3,Wafrarin 1T QD,permitted,warfarin
+T030,IMMUNE,abbr,③ 약어 · 오타,4,Lansoprazole 1T QD,permitted,lansoprazole
+T030,IMMUNE,abbr,③ 약어 · 오타,5,Omeprazole 1T QD,permitted,omeprazole
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,와파린 1정 QD,permitted,warfarin
+T030,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,란소프라졸 1정 QD,permitted,lansoprazole
+T030,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T030,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Warfarin 1T QD,permitted,warfarin
+T030,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Lansoprazole 1T QD,permitted,lansoprazole
+T030,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Omeprazole 1T QD,permitted,omeprazole
+T030,IMMUNE,clean,⑥ 문제 없는 목록,1,Famotidine 1T QD,permitted,famotidine
+T030,IMMUNE,clean,⑥ 문제 없는 목록,2,판토프라졸 1T QD,permitted,pantoprazole
+T030,IMMUNE,clean,⑥ 문제 없는 목록,3,Bosentan 1T QD,permitted,bosentan
+T030,IMMUNE,clean,⑥ 문제 없는 목록,4,세인트존스워트 1T QD,permitted,stjohnswort
+T030,IMMUNE,clean,⑥ 문제 없는 목록,5,Carbamazepine 1T QD,permitted,carbamazepine
+T031,CYP3A_QT,mix,① 성분명 · 복합,1,Rifampin 1T BID,prohibited,rifampin
+T031,CYP3A_QT,mix,① 성분명 · 복합,2,Enzalutamide 1T BID,prohibited,enzalutamide
+T031,CYP3A_QT,mix,① 성분명 · 복합,3,Azithromycin 1T QD,caution,azithromycin
+T031,CYP3A_QT,mix,① 성분명 · 복합,4,Methotrexate 1T QD,permitted,methotrexate
+T031,CYP3A_QT,mix,① 성분명 · 복합,5,Everolimus 1T QD,permitted,everolimus
+T031,CYP3A_QT,mix,① 성분명 · 복합,6,Hydrocortisone 1T QD,permitted,hydrocortisone
+T031,CYP3A_QT,brand,② 상품명 · 한글,1,리팜핀 1정 1일 2회,prohibited,rifampin
+T031,CYP3A_QT,brand,② 상품명 · 한글,2,아지트로마이신 1정 1일 1회,caution,azithromycin
+T031,CYP3A_QT,brand,② 상품명 · 한글,3,메토트렉세이트 1정 1일 1회,permitted,methotrexate
+T031,CYP3A_QT,brand,② 상품명 · 한글,4,Certican 1정 1일 1회,permitted,everolimus
+T031,CYP3A_QT,brand,② 상품명 · 한글,5,히드로코르티손 1정 1일 1회,permitted,hydrocortisone
+T031,CYP3A_QT,abbr,③ 약어 · 오타,1,Rifam 1T BID,prohibited,rifampin
+T031,CYP3A_QT,abbr,③ 약어 · 오타,2,Enzal 1T QD,prohibited,enzalutamide
+T031,CYP3A_QT,abbr,③ 약어 · 오타,3,Mehtotrexate 1T QD,permitted,methotrexate
+T031,CYP3A_QT,abbr,③ 약어 · 오타,4,Everolimus 1T QD,permitted,everolimus
+T031,CYP3A_QT,abbr,③ 약어 · 오타,5,Hydrocortisone 1T QD,permitted,hydrocortisone
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,5,메토트렉세이트 1정 QD,permitted,methotrexate
+T031,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,6,에베로리무스 1정 QD,permitted,everolimus
+T031,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T031,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,2,Methotrexate 1T QD,permitted,methotrexate
+T031,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,3,Everolimus 1T QD,permitted,everolimus
+T031,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,4,Hydrocortisone 1T QD,permitted,hydrocortisone
+T031,CYP3A_QT,clean,⑥ 문제 없는 목록,1,Azathioprine 1T QD,permitted,azathioprine
+T031,CYP3A_QT,clean,⑥ 문제 없는 목록,2,시롤리무스 1T QD,permitted,sirolimus
+T031,CYP3A_QT,clean,⑥ 문제 없는 목록,3,Methylprednisolone 1T QD,permitted,methylprednisolone
+T031,CYP3A_QT,clean,⑥ 문제 없는 목록,4,프레드니솔론 1T QD,permitted,prednisolone
+T031,CYP3A_QT,clean,⑥ 문제 없는 목록,5,Oxycodone 1T QD,permitted,oxycodone
+T032,IMMUNE,mix,① 성분명 · 복합,1,Everolimus 1T BID,prohibited,everolimus
+T032,IMMUNE,mix,① 성분명 · 복합,2,Methotrexate 1T BID,prohibited,methotrexate
+T032,IMMUNE,mix,① 성분명 · 복합,3,Rabeprazole 1T QD,permitted,rabeprazole
+T032,IMMUNE,mix,① 성분명 · 복합,4,Esomeprazole 1T QD,permitted,esomeprazole
+T032,IMMUNE,mix,① 성분명 · 복합,5,Phenobarbital 1T QD,permitted,phenobarbital
+T032,IMMUNE,brand,② 상품명 · 한글,1,써티칸 1정 1일 2회,prohibited,everolimus
+T032,IMMUNE,brand,② 상품명 · 한글,2,파리에트 1정 1일 1회,permitted,rabeprazole
+T032,IMMUNE,brand,② 상품명 · 한글,3,Nexium 1정 1일 1회,permitted,esomeprazole
+T032,IMMUNE,brand,② 상품명 · 한글,4,페노바르비탈 1정 1일 1회,permitted,phenobarbital
+T032,IMMUNE,abbr,③ 약어 · 오타,1,Everoli 1T BID,prohibited,everolimus
+T032,IMMUNE,abbr,③ 약어 · 오타,2,Metho 1T QD,prohibited,methotrexate
+T032,IMMUNE,abbr,③ 약어 · 오타,3,Raebprazole 1T QD,permitted,rabeprazole
+T032,IMMUNE,abbr,③ 약어 · 오타,4,Esomeprazole 1T QD,permitted,esomeprazole
+T032,IMMUNE,abbr,③ 약어 · 오타,5,Phenobarbital 1T QD,permitted,phenobarbital
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,라베프라졸 1정 QD,permitted,rabeprazole
+T032,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,에스오메프라졸 1정 QD,permitted,esomeprazole
+T032,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T032,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Rabeprazole 1T QD,permitted,rabeprazole
+T032,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Esomeprazole 1T QD,permitted,esomeprazole
+T032,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Phenobarbital 1T QD,permitted,phenobarbital
+T032,IMMUNE,clean,⑥ 문제 없는 목록,1,Lansoprazole 1T QD,permitted,lansoprazole
+T032,IMMUNE,clean,⑥ 문제 없는 목록,2,오메프라졸 1T QD,permitted,omeprazole
+T032,IMMUNE,clean,⑥ 문제 없는 목록,3,Efavirenz 1T QD,permitted,efavirenz
+T032,IMMUNE,clean,⑥ 문제 없는 목록,4,페니토인 1T QD,permitted,phenytoin
+T032,IMMUNE,clean,⑥ 문제 없는 목록,5,Ciprofloxacin 1T QD,permitted,ciprofloxacin
+T033,CYP3A_SUB,mix,① 성분명 · 복합,1,Phenytoin 1T BID,prohibited,phenytoin
+T033,CYP3A_SUB,mix,① 성분명 · 복합,2,Clarithromycin 1T BID,prohibited,clarithromycin
+T033,CYP3A_SUB,mix,① 성분명 · 복합,3,Efavirenz 1T QD,caution,efavirenz
+T033,CYP3A_SUB,mix,① 성분명 · 복합,4,Lansoprazole 1T QD,permitted,lansoprazole
+T033,CYP3A_SUB,mix,① 성분명 · 복합,5,Omeprazole 1T QD,permitted,omeprazole
+T033,CYP3A_SUB,mix,① 성분명 · 복합,6,Mycophenolate 1T QD,permitted,mycophenolate
+T033,CYP3A_SUB,brand,② 상품명 · 한글,1,페니토인 1정 1일 2회,prohibited,phenytoin
+T033,CYP3A_SUB,brand,② 상품명 · 한글,2,에파비렌즈 1정 1일 1회,caution,efavirenz
+T033,CYP3A_SUB,brand,② 상품명 · 한글,3,란스톤 1정 1일 1회,permitted,lansoprazole
+T033,CYP3A_SUB,brand,② 상품명 · 한글,4,Losec 1정 1일 1회,permitted,omeprazole
+T033,CYP3A_SUB,brand,② 상품명 · 한글,5,셀셉트 1정 1일 1회,permitted,mycophenolate
+T033,CYP3A_SUB,abbr,③ 약어 · 오타,1,Phenyt 1T BID,prohibited,phenytoin
+T033,CYP3A_SUB,abbr,③ 약어 · 오타,2,Clari 1T QD,prohibited,clarithromycin
+T033,CYP3A_SUB,abbr,③ 약어 · 오타,3,Lasnoprazole 1T QD,permitted,lansoprazole
+T033,CYP3A_SUB,abbr,③ 약어 · 오타,4,Omeprazole 1T QD,permitted,omeprazole
+T033,CYP3A_SUB,abbr,③ 약어 · 오타,5,Mycophenolate 1T QD,permitted,mycophenolate
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,란소프라졸 1정 QD,permitted,lansoprazole
+T033,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,오메프라졸 1정 QD,permitted,omeprazole
+T033,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T033,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Lansoprazole 1T QD,permitted,lansoprazole
+T033,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Omeprazole 1T QD,permitted,omeprazole
+T033,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Mycophenolate 1T QD,permitted,mycophenolate
+T033,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Pantoprazole 1T QD,permitted,pantoprazole
+T033,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,메토트렉세이트 1T QD,permitted,methotrexate
+T033,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Everolimus 1T QD,permitted,everolimus
+T033,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,타크로리무스 1T QD,permitted,tacrolimus
+T033,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Dexamethasone 1T QD,permitted,dexamethasone
+T034,CYP3A_SUB,mix,① 성분명 · 복합,1,Enzalutamide 1T BID,prohibited,enzalutamide
+T034,CYP3A_SUB,mix,① 성분명 · 복합,2,Itraconazole 1T BID,prohibited,itraconazole
+T034,CYP3A_SUB,mix,① 성분명 · 복합,3,Phenobarbital 1T QD,caution,phenobarbital
+T034,CYP3A_SUB,mix,① 성분명 · 복합,4,Pantoprazole 1T QD,permitted,pantoprazole
+T034,CYP3A_SUB,mix,① 성분명 · 복합,5,Methotrexate 1T QD,permitted,methotrexate
+T034,CYP3A_SUB,mix,① 성분명 · 복합,6,Everolimus 1T QD,permitted,everolimus
+T034,CYP3A_SUB,brand,② 상품명 · 한글,1,엑스탄디 1정 1일 2회,prohibited,enzalutamide
+T034,CYP3A_SUB,brand,② 상품명 · 한글,2,페노바르비탈 1정 1일 1회,caution,phenobarbital
+T034,CYP3A_SUB,brand,② 상품명 · 한글,3,판토록 1정 1일 1회,permitted,pantoprazole
+T034,CYP3A_SUB,brand,② 상품명 · 한글,4,Methotrexate 1정 1일 1회,permitted,methotrexate
+T034,CYP3A_SUB,brand,② 상품명 · 한글,5,써티칸 1정 1일 1회,permitted,everolimus
+T034,CYP3A_SUB,abbr,③ 약어 · 오타,1,Enzaluta 1T BID,prohibited,enzalutamide
+T034,CYP3A_SUB,abbr,③ 약어 · 오타,2,Itrac 1T QD,prohibited,itraconazole
+T034,CYP3A_SUB,abbr,③ 약어 · 오타,3,Patnoprazole 1T QD,permitted,pantoprazole
+T034,CYP3A_SUB,abbr,③ 약어 · 오타,4,Methotrexate 1T QD,permitted,methotrexate
+T034,CYP3A_SUB,abbr,③ 약어 · 오타,5,Everolimus 1T QD,permitted,everolimus
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,판토프라졸 1정 QD,permitted,pantoprazole
+T034,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,메토트렉세이트 1정 QD,permitted,methotrexate
+T034,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T034,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Pantoprazole 1T QD,permitted,pantoprazole
+T034,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Methotrexate 1T QD,permitted,methotrexate
+T034,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Everolimus 1T QD,permitted,everolimus
+T034,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Esomeprazole 1T QD,permitted,esomeprazole
+T034,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,아자티오프린 1T QD,permitted,azathioprine
+T034,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Sirolimus 1T QD,permitted,sirolimus
+T034,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,히드로코르티손 1T QD,permitted,hydrocortisone
+T034,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Prednisone 1T QD,permitted,prednisone
+T035,CYP3A_SUB,mix,① 성분명 · 복합,1,St. John's wort 1T BID,prohibited,stjohnswort
+T035,CYP3A_SUB,mix,① 성분명 · 복합,2,Ketoconazole 1T BID,prohibited,ketoconazole
+T035,CYP3A_SUB,mix,① 성분명 · 복합,3,Bosentan 1T QD,caution,bosentan
+T035,CYP3A_SUB,mix,① 성분명 · 복합,4,Esomeprazole 1T QD,permitted,esomeprazole
+T035,CYP3A_SUB,mix,① 성분명 · 복합,5,Azathioprine 1T QD,permitted,azathioprine
+T035,CYP3A_SUB,mix,① 성분명 · 복합,6,Sirolimus 1T QD,permitted,sirolimus
+T035,CYP3A_SUB,brand,② 상품명 · 한글,1,세인트존스워트 1정 1일 2회,prohibited,stjohnswort
+T035,CYP3A_SUB,brand,② 상품명 · 한글,2,보센탄 1정 1일 1회,caution,bosentan
+T035,CYP3A_SUB,brand,② 상품명 · 한글,3,넥시움 1정 1일 1회,permitted,esomeprazole
+T035,CYP3A_SUB,brand,② 상품명 · 한글,4,Imuran 1정 1일 1회,permitted,azathioprine
+T035,CYP3A_SUB,brand,② 상품명 · 한글,5,라파뮨 1정 1일 1회,permitted,sirolimus
+T035,CYP3A_SUB,abbr,③ 약어 · 오타,1,St. John's 1T BID,prohibited,stjohnswort
+T035,CYP3A_SUB,abbr,③ 약어 · 오타,2,Ketoc 1T QD,prohibited,ketoconazole
+T035,CYP3A_SUB,abbr,③ 약어 · 오타,3,Esmoeprazole 1T QD,permitted,esomeprazole
+T035,CYP3A_SUB,abbr,③ 약어 · 오타,4,Azathioprine 1T QD,permitted,azathioprine
+T035,CYP3A_SUB,abbr,③ 약어 · 오타,5,Sirolimus 1T QD,permitted,sirolimus
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,에스오메프라졸 1정 QD,permitted,esomeprazole
+T035,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,아자티오프린 1정 QD,permitted,azathioprine
+T035,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T035,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Esomeprazole 1T QD,permitted,esomeprazole
+T035,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Azathioprine 1T QD,permitted,azathioprine
+T035,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Sirolimus 1T QD,permitted,sirolimus
+T035,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Omeprazole 1T QD,permitted,omeprazole
+T035,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,미코페놀레이트 1T QD,permitted,mycophenolate
+T035,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Cyclosporine 1T QD,permitted,cyclosporine
+T035,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,메틸프레드니솔론 1T QD,permitted,methylprednisolone
+T035,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Prednisolone 1T QD,permitted,prednisolone
+T036,IMMUNE,mix,① 성분명 · 복합,1,Prednisolone 1T BID,prohibited,prednisolone
+T036,IMMUNE,mix,① 성분명 · 복합,2,Methylprednisolone 1T BID,prohibited,methylprednisolone
+T036,IMMUNE,mix,① 성분명 · 복합,3,Omeprazole 1T QD,permitted,omeprazole
+T036,IMMUNE,mix,① 성분명 · 복합,4,Efavirenz 1T QD,permitted,efavirenz
+T036,IMMUNE,mix,① 성분명 · 복합,5,Phenytoin 1T QD,permitted,phenytoin
+T036,IMMUNE,brand,② 상품명 · 한글,1,소론도 1정 1일 2회,prohibited,prednisolone
+T036,IMMUNE,brand,② 상품명 · 한글,2,로섹 1정 1일 1회,permitted,omeprazole
+T036,IMMUNE,brand,② 상품명 · 한글,3,Stocrin 1정 1일 1회,permitted,efavirenz
+T036,IMMUNE,brand,② 상품명 · 한글,4,페니토인 1정 1일 1회,permitted,phenytoin
+T036,IMMUNE,abbr,③ 약어 · 오타,1,Predniso 1T BID,prohibited,prednisolone
+T036,IMMUNE,abbr,③ 약어 · 오타,2,Methy 1T QD,prohibited,methylprednisolone
+T036,IMMUNE,abbr,③ 약어 · 오타,3,Omperazole 1T QD,permitted,omeprazole
+T036,IMMUNE,abbr,③ 약어 · 오타,4,Efavirenz 1T QD,permitted,efavirenz
+T036,IMMUNE,abbr,③ 약어 · 오타,5,Phenytoin 1T QD,permitted,phenytoin
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,오메프라졸 1정 QD,permitted,omeprazole
+T036,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,에파비렌즈 1정 QD,permitted,efavirenz
+T036,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T036,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Omeprazole 1T QD,permitted,omeprazole
+T036,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Efavirenz 1T QD,permitted,efavirenz
+T036,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Phenytoin 1T QD,permitted,phenytoin
+T036,IMMUNE,clean,⑥ 문제 없는 목록,1,Bosentan 1T QD,permitted,bosentan
+T036,IMMUNE,clean,⑥ 문제 없는 목록,2,세인트존스워트 1T QD,permitted,stjohnswort
+T036,IMMUNE,clean,⑥ 문제 없는 목록,3,Carbamazepine 1T QD,permitted,carbamazepine
+T036,IMMUNE,clean,⑥ 문제 없는 목록,4,아프레피탄트 1T QD,permitted,aprepitant
+T036,IMMUNE,clean,⑥ 문제 없는 목록,5,Fluconazole 1T QD,permitted,fluconazole
+T037,CYP3A_SUB,mix,① 성분명 · 복합,1,Itraconazole 1T BID,prohibited,itraconazole
+T037,CYP3A_SUB,mix,① 성분명 · 복합,2,Posaconazole 1T BID,prohibited,posaconazole
+T037,CYP3A_SUB,mix,① 성분명 · 복합,3,Fluconazole 1T QD,caution,fluconazole
+T037,CYP3A_SUB,mix,① 성분명 · 복합,4,Methotrexate 1T QD,permitted,methotrexate
+T037,CYP3A_SUB,mix,① 성분명 · 복합,5,Everolimus 1T QD,permitted,everolimus
+T037,CYP3A_SUB,mix,① 성분명 · 복합,6,Tacrolimus 1T QD,permitted,tacrolimus
+T037,CYP3A_SUB,brand,② 상품명 · 한글,1,스포라녹스 1정 1일 2회,prohibited,itraconazole
+T037,CYP3A_SUB,brand,② 상품명 · 한글,2,플루코나졸 1정 1일 1회,caution,fluconazole
+T037,CYP3A_SUB,brand,② 상품명 · 한글,3,메토트렉세이트 1정 1일 1회,permitted,methotrexate
+T037,CYP3A_SUB,brand,② 상품명 · 한글,4,Certican 1정 1일 1회,permitted,everolimus
+T037,CYP3A_SUB,brand,② 상품명 · 한글,5,프로그랍 1정 1일 1회,permitted,tacrolimus
+T037,CYP3A_SUB,abbr,③ 약어 · 오타,1,Itracona 1T BID,prohibited,itraconazole
+T037,CYP3A_SUB,abbr,③ 약어 · 오타,2,Posac 1T QD,prohibited,posaconazole
+T037,CYP3A_SUB,abbr,③ 약어 · 오타,3,Mehtotrexate 1T QD,permitted,methotrexate
+T037,CYP3A_SUB,abbr,③ 약어 · 오타,4,Everolimus 1T QD,permitted,everolimus
+T037,CYP3A_SUB,abbr,③ 약어 · 오타,5,Tacrolimus 1T QD,permitted,tacrolimus
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,5,메토트렉세이트 1정 QD,permitted,methotrexate
+T037,CYP3A_SUB,edge,④ 지식베이스 밖 · 미평가,6,에베로리무스 1정 QD,permitted,everolimus
+T037,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T037,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,2,Methotrexate 1T QD,permitted,methotrexate
+T037,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,3,Everolimus 1T QD,permitted,everolimus
+T037,CYP3A_SUB,confus,⑤ 한글 혼동 표기 단독,4,Tacrolimus 1T QD,permitted,tacrolimus
+T037,CYP3A_SUB,clean,⑥ 문제 없는 목록,1,Azathioprine 1T QD,permitted,azathioprine
+T037,CYP3A_SUB,clean,⑥ 문제 없는 목록,2,시롤리무스 1T QD,permitted,sirolimus
+T037,CYP3A_SUB,clean,⑥ 문제 없는 목록,3,Hydrocortisone 1T QD,permitted,hydrocortisone
+T037,CYP3A_SUB,clean,⑥ 문제 없는 목록,4,프레드니손 1T QD,permitted,prednisone
+T037,CYP3A_SUB,clean,⑥ 문제 없는 목록,5,Ursodeoxycholic acid 1T QD,permitted,ursodeoxycholicacid
+T038,IMMUNE,mix,① 성분명 · 복합,1,Dexamethasone 1T BID,prohibited,dexamethasone
+T038,IMMUNE,mix,① 성분명 · 복합,2,Tacrolimus 1T BID,prohibited,tacrolimus
+T038,IMMUNE,mix,① 성분명 · 복합,3,Phenobarbital 1T QD,permitted,phenobarbital
+T038,IMMUNE,mix,① 성분명 · 복합,4,Enzalutamide 1T QD,permitted,enzalutamide
+T038,IMMUNE,mix,① 성분명 · 복합,5,Rifampin 1T QD,permitted,rifampin
+T038,IMMUNE,brand,② 상품명 · 한글,1,덱사메타손 1정 1일 2회,prohibited,dexamethasone
+T038,IMMUNE,brand,② 상품명 · 한글,2,페노바르비탈 1정 1일 1회,permitted,phenobarbital
+T038,IMMUNE,brand,② 상품명 · 한글,3,Xtandi 1정 1일 1회,permitted,enzalutamide
+T038,IMMUNE,brand,② 상품명 · 한글,4,리팜핀 1정 1일 1회,permitted,rifampin
+T038,IMMUNE,abbr,③ 약어 · 오타,1,Dexametha 1T BID,prohibited,dexamethasone
+T038,IMMUNE,abbr,③ 약어 · 오타,2,Tacro 1T QD,prohibited,tacrolimus
+T038,IMMUNE,abbr,③ 약어 · 오타,3,Phneobarbital 1T QD,permitted,phenobarbital
+T038,IMMUNE,abbr,③ 약어 · 오타,4,Enzalutamide 1T QD,permitted,enzalutamide
+T038,IMMUNE,abbr,③ 약어 · 오타,5,Rifampin 1T QD,permitted,rifampin
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,페노바르비탈 1정 QD,permitted,phenobarbital
+T038,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,엔잘루타마이드 1정 QD,permitted,enzalutamide
+T038,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T038,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,Phenobarbital 1T QD,permitted,phenobarbital
+T038,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Enzalutamide 1T QD,permitted,enzalutamide
+T038,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Rifampin 1T QD,permitted,rifampin
+T038,IMMUNE,clean,⑥ 문제 없는 목록,1,Efavirenz 1T QD,permitted,efavirenz
+T038,IMMUNE,clean,⑥ 문제 없는 목록,2,페니토인 1T QD,permitted,phenytoin
+T038,IMMUNE,clean,⑥ 문제 없는 목록,3,Ciprofloxacin 1T QD,permitted,ciprofloxacin
+T038,IMMUNE,clean,⑥ 문제 없는 목록,4,딜티아젬 1T QD,permitted,diltiazem
+T038,IMMUNE,clean,⑥ 문제 없는 목록,5,Cobicistat 1T QD,permitted,cobicistat
+T039,CYP3A_QT,mix,① 성분명 · 복합,1,Voriconazole 1T BID,prohibited,voriconazole
+T039,CYP3A_QT,mix,① 성분명 · 복합,2,Cobicistat 1T BID,prohibited,cobicistat
+T039,CYP3A_QT,mix,① 성분명 · 복합,3,Phenobarbital 1T QD,caution,phenobarbital
+T039,CYP3A_QT,mix,① 성분명 · 복합,4,Dexamethasone 1T QD,permitted,dexamethasone
+T039,CYP3A_QT,mix,① 성분명 · 복합,5,Megestrol 1T QD,permitted,megestrol
+T039,CYP3A_QT,mix,① 성분명 · 복합,6,Tenofovir 1T QD,permitted,tenofovir
+T039,CYP3A_QT,brand,② 상품명 · 한글,1,브이펜드 1정 1일 2회,prohibited,voriconazole
+T039,CYP3A_QT,brand,② 상품명 · 한글,2,페노바르비탈 1정 1일 1회,caution,phenobarbital
+T039,CYP3A_QT,brand,② 상품명 · 한글,3,덱사메타손 1정 1일 1회,permitted,dexamethasone
+T039,CYP3A_QT,brand,② 상품명 · 한글,4,Megace 1정 1일 1회,permitted,megestrol
+T039,CYP3A_QT,brand,② 상품명 · 한글,5,비리어드 1정 1일 1회,permitted,tenofovir
+T039,CYP3A_QT,abbr,③ 약어 · 오타,1,Voricona 1T BID,prohibited,voriconazole
+T039,CYP3A_QT,abbr,③ 약어 · 오타,2,Cobic 1T QD,prohibited,cobicistat
+T039,CYP3A_QT,abbr,③ 약어 · 오타,3,Deaxmethasone 1T QD,permitted,dexamethasone
+T039,CYP3A_QT,abbr,③ 약어 · 오타,4,Megestrol 1T QD,permitted,megestrol
+T039,CYP3A_QT,abbr,③ 약어 · 오타,5,Tenofovir 1T QD,permitted,tenofovir
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,permitted,deflazacort
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,5,덱사메타손 1정 QD,permitted,dexamethasone
+T039,CYP3A_QT,edge,④ 지식베이스 밖 · 미평가,6,메게스트롤 1정 QD,permitted,megestrol
+T039,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,1,텔리트로마이신 1정 1일 1회,prohibited,telithromycin
+T039,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,2,Dexamethasone 1T QD,permitted,dexamethasone
+T039,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,3,Megestrol 1T QD,permitted,megestrol
+T039,CYP3A_QT,confus,⑤ 한글 혼동 표기 단독,4,Tenofovir 1T QD,permitted,tenofovir
+T039,CYP3A_QT,clean,⑥ 문제 없는 목록,1,Prednisone 1T QD,permitted,prednisone
+T039,CYP3A_QT,clean,⑥ 문제 없는 목록,2,우르소데옥시콜산 1T QD,permitted,ursodeoxycholicacid
+T039,CYP3A_QT,clean,⑥ 문제 없는 목록,3,Entecavir 1T QD,permitted,entecavir
+T039,CYP3A_QT,clean,⑥ 문제 없는 목록,4,비소프롤롤 1T QD,permitted,bisoprolol
+T039,CYP3A_QT,clean,⑥ 문제 없는 목록,5,Pregabalin 1T QD,permitted,pregabalin
+T040,IMMUNE,mix,① 성분명 · 복합,1,Hydrocortisone 1T BID,prohibited,hydrocortisone
+T040,IMMUNE,mix,① 성분명 · 복합,2,Sirolimus 1T BID,prohibited,sirolimus
+T040,IMMUNE,mix,① 성분명 · 복합,3,St. John's wort 1T QD,permitted,stjohnswort
+T040,IMMUNE,mix,① 성분명 · 복합,4,Carbamazepine 1T QD,permitted,carbamazepine
+T040,IMMUNE,mix,① 성분명 · 복합,5,Aprepitant 1T QD,permitted,aprepitant
+T040,IMMUNE,brand,② 상품명 · 한글,1,히드로코르티손 1정 1일 2회,prohibited,hydrocortisone
+T040,IMMUNE,brand,② 상품명 · 한글,2,세인트존스워트 1정 1일 1회,permitted,stjohnswort
+T040,IMMUNE,brand,② 상품명 · 한글,3,Tegretol 1정 1일 1회,permitted,carbamazepine
+T040,IMMUNE,brand,② 상품명 · 한글,4,에멘드 1정 1일 1회,permitted,aprepitant
+T040,IMMUNE,abbr,③ 약어 · 오타,1,Hydrocort 1T BID,prohibited,hydrocortisone
+T040,IMMUNE,abbr,③ 약어 · 오타,2,Sirol 1T QD,prohibited,sirolimus
+T040,IMMUNE,abbr,③ 약어 · 오타,3,St .John's wort 1T QD,permitted,stjohnswort
+T040,IMMUNE,abbr,③ 약어 · 오타,4,Carbamazepine 1T QD,permitted,carbamazepine
+T040,IMMUNE,abbr,③ 약어 · 오타,5,Aprepitant 1T QD,permitted,aprepitant
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,2,캘코트 6mg QD,prohibited,deflazacort
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,3,무코스타 100mg TID,permitted,
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,4,홍삼정 1포 QD,permitted,
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,5,세인트존스워트 1정 QD,permitted,stjohnswort
+T040,IMMUNE,edge,④ 지식베이스 밖 · 미평가,6,카르바마제핀 1정 QD,permitted,carbamazepine
+T040,IMMUNE,confus,⑤ 한글 혼동 표기 단독,1,트리암시놀론 1정 1일 1회,prohibited,triamcinolone
+T040,IMMUNE,confus,⑤ 한글 혼동 표기 단독,2,St. John's wort 1T QD,permitted,stjohnswort
+T040,IMMUNE,confus,⑤ 한글 혼동 표기 단독,3,Carbamazepine 1T QD,permitted,carbamazepine
+T040,IMMUNE,confus,⑤ 한글 혼동 표기 단독,4,Aprepitant 1T QD,permitted,aprepitant
+T040,IMMUNE,clean,⑥ 문제 없는 목록,1,Enzalutamide 1T QD,permitted,enzalutamide
+T040,IMMUNE,clean,⑥ 문제 없는 목록,2,리팜핀 1T QD,permitted,rifampin
+T040,IMMUNE,clean,⑥ 문제 없는 목록,3,Verapamil 1T QD,permitted,verapamil
+T040,IMMUNE,clean,⑥ 문제 없는 목록,4,에리트로마이신 1T QD,permitted,erythromycin
+T040,IMMUNE,clean,⑥ 문제 없는 목록,5,Posaconazole 1T QD,permitted,posaconazole

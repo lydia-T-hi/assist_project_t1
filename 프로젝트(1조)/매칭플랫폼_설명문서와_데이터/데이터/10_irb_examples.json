@@ -1,0 +1,139 @@
+[
+ {
+  "id": "ex1",
+  "label": "① 경구 표적치료제 · 폐암",
+  "text": "[연구계획서 요약]\nIRB 과제번호: 2026-1187\n계획서 번호: AMX-2210-201\n계획서 버전: Version 2.0 (2026-09-14)\n연구과제명: KRAS G12C 변이 양성 진행성 비소세포폐암 환자에서 AMX-2210의 유효성과 안전성을 평가하는 제2상, 공개, 단일군 임상시험\n임상시험 단계: 제2상\n의뢰자: 가상제약 A\n연구책임자: 종양내과 ○○○ 교수\n담당자 연락처: 02-0000-0000\n연구비: 000,000천원\n연구기간: IRB 승인일로부터 36개월\n목표 대상자 수: 전체 120명, 본원 18명\n시험용 의약품: AMX-2210 (경구용 KRAS G12C 공유결합 억제제), 1일 1회 경구 투여\n\n선정기준\n1. 만 19세 이상의 성인\n2. 조직학적 또는 세포학적으로 확진된 국소진행성 또는 전이성 비소세포폐암\n3. 중앙검사실 또는 기관 검사에서 KRAS G12C 변이가 확인된 자\n4. 백금 기반 항암화학요법과 면역관문억제제를 포함한 1가지 이상의 이전 전신 치료 후 질병이 진행된 자\n5. ECOG 수행능력 상태 0-1\n6. RECIST v1.1에 따른 측정 가능 병변이 1개 이상 있는 자\n7. 적절한 장기 기능: ANC ≥ 1,500/μL, 혈소판 ≥ 100,000/μL, 헤모글로빈 ≥ 9.0 g/dL, AST 및 ALT ≤ 2.5 × ULN, 총 빌리루빈 ≤ 1.5 × ULN, 크레아티닌 청소율 ≥ 50 mL/min\n8. 보관 종양 조직 검체를 제공할 수 있는 자\n9. 서면 동의서에 자발적으로 서명한 자\n\n제외기준\n1. 치료받지 않았거나 증상이 있는 뇌전이. 단, 치료 후 4주 이상 안정적인 뇌전이는 허용\n2. 연수막 전이\n3. 이전에 KRAS G12C 억제제 투여력이 있는 자\n4. 첫 투여 전 3주 이내에 전신 항암치료를 받은 자\n5. 활동성 B형 간염 또는 C형 간염\n6. QTcF > 470 msec\n7. 임신 또는 수유 중인 여성\n\n병용금지 약물\n- 강력한 CYP3A4 억제제 및 강력한 CYP3A4 유도제는 병용 금지\n- 중등도 CYP3A4 억제제는 주의하여 병용\n- P-gp 억제제는 주의하여 병용",
+  "gold": {
+   "irbNo": "2026-1187",
+   "protocolNo": "AMX-2210-201",
+   "phase": "2상",
+   "target": "18",
+   "cancer": "폐암",
+   "biomarker": "KRAS G12C",
+   "line": "2차 이상",
+   "ageMin": 19,
+   "ecog": "0–1",
+   "washout": "3주",
+   "immune": null,
+   "labs": {
+    "ANC": 1500,
+    "Platelet": 100000,
+    "Hb": 9,
+    "AST/ALT": 2.5,
+    "Bilirubin": 1.5,
+    "CrCl": 50,
+    "QTc": 470
+   },
+   "dropped": 4
+  }
+ },
+ {
+  "id": "ex2",
+  "label": "② 면역항암 병용 · 위암",
+  "text": "□ IRB 과제번호 : 2026-1342\n□ 계획서 번호 : AMX-7701-301 (Version 1.2, 2026-10-05)\n□ 연구과제명 : 이전에 치료받지 않은 HER2 음성, PD-L1 CPS 5 이상의 진행성 위암 또는 위식도 접합부 선암 환자에서 AMX-7701과 XELOX 병용요법을 XELOX 단독요법과 비교하는 제3상 무작위배정 임상시험\n□ 임상시험 단계 : 제3상\n□ 의뢰자 : 가상바이오 B\n□ 시험책임자 : 종양내과 ○○○ 교수\n□ 연구 목적 : 전체 생존기간(OS) 비교\n□ 연구기간 : 2026.11 ~ 2030.10\n□ 대상자 수 : 총 600명 (본원 12명)\n□ 임상시험용 의약품 : AMX-7701 (항 PD-1 단일클론항체, 3주 간격 정맥 투여) + XELOX\n\n■ 선정기준\n- 만 19세 이상 75세 이하\n- 조직학적으로 확진된 절제 불가능한 국소진행성 또는 전이성 위암 또는 위식도 접합부 선암\n- HER2 음성이며 PD-L1 CPS ≥ 5 인 자\n- 진행성 질환에 대해 이전에 전신 항암치료를 받은 적이 없는 자\n- ECOG PS 0 또는 1\n- RECIST v1.1 기준 측정 가능 또는 평가 가능 병변\n- ANC ≥ 1.5 × 10^9/L, 혈소판 ≥ 100 × 10^9/L, Hb ≥ 9 g/dL\n- AST/ALT ≤ 2.5 × ULN (간전이가 있는 경우 ≤ 5 × ULN), 총 빌리루빈 ≤ 1.5 × ULN, CrCl ≥ 60 mL/min\n\n■ 제외기준\n- 알려진 중추신경계 전이 또는 연수막 전이\n- 최근 2년 이내 전신 치료가 필요했던 활동성 자가면역질환\n- 동종 장기 이식 또는 동종 조혈모세포 이식력\n- 첫 투여 전 14일 이내 전신 코르티코스테로이드(프레드니손 10 mg/일 초과 상당량) 또는 기타 면역억제제 투여\n- 활동성 B형 간염(HBV DNA 검출) 또는 활동성 C형 간염, HIV 감염\n- 첫 투여 전 30일 이내 생백신 접종\n- 간질성 폐질환 또는 스테로이드 치료가 필요했던 비감염성 폐렴의 병력\n\n■ 병용 금기 요법\n- 생백신은 시험 기간 중 금지\n- 면역억제 용량의 전신 코르티코스테로이드는 이상사례 치료 목적 외 금지",
+  "gold": {
+   "irbNo": "2026-1342",
+   "protocolNo": "AMX-7701-301",
+   "phase": "3상",
+   "target": "12",
+   "cancer": "위암",
+   "biomarker": "CPS",
+   "line": "1차",
+   "ageMin": 19,
+   "ecog": "0–1",
+   "washout": null,
+   "immune": "자가면역",
+   "labs": {
+    "ANC": 1.5,
+    "Platelet": 100,
+    "Hb": 9,
+    "AST/ALT": 2.5,
+    "Bilirubin": 1.5,
+    "CrCl": 60
+   },
+   "dropped": 3
+  }
+ },
+ {
+  "id": "ex3",
+  "label": "③ CAR-T · 병용약 본문 참조",
+  "text": "과제번호: 2026-1420\n계획서 번호: AMX-1901-101\n계획서 버전: Version 3.1 (2026-08-20)\n연구과제명: 재발성 또는 불응성 CD19 양성 미만성 거대 B세포 림프종 환자에서 자가 CD19 CAR-T 세포치료제 AMX-1901의 안전성과 유효성을 평가하는 제1/2상 임상시험\n임상시험 단계: 제1/2상\n의뢰자: 가상셀테라퓨틱스 C\n연구책임자: 혈액내과 ○○○ 교수\n목표 대상자 수: 본원 9명\n시험용 의약품: AMX-1901 (자가 CD19 CAR-T 세포치료제), 림프구 제거 화학요법 후 단회 정맥 주입\n\n선정기준\n1) 만 19세 이상\n2) 조직학적으로 확진된 CD19 양성 미만성 거대 B세포 림프종\n3) 2가지 이상의 전신 치료 후 재발 또는 불응인 자\n4) ECOG 수행능력 0-1\n5) LVEF ≥ 45%, 크레아티닌 청소율 ≥ 60 mL/min, AST/ALT ≤ 3 × ULN\n6) ANC ≥ 1,000/μL, 혈소판 ≥ 50,000/μL\n\n제외기준\n1) 중추신경계 침범 림프종\n2) 동종 조혈모세포 이식력\n3) 활동성 감염, 활동성 B형 또는 C형 간염, HIV 양성\n4) 백혈구 성분채집술 전 2주 이내 전신 항암치료\n\n병용 금지 약물은 임상시험계획서 8.4절을 참조한다.",
+  "gold": {
+   "irbNo": "2026-1420",
+   "protocolNo": "AMX-1901-101",
+   "phase": "1/2상",
+   "target": "9",
+   "cancer": "미만성거대B세포림프종",
+   "biomarker": "CD19",
+   "line": "재발/불응",
+   "ageMin": 19,
+   "ecog": "0–1",
+   "washout": "2주",
+   "immune": "이식",
+   "labs": {
+    "ANC": 1000,
+    "Platelet": 50000,
+    "AST/ALT": 3,
+    "CrCl": 60,
+    "LVEF": 45
+   },
+   "dropped": 1
+  }
+ },
+ {
+  "id": "ex4",
+  "label": "④ ①의 변경 승인 v3.0",
+  "text": "[연구계획서 요약]\nIRB 과제번호: 2026-1187\n계획서 번호: AMX-2210-201\n계획서 버전: Version 3.0 (2026-11-02)\n연구과제명: KRAS G12C 변이 양성 진행성 비소세포폐암 환자에서 AMX-2210의 유효성과 안전성을 평가하는 제2상, 공개, 단일군 임상시험\n임상시험 단계: 제2상\n의뢰자: 가상제약 A\n연구책임자: 종양내과 ○○○ 교수\n담당자 연락처: 02-0000-0000\n연구비: 000,000천원\n연구기간: IRB 승인일로부터 36개월\n목표 대상자 수: 전체 150명, 본원 24명\n시험용 의약품: AMX-2210 (경구용 KRAS G12C 공유결합 억제제), 1일 1회 경구 투여\n\n선정기준\n1. 만 19세 이상의 성인\n2. 조직학적 또는 세포학적으로 확진된 국소진행성 또는 전이성 비소세포폐암\n3. 중앙검사실 또는 기관 검사에서 KRAS G12C 변이가 확인된 자\n4. 백금 기반 항암화학요법과 면역관문억제제를 포함한 1가지 이상의 이전 전신 치료 후 질병이 진행된 자\n5. ECOG 수행능력 상태 0-2\n6. RECIST v1.1에 따른 측정 가능 병변이 1개 이상 있는 자\n7. 적절한 장기 기능: ANC ≥ 1,500/μL, 혈소판 ≥ 100,000/μL, 헤모글로빈 ≥ 9.0 g/dL, AST 및 ALT ≤ 2.5 × ULN, 총 빌리루빈 ≤ 1.5 × ULN, 크레아티닌 청소율 ≥ 50 mL/min\n8. 보관 종양 조직 검체를 제공할 수 있는 자\n9. 서면 동의서에 자발적으로 서명한 자\n\n제외기준\n1. 치료받지 않았거나 증상이 있는 뇌전이. 단, 치료 후 4주 이상 안정적인 뇌전이는 허용\n2. 연수막 전이\n3. 이전에 KRAS G12C 억제제 투여력이 있는 자\n4. 첫 투여 전 3주 이내에 전신 항암치료를 받은 자\n5. 활동성 B형 간염 또는 C형 간염\n6. QTcF > 470 msec\n7. 임신 또는 수유 중인 여성\n\n병용금지 약물\n- 강력한 CYP3A4 억제제 및 강력한 CYP3A4 유도제는 병용 금지\n- 중등도 CYP3A4 억제제는 주의하여 병용\n- P-gp 억제제는 주의하여 병용\n- 양성자펌프억제제(PPI)는 병용 금지, H2 수용체 길항제는 투여 간격을 두고 주의하여 병용",
+  "gold": {
+   "irbNo": "2026-1187",
+   "protocolNo": "AMX-2210-201",
+   "phase": "2상",
+   "target": "24",
+   "cancer": "폐암",
+   "biomarker": "KRAS G12C",
+   "line": "2차 이상",
+   "ageMin": 19,
+   "ecog": "0–2",
+   "washout": "3주",
+   "immune": null,
+   "labs": {
+    "ANC": 1500,
+    "Platelet": 100000,
+    "Hb": 9,
+    "AST/ALT": 2.5,
+    "Bilirubin": 1.5,
+    "CrCl": 50,
+    "QTc": 470
+   },
+   "dropped": 4
+  }
+ },
+ {
+  "id": "ex5",
+  "label": "⑤ 영문 요약 · ADC",
+  "text": "IRB No.: 2026-1509\nProtocol Number: AMX-3310-202\nVersion 1.0 (2026-10-28)\nTitle: A Phase 2, open-label study of AMX-3310 in patients with HER2-low unresectable or metastatic breast cancer previously treated with chemotherapy\nSponsor: Virtual Oncology D\nPrincipal Investigator: Dr. ○○○, Medical Oncology\nTarget Enrollment: 80 globally; site: 10\nInvestigational Product: AMX-3310 (HER2-directed antibody-drug conjugate), IV every 3 weeks\n\nKey Inclusion Criteria\n- Age ≥ 19 years\n- HER2-low (IHC 1+ or IHC 2+/ISH-negative) breast cancer, HR-positive or HR-negative\n- At least 1 prior line of chemotherapy in the metastatic setting\n- ECOG performance status 0 or 1\n- Measurable disease per RECIST v1.1\n- LVEF ≥ 50%\n- ANC ≥ 1,500/μL, platelets ≥ 100,000/μL, hemoglobin ≥ 9.0 g/dL, AST and ALT ≤ 3 × ULN, total bilirubin ≤ 1.5 × ULN, creatinine clearance ≥ 30 mL/min\n- Archival tumor tissue available\n\nKey Exclusion Criteria\n- History of non-infectious interstitial lung disease (ILD) or pneumonitis requiring steroids\n- Untreated or symptomatic brain metastases; treated and stable brain metastases are allowed\n- Systemic anticancer therapy within 3 weeks before first dose\n- Active hepatitis B or C\n\nProhibited Concomitant Medications\n- Other anticancer therapy is prohibited\n- Chloroquine or hydroxychloroquine is prohibited",
+  "gold": {
+   "irbNo": "2026-1509",
+   "protocolNo": "AMX-3310-202",
+   "phase": "2상",
+   "target": "10",
+   "cancer": "유방암",
+   "biomarker": "HER2-low",
+   "line": "2차 이상",
+   "ageMin": 19,
+   "ecog": "0–1",
+   "washout": "3주",
+   "immune": null,
+   "labs": {
+    "ANC": 1500,
+    "Platelet": 100000,
+    "Hb": 9,
+    "AST/ALT": 3,
+    "Bilirubin": 1.5,
+    "CrCl": 30,
+    "LVEF": 50
+   },
+   "dropped": 1
+  }
+ }
+]

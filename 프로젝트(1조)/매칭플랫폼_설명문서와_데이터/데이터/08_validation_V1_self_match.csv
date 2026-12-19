@@ -1,0 +1,209 @@
+﻿trial,result,pass,id,label,cancer,biomarker,line,age,ecog,brain,meas,viral,imm,labs.anc,labs.plt,labs.hb,labs.ast,labs.bili,labs.crcl,labs.lvef,labs.qtc,lastTx,tissue,meds
+T001,등록 가능,1,EX-T001,T001 맞춤 예시,췌장암,KRAS G12D,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Itraconazole 1T BID
+Posaconazole 1T BID
+Fluconazole 1T QD
+Ursodeoxycholic acid 1T QD
+Entecavir 1T QD
+Bisoprolol 1T QD"
+T002,등록 가능,1,EX-T002,T002 맞춤 예시,담관암,FGFR2 융합,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Ketoconazole 1T BID
+Ritonavir 1T BID
+Diltiazem 1T QD
+Oxycodone 1T QD
+Micafungin 1T QD
+Furosemide 1T QD"
+T003,운영상 등록 불가,1,EX-T003,T003 맞춤 예시,췌장암,PD-L1+,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Methylprednisolone 1T BID
+Cyclosporine 1T BID
+Tenofovir 1T QD
+Clopidogrel 1T QD
+Tamsulosin 1T QD"
+T004,등록 가능,1,EX-T004,T004 맞춤 예시,폐암,KRAS G12C,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Posaconazole 1T BID
+Rifampin 1T BID
+Aprepitant 1T QD
+Entecavir 1T QD
+Bisoprolol 1T QD
+Pregabalin 1T QD"
+T005,등록 가능,1,EX-T005,T005 맞춤 예시,위암,HER2 3+,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Micafungin 1T QD
+Furosemide 1T QD
+Sertraline 1T QD"
+T006,등록 가능,1,EX-T006,T006 맞춤 예시,췌장암,BRCA1,유지,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Cobicistat 1T BID
+Phenytoin 1T BID
+Efavirenz 1T QD
+Clopidogrel 1T QD
+Tamsulosin 1T QD
+Lamotrigine 1T QD"
+T007,등록 가능,1,EX-T007,T007 맞춤 예시,폐암,TMB-H,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Sirolimus 1T BID
+Azathioprine 1T BID
+Bisoprolol 1T QD
+Pregabalin 1T QD
+Levetiracetam 1T QD"
+T008,등록 가능,1,EX-T008,T008 맞춤 예시,폐암,EGFR ex19del,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Carbamazepine 1T BID
+St. John's wort 1T BID
+Bosentan 1T QD
+Furosemide 1T QD
+Sertraline 1T QD
+Acetaminophen 1T QD"
+T009,운영상 등록 불가,1,EX-T009,T009 맞춤 예시,폐암,ALK 양성,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Phenytoin 1T BID
+Clarithromycin 1T BID
+Erythromycin 1T QD
+Tamsulosin 1T QD
+Lamotrigine 1T QD
+Aspirin 1T QD"
+T010,등록 가능,1,EX-T010,T010 맞춤 예시,폐암,KRAS G12C,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Enzalutamide 1T BID
+Esomeprazole 1T BID
+Erythromycin 1T QD
+Pregabalin 1T QD
+Levetiracetam 1T QD
+Levothyroxine 1T QD"
+T011,등록 가능,1,EX-T011,T011 맞춤 예시,폐암,MET exon14,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"St. John's wort 1T BID
+Pantoprazole 1T BID
+Fluconazole 1T QD
+Sertraline 1T QD
+Acetaminophen 1T QD
+Rosuvastatin 1T QD"
+T012,등록 가능,1,EX-T012,T012 맞춤 예시,폐암,RET 융합,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Omeprazole 1T BID
+Lansoprazole 1T BID
+Diltiazem 1T QD
+Lamotrigine 1T QD
+Aspirin 1T QD
+Atorvastatin 1T QD"
+T013,등록 가능,1,EX-T013,T013 맞춤 예시,폐암,TMB-H,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Prednisone 1T BID
+Hydrocortisone 1T BID
+Levetiracetam 1T QD
+Levothyroxine 1T QD
+Losartan 1T QD"
+T014,등록 가능,1,EX-T014,T014 맞춤 예시,대장암,KRAS 야생형,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Rivaroxaban 1T QD
+Acetaminophen 1T QD
+Rosuvastatin 1T QD
+Amlodipine 1T QD"
+T015,등록 가능,1,EX-T015,T015 맞춤 예시,대장암,MSI-H,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Methylprednisolone 1T BID
+Cyclosporine 1T BID
+Aspirin 1T QD
+Atorvastatin 1T QD
+Metformin 1T QD"
+T016,등록 가능,1,EX-T016,T016 맞춤 예시,대장암,BRAF V600E,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Posaconazole 1T BID
+Rifampin 1T BID
+Erythromycin 1T QD
+Levothyroxine 1T QD
+Losartan 1T QD
+Rivaroxaban 1T QD"
+T017,등록 가능,1,EX-T017,T017 맞춤 예시,대장암,HER2 증폭,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Rosuvastatin 1T QD
+Amlodipine 1T QD
+Levofloxacin 1T QD"
+T018,등록 가능,1,EX-T018,T018 맞춤 예시,대장암,,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Voriconazole 1T QD
+Atorvastatin 1T QD
+Metformin 1T QD
+Haloperidol 1T QD"
+T019,등록 가능,1,EX-T019,T019 맞춤 예시,폐암,NTRK 융합,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Rifampin 1T BID
+Enzalutamide 1T BID
+Fluconazole 1T QD
+Losartan 1T QD
+Azithromycin 1T QD
+Escitalopram 1T QD"
+T020,등록 가능,1,EX-T020,T020 맞춤 예시,유방암,HER2+,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Amlodipine 1T QD
+Levofloxacin 1T QD
+Ondansetron 1T QD"
+T021,등록 가능,1,EX-T021,T021 맞춤 예시,유방암,PIK3CA,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Phenytoin 1T BID
+Clarithromycin 1T BID
+Verapamil 1T QD
+Metformin 1T QD
+Haloperidol 1T QD
+Amiodarone 1T QD"
+T022,등록 가능,1,EX-T022,T022 맞춤 예시,유방암,PD-L1+,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Azathioprine 1T BID
+Prednisone 1T BID
+Azithromycin 1T QD
+Escitalopram 1T QD
+Rivaroxaban 1T QD"
+T023,등록 가능,1,EX-T023,T023 맞춤 예시,난소암,BRCA1,재발/불응,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"St. John's wort 1T BID
+Ketoconazole 1T BID
+Ciprofloxacin 1T QD
+Levofloxacin 1T QD
+Ondansetron 1T QD
+Apixaban 1T QD"
+T024,등록 가능,1,EX-T024,T024 맞춤 예시,유방암,"HR+, HER2-",1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Clarithromycin 1T BID
+Voriconazole 1T BID
+Efavirenz 1T QD
+Haloperidol 1T QD
+Amiodarone 1T QD
+Warfarin 1T QD"
+T025,등록 가능,1,EX-T025,T025 맞춤 예시,위암,HER2+,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Enzalutamide 1T QD
+Escitalopram 1T QD
+Famotidine 1T QD
+Pantoprazole 1T QD"
+T026,등록 가능,1,EX-T026,T026 맞춤 예시,위암,PD-L1 CPS 10,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Dexamethasone 1T BID
+Tacrolimus 1T BID
+Ondansetron 1T QD
+Apixaban 1T QD
+Rabeprazole 1T QD"
+T027,등록 가능,1,EX-T027,T027 맞춤 예시,위암,FGFR2b 과발현,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Amiodarone 1T QD
+Warfarin 1T QD
+Lansoprazole 1T QD"
+T028,등록 가능,1,EX-T028,T028 맞춤 예시,위암,CLDN18.2+,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Rivaroxaban 1T QD
+Famotidine 1T QD
+Pantoprazole 1T QD"
+T029,등록 가능,1,EX-T029,T029 맞춤 예시,간암,,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Tacrolimus 1T BID
+Everolimus 1T BID
+Rivaroxaban 1T QD
+Rabeprazole 1T QD
+Esomeprazole 1T QD
+Phenobarbital 1T QD"
+T030,등록 가능,1,EX-T030,T030 맞춤 예시,간암,,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Cyclosporine 1T BID
+Mycophenolate 1T BID
+Warfarin 1T QD
+Lansoprazole 1T QD
+Omeprazole 1T QD"
+T031,등록 가능,1,EX-T031,T031 맞춤 예시,담관암,IDH1,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Rifampin 1T BID
+Enzalutamide 1T BID
+Azithromycin 1T QD
+Methotrexate 1T QD
+Everolimus 1T QD
+Hydrocortisone 1T QD"
+T032,등록 가능,1,EX-T032,T032 맞춤 예시,간암,GPC3+,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,21,yes,"Everolimus 1T BID
+Methotrexate 1T BID
+Rabeprazole 1T QD
+Esomeprazole 1T QD
+Phenobarbital 1T QD"
+T033,등록 가능,1,EX-T033,T033 맞춤 예시,췌장암,BRCA1,유지,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Phenytoin 1T BID
+Clarithromycin 1T BID
+Efavirenz 1T QD
+Lansoprazole 1T QD
+Omeprazole 1T QD
+Mycophenolate 1T QD"
+T034,등록 가능,1,EX-T034,T034 맞춤 예시,난소암,HRD+,유지,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Enzalutamide 1T BID
+Itraconazole 1T BID
+Phenobarbital 1T QD
+Pantoprazole 1T QD
+Methotrexate 1T QD
+Everolimus 1T QD"
+T035,등록 가능,1,EX-T035,T035 맞춤 예시,방광암,FGFR3,2차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"St. John's wort 1T BID
+Ketoconazole 1T BID
+Bosentan 1T QD
+Esomeprazole 1T QD
+Azathioprine 1T QD
+Sirolimus 1T QD"
+T036,등록 가능,1,EX-T036,T036 맞춤 예시,방광암,PD-L1+,유지,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Prednisolone 1T BID
+Methylprednisolone 1T BID
+Omeprazole 1T QD
+Efavirenz 1T QD
+Phenytoin 1T QD"
+T037,등록 가능,1,EX-T037,T037 맞춤 예시,흑색종,BRAF V600,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Itraconazole 1T BID
+Posaconazole 1T BID
+Fluconazole 1T QD
+Methotrexate 1T QD
+Everolimus 1T QD
+Tacrolimus 1T QD"
+T038,등록 가능,1,EX-T038,T038 맞춤 예시,흑색종,,1차,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,,yes,"Dexamethasone 1T BID
+Tacrolimus 1T BID
+Phenobarbital 1T QD
+Enzalutamide 1T QD
+Rifampin 1T QD"
+T039,등록 가능,1,EX-T039,T039 맞춤 예시,혈액암,FLT3-ITD,재발/불응,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,28,yes,"Voriconazole 1T BID
+Cobicistat 1T BID
+Phenobarbital 1T QD
+Dexamethasone 1T QD
+Megestrol 1T QD
+Tenofovir 1T QD"
+T040,등록 가능,1,EX-T040,T040 맞춤 예시,혈액암,CD19+,재발/불응,58,1,none,yes,neg,none,2.8,210,11.8,1.1,0.7,78,60,430,21,yes,"Hydrocortisone 1T BID
+Sirolimus 1T BID
+St. John's wort 1T QD
+Carbamazepine 1T QD
+Aprepitant 1T QD"
